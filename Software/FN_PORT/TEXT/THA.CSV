@@ -1,0 +1,72 @@
+dataprot_agreement	ข้อตกลงในการป้องกันข้อมูล
+details	รายละเอียด
+DP_AT_pre_text	คณะผู้จัดทำได้เก็บรักษาข้อมูลของคุณตามกฏหมายของประเทศออสเตเลีย ที่036291 ถ้าคุณมีคำถาม กรุณาติดต่อได้ที่ International Service GmbH, Schrfling, Austria. 
+DP_DE_pre_text	Du beauftragst den Veranstalter Deine Daten auf Basis des deutschen Datenschutzrechtes zu verarbeitet. Anfragen zu Deinen Daten bitte schriftlich an fun.net Germany GmbH!
+DP_ES_pre_text	Tus datos sern tratados de manera confidencial y solo se utilizarn para la elaboracin de la clasificacin. Para ms informacin ponte en contacto con fun.net Service GmbH.
+DP_GR_pre_text	คณะผู้จัดทำได้ทำการจัดเก็บข้อมูลลูกค้าตามกฏของกรีก เลขที่ 2472/1997 ถ้าคุณต้องการทราบรายละเอียดเพิ่มเติม กรุณาส่งฟัน.เมลล์ไปที่ Hellas S.A
+DP_IT_post_text	Hiermit genehmige ich, dass fun.net Italia S.r.l. meine Daten fuer das Abhalten eines Turniersystems und fuer das Zusenden von Werbematerial verwendet. Gemaess dem Gesetz 675/96, Art. 13 habe ich jederzeit das Recht, meine Daten einsehen zu koennen, Aenderungen veranlassen zu koennen und.  Weiters kann ich auch meine Daten loeschen lassen oder jederzeit diese Genehmigung widerrufen (mittels schriftlicher Mitteilung an fun.net Italia Srl).
+DP_SI_pre_text	สำหรับการเก็บข้อมูลลูกค้า ข้าพเจ้ายินยอมให้บริษัท ฟันเน็ตรักษาข้อมูลส่วนบุคคลของข้าพเจ้า และยินยอมให้คู่แข่ง (สำหรับมาสเตอร์เกม) ได้รับทราบข้อมูลนี้เพื่อการแข่งขัน
+ERR_birthdate	ข้อมูลของวัน เดือน ปีเกิดไม่ถูกต้อง
+ERR_city	เมืองไม่ถูกต้อง
+ERR_email	ใส่ e-amil address ไม่ถูกต้อง
+ERR_fname	กรุณาใส่ชื่อจริง
+ERR_gender	โปรดระบุเพศ
+ERR_input	ใส่ข้อมูลไม่ถูกต้อง
+ERR_lname	โปรดใส่นามสกุล
+ERR_street	คุณใส่ทีอยู่ไม่ครบ
+ERR_zip	รหัสไปรษณีย์ไม่ถูกต้อง
+exp_idnumber	ใช้หมายเลขประจำตัวสำหรับเล่นโพโต้เพลย์
+female	หญิง
+ID_number	รหัสประจำตัว
+idexp_birth	วันเกิดของผู้เล่น
+idexp_check	ตรวจสอบยอด
+idexp_country	ประเทศ
+idexp_init	ชื่อผู้เล่น
+idexp_zip	รหัสไปรษณีย์
+INP_pincode	เลขรหัสประจำตัว (4 หลัก)
+male	ชาย
+portal_login	ลงชื่อ
+registration_explaination	กรุณาใส่ชื่อเล่นและรหัสลับของคุณเพื่อลงทะเบียน รหัสลับของคุณอาจจะเป็นวันเกิดหรือเบอร์โทรศัพท์ของคุณก็ได้
+registration_headline	ลงทะเบียน
+regselect	นี่เป็นครั้งแรกที่คุณลงทะเบียนใน Photo Play! ถ้าคุณไม่เคยเล่นมาก่อนกรุณาบอกที่อยู่ของคุณให้เราทราบ แต่ถ้าคุณเคยลงทะเบียนแล้ว กรุณาใส่เลขหมายประจำตัวของคุณเพื่อเริ่มเล่นได้เลย
+regselect_full_button	ต้องการที่จะลงทะเบียนเพื่อเป็นสมาชิกของเครือข่าย Photo Play
+regselect_id_button	ลงทะเบียนแล้ว ต้องการใช้รหัสประจำตัวเพื่อเริ่มเล่น
+turnoff_final	ปิดเครื่อง:
+turnoff_msg	เครื่งอนี้ไม่สามารถเข้าเครือข่างของ Photp Play ได้ กรุณาติดต่อพนักงาน
+attention	ตั้งใจให้ดี
+cancel	ยกเลิก
+changegame	เปลี่ยนเกม
+credits	เครดิต
+everythingright	ยืนยันข้อมูล?
+exit	ออก
+explaination	คำอธิบาย
+goback	ย้อนกลับ
+hello	สวัสดีค่ะ
+info	ข้อมูล
+information	ข้อมูลข่าวสาร
+INP_birthdate	วันเกิด
+INP_city	เขต
+INP_email	จดหมายอิเล็คโทรนิค
+INP_firstname	ชื่อจริง
+INP_gender	เพศ
+INP_lastname	นามสกุล
+INP_locationname	ชื่อผับ
+INP_nickname	ชื่อเล่น
+INP_street	ถนน
+INP_telefon	โทรศัพท์
+INP_zip	รหัส
+INP_zipcode	รหัสไปรษณีย์
+insertmoney	กรุณาใส่เหรียญ !
+month_long	มกราคม,กุมภาพันธ์,มีนาคม,เมษายน,พฤษภาคม,มิถุนายน,กรกฏาคม,สิงหาคม,กันยายน,ตุลาคม,พฤษจิกายน,ธันวาคม
+month_short	ม.ค,ก.พ,มี.ค,เม.ย,พ.ค,มิ.ย,ก.ค,ส.ค,ก.ย,ต.ค,พ.ย,ธ.ค
+nickname	ชื่อเล่น
+no	ไม่
+OK	ตกลง
+optional	ตัวเลือก
+page	หน้า
+play	เล่น
+playgame	เล่น
+pleasewait	กรุณารอสักครู่
+reallywantquit	คุณต้องการที่จะเลิกจริงๆหรือ?
+time	เวลา
+yes	ใช่

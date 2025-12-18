@@ -1,0 +1,111 @@
+REM	-------------------------------------------------------------------
+REM	Alphanumerisches Keyboard - Groﬂbuchstaben - DEUTSCH
+REM	-------------------------------------------------------------------
+ 
+REM	-------------------------------------------------------------------
+REM	ImgNr	ImageGrafix	
+
+IMAGE	1	\fn_sys\buttons\KBnormal.pcx
+IMAGE	2	\fn_sys\buttons\KBenter.pcx
+IMAGE	4	\fn_sys\buttons\KBbacksp.pcx
+IMAGE	5	\fn_sys\buttons\KBexit.pcx
+
+REM	-------------------------------------------------------------------
+REM	FontNr	Flng	Fstyle	Fsize	Fcolor
+
+FONT	1	ENG	arial	18	0
+FONT	2	ENG	unicon	14	0
+
+REM	-------------------------------------------------------------------
+REM	KeyNR	ImgNr	PosX	PosY	FontNr	Text
+
+KEY	101	1	35	245	1	1
+KEY	102	1	82	245	1	2
+KEY	103	1	129	245	1	3
+KEY	104	1	176	245	1	4
+KEY	105	1	223	245	1	5
+KEY	106	1	270	245	1	6
+KEY	107	1	317	245	1	7
+KEY	108	1	364	245	1	8
+KEY	109	1	411	245	1	9
+KEY	111	1	458	245	1	0
+
+KEY	201	1	45	290	1	Q
+KEY	202	1	92	290	1	W
+KEY	203	1	139	290	1	E
+KEY	204	1	186	290	1	R
+KEY	205	1	233	290	1	T
+KEY	206	1	280	290	1	Y
+KEY	207	1	327	290	1	U
+KEY	208	1	374	290	1	I
+KEY	209	1	421	290	1	O
+KEY	211	1	468	290	1	P
+
+KEY	301	1	55	335	1	A
+KEY	302	1	102	335	1	S
+KEY	303	1	149	335	1	D
+KEY	304	1	196	335	1	F
+KEY	305	1	243	335	1	G
+KEY	306	1	290	335	1	H
+KEY	307	1	337	335	1	J
+KEY	308	1	384	335	1	K
+KEY	309	1	431	335	1	L
+
+
+KEY	402	1	87	380	1	Z
+KEY	403	1	134	380	1	X
+KEY	404	1	181	380	1	C
+KEY	405	1	228	380	1	V
+KEY	406	1	275	380	1	B
+KEY	407	1	322	380	1	N
+KEY	408	1	369	380	1	M
+
+KEY	600	2	535	290	1	
+KEY	700	4	520	245	1	
+KEY	800	5	483	410	2	<cancel>
+
+
+REM	-------------------------------------------------------------------
+REM	EventID	Keys
+
+EVENT	1	101
+EVENT	2	102
+EVENT	3	103
+EVENT	4	104
+EVENT	5	105
+EVENT	6	106
+EVENT	7	107
+EVENT	8	108
+EVENT	9	109
+EVENT	0	111
+
+EVENT	A	301
+EVENT	B	406
+EVENT	C	404
+EVENT	D	303
+EVENT	E	203
+EVENT	F	304
+EVENT	G	305
+EVENT	H	306
+EVENT	I	208
+EVENT	J	307
+EVENT	K	308
+EVENT	L	309
+EVENT	M	408
+EVENT	N	407
+EVENT	O	209
+EVENT	P	211
+EVENT	Q	201
+EVENT	R	204
+EVENT	S	302
+EVENT	T	205
+EVENT	U	207
+EVENT	V	405
+EVENT	W	202
+EVENT	X	403
+EVENT	Y	206
+EVENT	Z	402
+
+EVENT	RET	600
+EVENT	BSP	700
+EVENT	ESC	800

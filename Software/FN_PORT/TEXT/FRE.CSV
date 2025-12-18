@@ -1,0 +1,83 @@
+change_address	En t'inscrivant tu as entré une fausse adresse. Consacres un peu de temps pour la corriger. Tu ne recevra pas d'informations sur les tournois Photo Play net par courrier avec une fausse adresse.
+dataprot_agreement	Accord sur la protection de données
+details	détails
+DP_ALL_cancel	Annuler
+DP_ALL_goon	avancer
+DP_ALL_okay	OK
+DP_ALL_post_headline	Merci pour ton inscription.
+DP_AT_pre_text	-
+DP_BE_post_text	Nous te remercions pour ton inscription. Cette information n’est utilisee que pour fun.net Nederland B.V. - Kraaivenstraat 13 - 5048 AB - Tilburg – Pays-Bas. fun.net peut transmettre ces informations dans le respect de la legislation sur la vie privee. Selon cette legislation, tu peux modifier les donnees que tu as entrees a tout moment. En appuyant sur OK tu peux participer au systeme Masters Photo Play international et interactif. Si tu ne souhaites pas participer, appuie sur annuler. Bonne chance sur nos Masters, un systeme de championnat present dans le monde entier !
+DP_BE_pre_text	L’equipe Masters a besoin de ton nom complet, correctement orthographie. Cette information nous permet de te faire parvenir ta carte personnelle de joueur Masters. Elle nous permet egalement d’enregistrer ton nom dans notre systeme de classement durant les tournois, et de t’informer de nos nouvelles activites et de nos nouveaux jeux.
+DP_CH_pre_text	Tu charges l'organisateur de travailler tes données à la base de la loi sur le contrôle de l'utilisation des données informatiques. Demandes de renseignements concernant tes données personnelles par écrit à fun.net Switzerland Service GmbH.
+DP_DE_pre_text	-
+DP_ES_pre_text	-
+DP_FI_pre_text	-
+DP_GR_pre_text	The organizer is engaged to process your data, according to Greek Law No. 2472/1997 for protecting personal-nature data. For any further details you may write a letter to fun.net Hellas S.A.
+DP_IT_post_text	-
+DP_NL_post_text	-
+DP_NL_pre_text	-
+DP_SI_pre_text	-
+ERR_birthdate	Ta date de naissance est erronée ou incomplète.
+ERR_city	Le nom de ta ville est erronné.
+ERR_email	Ton adresse E-mail est erronée.
+ERR_fname	Entre ton prénom !
+ERR_gender	Précise : garçon ou fille.
+ERR_input	Les données entrées sont incorrectes.
+ERR_lname	Entre ton nom de famille!
+ERR_street	L'adresse que vous avez donnée est incorrecte ou incomplète !
+ERR_zip	Ce code postal est incorrect.
+exp_idnumber	Tu peux utiliser ton numéro personnel de joueur pour jouer sur des Photo Plays sur lesquels tu n'es pas inscrit(e).
+female	fille
+ID_number	Numéro d'identification
+idexp_birth	Date de naissance du joueur
+idexp_check	nombre de vérification
+idexp_country	pays
+idexp_init	Initiales du joueur
+idexp_zip	Code postal
+INP_pincode	code secret (4 chiffres)
+male	garçon
+portal_login	Inscription
+registration_explaination	Entre ton pseudonyme et ton code secret. Tu peux par exemple utiliser ta date de naissance ou une partie de ton n° de téléphone.
+registration_headline	Inscription
+regselect	C'est la première fois que tu t'inscris sur ce Photo Play! Si tu n'as jamais joué en Masters, donne-nous ton adresse complète, et si tu es déjà enregistré, entre tout simplement ton numéro d'identifiant!
+regselect_full_button	J'aimerais m'inscire sur Photo Play Net en tant que nouveau joueur.
+regselect_id_button	Je suis déjà inscrit et j'utilise mon numéro d'identifiant pour jouer.
+turnoff_final	fermeture définitive:
+turnoff_msg	Photo Play Net a été désactivé sur cet appareil. Merci de prendre contact avec nos services.
+attention	Attention !
+cancel	Annuler
+changegame	Changer de jeu
+credits	Crédits
+everythingright	Les données sont-elles correctes ?
+exit	Quitter
+explaination	Explication
+goback	Retour
+hello	Bonjour
+info	Info
+information	information
+INP_birthdate	date de naissance
+INP_city	Ville
+INP_email	E-mail
+INP_firstname	Prénom
+INP_gender	Sexe
+INP_lastname	Nom
+INP_locationname	Emplacement
+INP_nickname	Pseudonyme
+INP_street	n° et rue
+INP_telefon	Téléphone
+INP_zip	CP
+INP_zipcode	Code Postal
+insertmoney	Introduire des pièces !
+month_long	janvier,février,mars,avril,mai,juin,juillet,août, septembre,octobre,novembre,décembre
+month_short	janv,fév,mar,avr,mai,juin,juil,août,sept,oct,nov,déc
+nickname	Pseudonyme
+no	non
+OK	OK
+optional	en option
+page	page
+play	Jouer
+playgame	Jouer
+pleasewait	Patienter
+reallywantquit	Etes-vous sûr de vouloir quitter ?
+time	temps
+yes	Oui

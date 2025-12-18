@@ -1,0 +1,67 @@
+deletefunmail	Es-tu sûr de vouloir effacer ce fun.mail?
+email_to	email pour %s
+emailrecipient	Adresse E-mail du destinataire
+emailrecipient_exp	Entre l'adresse E-mail du destinataire.
+funmail_birthdayletter	Joyeux Anniversaire !!\n\nLa Love Parade, le Carnaval de Rio, les Masters, la Coupe du Monde de Football... que d'événements majeurs, et pourtant, ce n'est rien comparé à ton anniversaire!\nEn cette belle journée, l'équipe Photo Play Net te souhaite d'être entouré(e) de tes amis, et d'avoir plein de beaux cadeaux en dégustant un délicieux gâteau.\nAmuse-toi bien!\nTon équipe Photo Play Net :-)
+funmail_birthdaylettername	Joyeux Anniversaire !!!
+funmail_receiver1	Surprenez vos amis avec un mail amusant sur Internet ou bien...
+funmail_receiver2	Envoie un message amusant à d'autres joueurs inscrits sur Photo Play Net, ou bien...
+funmail_receiver3	N'hésite pas à t'adresser à ta centrale Photo Play, qui ne manquera pas de te répondre !
+funmail_to	fun.mail à %s
+funmail_welcomeletter	Salut!\n\nPlonge-toi dans les profondeurs d'un réseau, entre dans le monde des jeux, fais-toi des amis, montre ton habileté au jeu - deviens membre de notre réseau!\nLe tournoi MASTERS: Qui sera notre champion? Montre aux autres joueurs combien tu es astucieux et cultivé, écris-leur des fun.mail ou accède à Internet grâce à ta carte de membre! Mais ce n'est pas tout: des pages d'infos te tiennent au courant de l'actualité !\nLaisse-toi surprendre et amuse-toi sur Photo Play!\nTouch it!\nTon équipe Photo Play Net :-)\n
+funmail_welcomelettername	Bienvenue dans PP-net
+funmailpreview	Aperçu
+funmailquit	Es-tu sûr(e)de vouloir quitter?
+mailaction_answer	Répondre
+mailaction_del	effacer
+mailaction_read	lire
+newmail_none	lire les fun.mails
+newmail_one	tu as reçu un nouveau fun.mail !
+newmail_some	tu as %d nouveaux fun.mails !
+pay4mail	Tu ne peux envoyer qu'un fun.mail gratuit par jour à ta centrale Photo Play. Tous les autres messages te coûteront un crédit. Bien sûr, tu peux venir demain et envoyer un autre fun.mail à ta centrale, toujours à ta disposition pour te répondre !
+pay4mail_headline	ATTENTION! Ce fun.mail n'est pas gratuit...
+selectmailplayer	Sélectionne un joueur dans la liste pour lui envoyer un fun.mail.
+selmailbackgr	Choisis l'image pour l'arrière plan de ton fun.mail
+sendfunmail	envoyer un fun.mail
+sentfunmail	Merci pour ton fun.mail! Vérifie bien si tu as une réponse!
+sentfunmail_getonefree	Merci pour ton fun.mail! Bonus: tu peux maintenant en envoyer un autre gratuitement! :)
+whogetsmail	Qui sera l'heureux destinataire de ta carte postale ?
+writefunmail	écrire un fun.mail
+wrongemailaddress	l'adresse E-mail est incorrecte, merci de la corriger !
+attention	Attention !
+cancel	Annuler
+changegame	Changer de jeu
+credits	Crédits
+everythingright	Les données sont-elles correctes ?
+exit	Quitter
+explaination	Explication
+goback	Retour
+hello	Bonjour
+info	Info
+information	information
+INP_birthdate	date de naissance
+INP_city	Ville
+INP_email	E-mail
+INP_firstname	Prénom
+INP_gender	Sexe
+INP_lastname	Nom
+INP_locationname	Emplacement
+INP_nickname	Pseudonyme
+INP_street	n° et rue
+INP_telefon	Téléphone
+INP_zip	CP
+INP_zipcode	Code Postal
+insertmoney	Introduire des pièces !
+month_long	janvier,février,mars,avril,mai,juin,juillet,août, septembre,octobre,novembre,décembre
+month_short	janv,fév,mar,avr,mai,juin,juil,août,sept,oct,nov,déc
+nickname	Pseudonyme
+no	non
+OK	OK
+optional	en option
+page	page
+play	Jouer
+playgame	Jouer
+pleasewait	Patienter
+reallywantquit	Etes-vous sûr de vouloir quitter ?
+time	temps
+yes	Oui

@@ -1,0 +1,83 @@
+change_address	Our system administration encounters an invalid address. Please take a moment to check and correct your data. Using an invalid address will mean that none of your Photo Play net information can be posted to you, and you can't get your personal photo play net ID-card.
+dataprot_agreement	Dogovor o varstvu podatkov
+details	podrobnosti
+DP_ALL_cancel	Cancel
+DP_ALL_goon	Go On
+DP_ALL_okay	OK
+DP_ALL_post_headline	Thank you for your registration
+DP_AT_pre_text	Organizator se obvezuje, da bo vodil, vzdr~eval in obdeloval podatke v skladu z dolo\nbami Zakona o varstvu osebnih podatkov (Ur.l. RS 59/99). V primeru kakršnihkoli nejasnosti se lahko obrnete na Fun.net d.o.o., Rakek.
+DP_BE_post_text	-
+DP_BE_pre_text	-
+DP_CH_pre_text	-
+DP_DE_pre_text	-
+DP_ES_pre_text	-
+DP_FI_pre_text	-
+DP_GR_pre_text	The organizer is engaged to process your data, according to Greek Law No. 2472/1997 for protecting personal-nature data. For any further details you may write a letter to fun.net Hellas S.A.
+DP_IT_post_text	-
+DP_NL_post_text	-
+DP_NL_pre_text	-
+DP_SI_pre_text	Skladno z doloèbami Zakona o varstvu osebnih podatkov  (Ur.l. RS 59/99) dovoljujem družbi Fun.net d.o.o. Rakek, da moje osebne podatke (ime,  priimek, rojstni podatki, spol, stalno oz. zaèasno prebivališèe …) vodi, vzdržuje in obdeluje ter jih posreduje drugim osebam za potrebe Masters tekmovanja na aparatih photo play za obdobje tekmovanja. Strinjam se, da se mi skladno z doloèili oz. pogoji tekmovanja izda èlanska izkaznica.
+ERR_birthdate	Datum rojstva je napaèen ali nepopolen.
+ERR_city	Ime kraja, katerega ste vnesli je napaèno.
+ERR_email	E-mail naslov je napaèen
+ERR_fname	Prosimo vnesite vaše ime !
+ERR_gender	Prosimo opredelite se ali ste moški ali ženska.
+ERR_input	Napaka pri vnosu
+ERR_lname	Prosimo vnesite vaš priimek !
+ERR_street	Naslov, katerega ste vnesli je napaèen ali pa manjka hišna številka !
+ERR_zip	Ta poštna številka je napaèna !
+exp_idnumber	Uporabi svojo osebno ID-številko, za prijavo na Photo Play aparatih, kateri te še ne prepoznajo.
+female	ženska
+ID_number	ID-številka
+idexp_birth	datum rojstva
+idexp_check	checksum
+idexp_country	država
+idexp_init	Inicialke igralca
+idexp_zip	Poštna številka
+INP_pincode	PIN-koda ( 4 znaki )
+male	moški
+portal_login	prijava
+registration_explaination	Prosimo vpišite vaš vzdevek in tajno PIN kodo v register. Kot PIN kodo lahko uporabite datum rojstva ali telefonsko številko.
+registration_headline	Registracija
+regselect	To je vaša prva prijava na tem Photo Playu. Èe ste nov igralec, morate vpisati vaš popolni naslov, èe pa ste že registrirani pri fun.netu, potem vpišite vašo ID-številko.
+regselect_full_button	Sem nov igralec in se želim prijaviti Photo Play net.
+regselect_id_button	Sem že registriran in uporabljam svojo ID-številko za igranje.
+turnoff_final	aparat bo v nekaj dneh izkljuèen
+turnoff_msg	Photo Play net je deaktiviral ta Photo Play. Prosim, kontaktirajte z vodstvom.
+attention	POZOR !
+cancel	Preklièite
+changegame	zamenjajte igro
+credits	Krediti
+everythingright	Ali so vsi vnešeni podatki pravilni?
+exit	Izhod
+explaination	pojasnilo
+goback	nazaj
+hello	pozdravljeni
+info	info
+information	informacije
+INP_birthdate	datum rojstva
+INP_city	kraj
+INP_email	E-mail
+INP_firstname	ime
+INP_gender	spol
+INP_lastname	priimek
+INP_locationname	ime lokala
+INP_nickname	vzdevek
+INP_street	ulica + št.
+INP_telefon	telefon
+INP_zip	poštna številka
+INP_zipcode	poštna številka
+insertmoney	Prosimo vplaèajte denar !
+month_long	januar,februar,marec,april,maj,junij,julij,avgust,september,oktober,november,december
+month_short	jan.,feb.,mar.,apr.,maj,jun.,jul.,avg.,sep.,okt.,nov.,dec.
+nickname	vzdevek
+no	ne
+OK	OK
+optional	možnost
+page	stran
+play	igra
+playgame	igra
+pleasewait	prosimo poèakajte
+reallywantquit	Ali res želite konèati?
+time	èas
+yes	da

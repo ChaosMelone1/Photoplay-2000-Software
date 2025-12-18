@@ -1,0 +1,35 @@
+REM	-------------------------------------------------------------------
+REM	Geschlechts-Auswahl
+REM	-------------------------------------------------------------------
+ 
+REM	-------------------------------------------------------------------
+REM	ImgNr	ImageGrafix	
+
+IMAGE	1	\fn_sys\buttons\gender_M.pcx
+IMAGE	2	\fn_sys\buttons\gender_F.pcx
+IMAGE	3	\fn_sys\buttons\KBenter.pcx
+IMAGE	5	\fn_sys\buttons\KBexit.pcx
+
+REM	-------------------------------------------------------------------
+REM	FontNr	Flng	Fstyle	Fsize	Fcolor
+
+FONT	1	ENG	arial	18	0
+FONT	2	GER	unicon	14	0
+
+REM	-------------------------------------------------------------------
+REM	KeyNR	ImgNr	PosX	PosY	FontNr	Text
+
+KEY	1000	1	150	250	1	
+KEY	1001	2	280	250	1	
+
+KEY	600	3	464	288	1	
+KEY	800	5	412	388	2	<cancel>
+
+REM	-------------------------------------------------------------------
+REM	EventID	Keys
+
+EVENT	M	1000
+EVENT	F	1001
+
+EVENT	RET	600
+EVENT	ESC	800

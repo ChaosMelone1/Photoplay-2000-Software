@@ -1,0 +1,150 @@
+REM	-------------------------------------------------------------------
+REM	fun.mail Keyboard - Großbuchstaben - DEUTSCH
+REM	-------------------------------------------------------------------
+
+REM	-------------------------------------------------------------------
+REM	Language
+
+REM	-------------------------------------------------------------------
+REM	ImgNr	ImageGrafix	
+
+IMAGE	1	\fn_sys\buttons\FMnormSM.pcx
+IMAGE	2	\fn_sys\buttons\FMenter.pcx
+IMAGE	3	\fn_sys\buttons\FMspace.pcx
+IMAGE	4	\fn_sys\buttons\FMbacksp.pcx
+IMAGE	5	\fn_sys\buttons\FMexit.pcx
+IMAGE	6	\fn_sys\buttons\FMshift.pcx
+
+REM	-------------------------------------------------------------------
+REM	FontNr	Flng	Fstyle	Fsize	Fcolor
+
+FONT	1	SPA	arial	18	15
+FONT	2	SPA	unicon	14	15
+
+REM	-------------------------------------------------------------------
+REM	KeyNR	ImgNr	PosX	PosY	FontNr	Text
+
+KEY	101	1	15	245	1	1
+KEY	102	1	58	245	1	2
+KEY	103	1	101	245	1	3
+KEY	104	1	144	245	1	4
+KEY	105	1	187	245	1	5
+KEY	106	1	230	245	1	6
+KEY	107	1	273	245	1	7
+KEY	108	1	316	245	1	8
+KEY	109	1	359	245	1	9
+KEY	111	1	402	245	1	0
+KEY	112	1	445	245	1	'
+KEY	113	1	488	245	1	¿
+
+KEY	201	1	25	290	1	Q
+KEY	202	1	68	290	1	W
+KEY	203	1	111	290	1	E
+KEY	204	1	154	290	1	R
+KEY	205	1	197	290	1	T
+KEY	206	1	240	290	1	Y
+KEY	207	1	283	290	1	U
+KEY	208	1	326	290	1	I
+KEY	209	1	369	290	1	O
+KEY	211	1	412	290	1	P
+KEY	212	1	455	290	1	´
+KEY	213	1	498	290	1	*
+
+KEY	301	1	35	335	1	A
+KEY	302	1	78	335	1	S
+KEY	303	1	121	335	1	D
+KEY	304	1	164	335	1	F
+KEY	305	1	207	335	1	G
+KEY	306	1	250	335	1	H
+KEY	307	1	293	335	1	J
+KEY	308	1	336	335	1	K
+KEY	309	1	379	335	1	L
+KEY	311	1	422	335	1	Ñ
+KEY	312	1	465	335	1	[
+KEY	313	1	508	335	1	]
+
+KEY	401	1	20	380	1	@
+KEY	402	1	63	380	1	Z
+KEY	403	1	106	380	1	X
+KEY	404	1	149	380	1	C
+KEY	405	1	192	380	1	V
+KEY	406	1	235	380	1	B
+KEY	407	1	278	380	1	N
+KEY	408	1	321	380	1	M
+KEY	409	1	364	380	1	;
+KEY	410	1	407	380	1	:
+KEY	411	1	450	380	1	_
+
+KEY	500	3	100	425	1
+KEY	600	2	555	290	1
+KEY	700	4	540	245	1	
+KEY	800	5	503	425	2	<cancel>
+KEY	900	6	20	425	1	
+
+REM	-------------------------------------------------------------------
+REM	EventID	Keys
+
+EVENT	1	101
+EVENT	2	102
+EVENT	3	103
+EVENT	4	104
+EVENT	5	105
+EVENT	6	106
+EVENT	7	107
+EVENT	8	108
+EVENT	9	109
+EVENT	0	111
+EVENT	'	112
+EVENT	¿	113
+
+EVENT	A	301
+EVENT	B	406
+EVENT	C	404
+EVENT	D	303
+EVENT	E	203
+EVENT	F	304
+EVENT	G	305
+EVENT	H	306
+EVENT	I	208
+EVENT	J	307
+EVENT	K	308
+EVENT	L	309
+EVENT	M	408
+EVENT	N	407
+EVENT	O	209
+EVENT	P	211
+EVENT	Q	201
+EVENT	R	204
+EVENT	S	302
+EVENT	T	205
+EVENT	U	207
+EVENT	V	405
+EVENT	W	202
+EVENT	X	403
+EVENT	Y	206
+EVENT	Z	402
+
+EVENT	´	212
+EVENT	Á	212,301
+EVENT	É	212,203
+EVENT	Í	212,208
+EVENT	Ó	212,209
+EVENT	Ú	212,207
+EVENT	Ý	212,206
+
+EVENT	*	213
+EVENT	Ñ	311
+EVENT	[	312
+EVENT	]	313
+
+EVENT	@	401
+EVENT	;	409
+EVENT	:	410
+EVENT	_	411
+
+EVENT	SPC	500
+EVENT	ENT	600
+EVENT	BSP	700
+EVENT	ESC	800
+
+EVENT	NKB	900

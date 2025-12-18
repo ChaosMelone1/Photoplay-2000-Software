@@ -1,0 +1,83 @@
+change_address	123
+dataprot_agreement	Persetujuan atas keselamatan data
+details	butir-butir\n
+DP_ALL_cancel	Cancel
+DP_ALL_goon	Go On
+DP_ALL_okay	OK
+DP_ALL_post_headline	Thank you for your registration
+DP_AT_pre_text	data pengawalan mesaj untuk Austria!
+DP_BE_post_text	-
+DP_BE_pre_text	-
+DP_CH_pre_text	bla bla
+DP_DE_pre_text	.
+DP_ES_pre_text	.
+DP_FI_pre_text	-
+DP_GR_pre_text	Data anda sedang diproses oleh pihak penganjur mengikut undang-undang Greek No. 2472/1997 untuk perlindungan data peribadi. Sila tulis kepada fun.net Hellas S.A. untuk butir-butir lanjut.
+DP_IT_post_text	data pengawalan mesaj untuk Italy
+DP_NL_post_text	-
+DP_NL_pre_text	-
+DP_SI_pre_text	(Hanya Slovenia) data pengawalan mesaj sebelum pendaftaran
+ERR_birthdate	Tarikh lahir yang diisi tidak sah atau tidak lengkap
+ERR_city	Nama negeri yang diisi tidak sah atau tidak lengkap.
+ERR_email	Alamat email yang diisi tidak sah.
+ERR_fname	Sila isikan nama anda dahulu.
+ERR_gender	Sila tentukan jantina.
+ERR_input	matlumat salah
+ERR_lname	Sila isikan nama.
+ERR_street	Alamat yang anda isikan tidak lengkap atau ada kehilangan nombor rumah.
+ERR_zip	zip kod ini tidak lengkap.
+exp_idnumber	Gunakan monbor ID peribadi di Photo Plays yang anda tidak pernah anda gunakan.
+female	perempuan
+ID_number	nombor ID
+idexp_birth	tarikh lahir pemain
+idexp_check	semak jumlah
+idexp_country	negara
+idexp_init	Nama singkat pemain
+idexp_zip	ZIP kod
+INP_pincode	Nombor pin anda ( 4 nombor)
+male	lelaki
+portal_login	tanda perakuan
+registration_explaination	Sila isikan nama samaran dan kod PIN rahsia anda untuk mendaftar.Anda boleh menggunakan tarikh lahir atau nombor telefon anda sebagai kod PIN.
+registration_headline	Pendaftaran
+regselect	Anda ingin mendaftar ke Photo Play ini buat kali pertama! Jika anda pemain baru, sila isikan alamat penuh dan jika anda pemain yang sudah berdaftar, gunakan nombor ID anda untuk bermain.
+regselect_full_button	Saya adalah pemain baru dan ingin berdaftar untuk Photo Play net.
+regselect_id_button	Saya sudah mendaftar dan ingin menggunakan nombor ID saya untuk bermain.
+turnoff_final	Penutupan terakhir :
+turnoff_msg	Photo Play net telah terlepas kegiatan dari Photo Play ini. Sila hubungi pengurus.
+attention	PERHATIAN!
+cancel	"Batal"
+changegame	tukar permainan
+credits	kredit
+everythingright	adakah semua yang diisikan betul?
+exit	keluar
+explaination	keterangan
+goback	semula
+hello	hello
+info	informasi
+information	informasi
+INP_birthdate	Hari kelahiran hari, bulan, tahun
+INP_city	alamat -> Bandar
+INP_email	alamat email
+INP_firstname	nama pertama pemain
+INP_gender	jantina
+INP_lastname	nama terakhir pemain
+INP_locationname	nama tempat/pub/bar
+INP_nickname	nama gelaran pemain
+INP_street	alamat -> lorong
+INP_telefon	nombor telefon
+INP_zip	alamat -> nama pendek untuk ZIP-Code
+INP_zipcode	ZIP kod
+insertmoney	Sila masukkan duit
+month_long	januari,februari,march,april,mei,jun,julai,ogos,september,oktober,november,disember
+month_short	jan.,feb.,mar.,apr.,mei,jun.,jul.,ogos.,sep.,okt.,nov.,dis.
+nickname	gelaran
+no	tidak
+OK	OK
+optional	opsional
+page	muka surat
+play	main
+playgame	main
+pleasewait	sila tunggu
+reallywantquit	Anda benar mahu berhenti?
+time	masa
+yes	ya

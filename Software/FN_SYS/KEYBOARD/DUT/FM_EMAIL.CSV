@@ -1,0 +1,121 @@
+REM	-------------------------------------------------------------------
+REM	Standard Keyboard - Groﬂbuchstaben - DEUTSCH
+REM	-------------------------------------------------------------------
+
+REM	-------------------------------------------------------------------
+REM	Language
+
+REM	-------------------------------------------------------------------
+REM	ImgNr	ImageGrafix	
+
+IMAGE	1	\fn_sys\buttons\FMnormal.pcx
+IMAGE	2	\fn_sys\buttons\FMenter.pcx
+IMAGE	3	\fn_sys\buttons\FMbacksp.pcx
+IMAGE	5	\fn_sys\buttons\FMexit.pcx
+
+REM	-------------------------------------------------------------------
+REM	FontNr	Flng	Fstyle	Fsize	Fcolor
+
+FONT	1	DUT	arial	18	15
+FONT	2	DUT	unicon	14	15
+
+REM	-------------------------------------------------------------------
+REM	KeyNR	ImgNr	PosX	PosY	FontNr	Text
+
+KEY	101	1	40	245	1	1
+KEY	102	1	87	245	1	2
+KEY	103	1	134	245	1	3
+KEY	104	1	181	245	1	4
+KEY	105	1	228	245	1	5
+KEY	106	1	275	245	1	6
+KEY	107	1	322	245	1	7
+KEY	108	1	369	245	1	8
+KEY	109	1	416	245	1	9
+KEY	111	1	463	245	1	0
+
+KEY	201	1	50	290	1	q
+KEY	202	1	97	290	1	w
+KEY	203	1	144	290	1	e
+KEY	204	1	191	290	1	r
+KEY	205	1	238	290	1	t
+KEY	206	1	285	290	1	y
+KEY	207	1	332	290	1	u
+KEY	208	1	379	290	1	i
+KEY	209	1	426	290	1	o
+KEY	211	1	473	290	1	p
+
+KEY	301	1	60	335	1	a
+KEY	302	1	107	335	1	s
+KEY	303	1	154	335	1	d
+KEY	304	1	201	335	1	f
+KEY	305	1	248	335	1	g
+KEY	306	1	295	335	1	h
+KEY	307	1	342	335	1	j
+KEY	308	1	389	335	1	k
+KEY	309	1	436	335	1	l	
+KEY	310	1	483	335	1	_	
+
+KEY	401	1	45	380	1	@
+KEY	402	1	92	380	1	z
+KEY	403	1	139	380	1	x
+KEY	404	1	186	380	1	c
+KEY	405	1	233	380	1	v
+KEY	406	1	280	380	1	b
+KEY	407	1	327	380	1	n
+KEY	408	1	374	380	1	m
+KEY	409	1	421	380	1	.
+KEY	410	1	468	380	1	-
+
+KEY	600	2	530	290	1
+KEY	700	3	515	245	1	
+KEY	800	5	478	425	2	<cancel>
+
+REM	-------------------------------------------------------------------
+REM	EventID	Keys
+
+EVENT	1	101
+EVENT	2	102
+EVENT	3	103
+EVENT	4	104
+EVENT	5	105
+EVENT	6	106
+EVENT	7	107
+EVENT	8	108
+EVENT	9	109
+EVENT	0	111
+
+EVENT	a	301
+EVENT	b	406
+EVENT	c	404
+EVENT	d	303
+EVENT	e	203
+EVENT	f	304
+EVENT	g	305
+EVENT	h	306
+EVENT	i	208
+EVENT	j	307
+EVENT	k	308
+EVENT	l	309
+EVENT	m	408
+EVENT	n	407
+EVENT	o	209
+EVENT	p	211
+EVENT	q	201
+EVENT	r	204
+EVENT	s	302
+EVENT	t	205
+EVENT	u	207
+EVENT	v	405
+EVENT	w	202
+EVENT	x	403
+EVENT	y	206
+EVENT	z	402
+
+EVENT	_	310
+EVENT	.	409
+EVENT	-	410
+EVENT	@	401
+
+EVENT	RET	600
+EVENT	BSP	700
+EVENT	ESC	800

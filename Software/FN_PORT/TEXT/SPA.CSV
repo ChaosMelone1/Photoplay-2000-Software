@@ -1,0 +1,83 @@
+change_address	Al inscribirte has introducido una dirección errónea. Por favor, tómate un poco de tiempo y rellénala correctamente. Sin la dirección correcta, no podemos enviarte información sobre Photo Play net y tampoco puedes participar en el TROPHY.
+dataprot_agreement	Acuerdo para la protección de datos
+details	Detalles
+DP_ALL_cancel	Cancel
+DP_ALL_goon	Go On
+DP_ALL_okay	OK
+DP_ALL_post_headline	Gracias por tu registro.
+DP_AT_pre_text	-
+DP_BE_post_text	-
+DP_BE_pre_text	-
+DP_CH_pre_text	-
+DP_DE_pre_text	-
+DP_ES_pre_text	Tus datos serán tratados de manera confidencial y solo se utilizarán para la elaboración de la clasificación. Para más información ponte en contacto con fun.net Service GmbH.
+DP_FI_pre_text	-
+DP_GR_pre_text	The organizer is engaged to process your data, according to Greek Law No. 2472/1997 for protecting personal-nature data. For any further details you may write a letter to fun.net Hellas S.A.
+DP_IT_post_text	-
+DP_NL_post_text	-
+DP_NL_pre_text	-
+DP_SI_pre_text	-
+ERR_birthdate	La fecha de nacimiento no es válida o no está completa.
+ERR_city	El nombre de la ciudad no es válido
+ERR_email	La dirección de email no es válida
+ERR_fname	Por favor, escribe tu nombre!
+ERR_gender	Por favor, especificar sexo.
+ERR_input	Dato erróneo
+ERR_lname	Por favor, escribe tu apellido
+ERR_street	La dirección es incorrecta o le falta el número!
+ERR_zip	Este código postal no es válido!
+exp_idnumber	Use su número de inscripción si la máquina no le reconoce.
+female	mujer
+ID_number	No. de Incripción
+idexp_birth	Fecha de cumpleaños del jugador
+idexp_check	clave aleatoria
+idexp_country	clave de país
+idexp_init	Iniciales del jugador
+idexp_zip	Código postal
+INP_pincode	Clave personal (4 dígitos)
+male	hombre
+portal_login	Inscríbete
+registration_explaination	Por favor, introduce tu mote y tu clave personal para inscribirte. Como clave personal puedes utilizar tu cumpleaños o tu número de teléfono, por ejemplo.
+registration_headline	Inscripción
+regselect	Vas a inscribirte en este Photo Play por primera vez! Si eres un nuevo jugador, debes indicar todos tus datos, si ya te has inscrito en Photo Play net, utiliza tu código personal para jugar.
+regselect_full_button	Soy un nuevo jugador, y me gustaría inscribirme en Photo Play net.
+regselect_id_button	Ya estoy inscrito y usaré mi código personal para jugar.
+turnoff_final	Desconexión total
+turnoff_msg	Photo Play net ha sido desactivado en esta máquina. Por favor contacte con nuestra oficina.
+attention	Atención!!
+cancel	Cancelar
+changegame	Cambiar juego
+credits	Créditos
+everythingright	¿Son los datos correctos?
+exit	Salir
+explaination	Explicación
+goback	Volver
+hello	Hola
+info	Información
+information	Información
+INP_birthdate	cumpleaños
+INP_city	Ciudad
+INP_email	E-mail
+INP_firstname	Nombre
+INP_gender	Sexo
+INP_lastname	Apellido
+INP_locationname	Nombre del local
+INP_nickname	Sobrenombre
+INP_street	Dirección
+INP_telefon	Teléfono
+INP_zip	C.P.
+INP_zipcode	Código Postal
+insertmoney	Inserte la moneda por favor!
+month_long	Enero,Febrero,Marzo,Abril,Mayo,Junio,Julio,Agosto,Septiembre,Octubre,Noviembre,Diciembre
+month_short	Ene.,Feb.,Mar.,Abr.,May.,Jun.,Jul.,Ago.,Sep.,Oct.,Nov.,Dic.
+nickname	Sobrenombre
+no	no
+OK	OK
+optional	opcional
+page	página
+play	Jugar
+playgame	Juegue
+pleasewait	Espere por favor
+reallywantquit	¿Desea finalizar?
+time	tiempo
+yes	Si

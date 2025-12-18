@@ -1,0 +1,84 @@
+ASK_devicelocation	di mana mesin Photo Play ditempatkan
+ASK_dialinsettings	Bagaimana Photo Play disambungkan kepada rangkaian?
+ASK_operatorident	siapakah operator?
+autodatatrans	pemancaran data automatik
+autodatatrans_exp	Sila pilih pemancaran data automatik apabila indikasi diberikan
+basicsettings	Persediaan asas
+datatransmission	Pemancaran data
+dial_pulse	putaran PULSE
+dial_tone	putaran TONE
+funnetsetup	Photo Play net settings
+HL_datatrans	transmissi data
+HL_statsday	statistik harian
+HL_sysdata	informasi sistem
+HL_updates	received updates
+INP_dialmode	bagaimana modem harus diputar - PULSE atau TONE
+INP_dialmode_exp	Keterangan: bagaimana modem harus diputar - PULSE atau TONE
+INP_externalline	nombor yang awak harus putar untuk mendapatkan telefon luar
+INP_externalline_exp	Kerangan: apakah nombor yang harus diputar untuk mendapatkan telefon luar
+INP_licencenumber	nombor licence untuk operator
+INP_licencenumber_exp	Keterangan: apakah nombor lisen dan kenapakah harus di masukkan?
+INP_locinput_exp	Keterangan: Kenapakah dan bagaimanakah harus dimasukan 
+INP_password	nama keselamatan
+INP_password_exp	In order to avoid abuse of your license number, please enter your secret password.
+INP_popnumber	Nombor telefon Photo Play
+INP_popnumber_exp	Select the telephone number best suitable for you. The telephone number which can be used depends on your location.
+missinghousenumb	Anda telah terlupa untuk mengisikan nombor rumah anda.
+modeminit	Modem Init
+modeminit_exp	In order to adapt the modem ideally for this location, you can input a modem init command recommend on a fun.net technician.
+modemresponse	pembalasan modem
+operatorpassword	Operator-Password
+plsenterppser	please enter a valid serial number for this Photo Play.
+plsenterpwd	please enter your password
+ppserialnumber	Photo Play Serial Number
+ppserialnumber_exp	To offer our customers an optimal service, we would like to ask you for the serial number of this Photo Play. ( see on the backside of the machine )
+reportdatatrans	Analysis of the last data transmission
+SB_datatrans	data-\ntransmission
+SB_funnetinfo	Photo Play net information
+SB_register	Photo Play net registration
+startdatatrans	start data transmission
+success_no	failed
+success_yes	successfull
+transbetween	data transmission between %s and %s
+unknown	unknown
+wronglicnumb	The license number you have entered is wrong !
+wrongpubadr	Please enter the right address of this Photo Play.
+wrongpubname	Please enter the right name of the location.
+wrongzip	The zip-code you have entered is wrong !
+attention	PERHATIAN!
+cancel	"Batal" 
+changegame	tukar permainan
+credits	kredit
+everythingright	adakah semua yang diisikan betul?
+exit	keluar
+explaination	keterangan
+goback	semula
+hello	hello
+info	informasi
+information	informasi
+INP_birthdate	Hari kelahiran hari, bulan, tahun
+INP_city	alamat -> Bandar
+INP_email	alamat email
+INP_firstname	nama pertama pemain
+INP_gender	jantina
+INP_lastname	nama terakhir pemain
+INP_locationname	nama tempat/pub/bar
+INP_nickname	nama gelaran pemain
+INP_street	alamat -> lorong
+INP_telefon	nombor telefon
+INP_zip	alamat -> nama pendek untuk ZIP-Code
+INP_zipcode	ZIP kod
+insertmoney	Sila masukkan duit
+month_long	januari,februari,march,april,mei,jun,julai,ogos,september,oktober,november,disember
+month_short	jan.,feb.,mar.,apr.,mei,jun.,jul.,ogos.,sep.,okt.,nov.,dis.
+nickname	nickname
+no	no
+OK	OK
+optional	optional
+page	page
+play	play
+playgame	play
+pleasewait	please wait
+reallywantquit	Do you really want to quit ?
+time	time
+yes	yes

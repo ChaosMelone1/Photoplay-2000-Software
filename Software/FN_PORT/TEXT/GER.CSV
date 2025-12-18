@@ -1,0 +1,83 @@
+change_address	Du hast bei Deiner Anmeldung eine ungültige Adresse eingegeben. Bitte nimm Dir kurz Zeit und stelle sie richtig. Mit einer falschen Adresse erhältst Du keine Photo Play net Informationen per Post, und keine ID-Karte die Dich als Photo Play net Spieler ausweist.
+dataprot_agreement	Datenschutzvereinbarung
+details	Details
+DP_ALL_cancel	Abbrechen
+DP_ALL_goon	Weiter
+DP_ALL_okay	OK
+DP_ALL_post_headline	Danke für deine Anmeldung
+DP_AT_pre_text	Du beauftragst den Veranstalter Deine Daten auf Basis des österreichischen Datenschutzrechtes zu verarbeitet. Unsere DVR Nr. ist 0362913. Anfragen zu Deinen Daten bitte schriftlich an fun.net Service GmbH!
+DP_BE_post_text	-
+DP_BE_pre_text	-
+DP_CH_pre_text	Deine Daten werden vertraulich behandelt und nur zur Erstellung der Ranglisten und der Kommunikation zwischen fun.net Switzerland und Dir verwendet. Für Auskünfte wende Dich bitte an fun.net Switzerland Service GmbH!
+DP_DE_pre_text	Du beauftragst den Veranstalter Deine Daten auf Basis des deutschen Datenschutzrechtes zu verarbeitet. Anfragen zu Deinen Daten bitte schriftlich an fun.net Germany GmbH!
+DP_ES_pre_text	-
+DP_FI_pre_text	-
+DP_GR_pre_text	-
+DP_IT_post_text	Hiermit genehmige ich, dass fun.net Italia S.r.l. meine Daten fuer das Abhalten eines Turniersystems und fuer das Zusenden von Werbematerial verwendet. Gemaess dem Gesetz 675/96, Art. 13 habe ich jederzeit das Recht, meine Daten einsehen zu koennen, Aenderungen veranlassen zu koennen und.  Weiters kann ich auch meine Daten loeschen lassen oder jederzeit diese Genehmigung widerrufen (mittels schriftlicher Mitteilung an fun.net Italia Srl).
+DP_NL_post_text	-
+DP_NL_pre_text	-
+DP_SI_pre_text	-
+ERR_birthdate	Das Geburtsdatum ist ungültig oder nicht vollständig.
+ERR_city	Der Name des Ortes den Du eingegeben hast ist ungültig.
+ERR_email	Die eingegeben Emailadresse ist ungültig.
+ERR_fname	Bitte gib Deinen Vornamen ein.
+ERR_gender	Bitte entscheide Dich ob Du männlich oder weiblich bist.
+ERR_input	Eingabefehler
+ERR_lname	Bitte gib Deinen Nachnamen ein.
+ERR_street	Die eingegebene Adresse ist ungültig oder es fehlt die Hausnummer.
+ERR_zip	Die eingegebene Postleitzahl ist ungültig.
+exp_idnumber	Mit deiner persönlichen ID-Nummer kannst du dich auf Photo Plays anmelden, auf denen du noch nicht bekannt bist.
+female	weiblich
+ID_number	ID-Nummer
+idexp_birth	Spieler-Geburtstag
+idexp_check	Prüfsumme
+idexp_country	Länderkürzel
+idexp_init	Spieler-Initialen
+idexp_zip	Postleitzahl
+INP_pincode	mein PIN-Code ( 4 Ziffern )
+male	männlich
+portal_login	Anmelden
+registration_explaination	Gib Deinen Spitznamen und einen geheimen PIN-Code ein um Dich anzumelden. Als PIN-Code kannst Du z.B. einen Geburtstag oder eine Telefonnummer verwenden.
+registration_headline	Anmeldung
+regselect	Du meldest Dich heute zum ersten Mal auf diesem Photo Play an! Wenn Du ein neuer Spieler bist mußt Du Dich mit Deiner vollständigen Adresse anmelden. Wenn Du bereits im Photo Play net angemeldet bist, verwende deine ID-Nummer um hier spielen zu können.
+regselect_full_button	Ich bin ein neuer Spieler und möchte mich für Photo Play net anmelden.
+regselect_id_button	Ich habe mich bereits angemeldet und verwende deshalb meine ID-Nummer.
+turnoff_final	endgültige Abschaltung:
+turnoff_msg	Auf diesem Photo Play wurde Photo Play net deaktiviert. Bitte wende Dich an das Personal.\n
+attention	ACHTUNG !
+cancel	Abbrechen
+changegame	Spiel wechseln
+credits	Kredite
+everythingright	Sind alle Angaben richtig ?
+exit	Exit
+explaination	Erklärung
+goback	zurück
+hello	Hallo
+info	Info
+information	Informationen
+INP_birthdate	Geburtsdatum
+INP_city	Ort
+INP_email	Email
+INP_firstname	Vorname
+INP_gender	Geschlecht
+INP_lastname	Nachname
+INP_locationname	Lokalname
+INP_nickname	mein Spitzname
+INP_street	Straße + Nr.
+INP_telefon	Telefon
+INP_zip	PLZ
+INP_zipcode	Postleitzahl
+insertmoney	Bitte Geld einwerfen !
+month_long	Jänner,Februar,März,April,Mai,Juni,Juli,August,September,Oktober,November,Dezember
+month_short	Jan.,Feb.,März,April,Mai,Juni,Juli,Aug.,Sep.,Okt.,Nov.,Dez.
+nickname	Spitzname
+no	Nein
+OK	OK
+optional	optional
+page	Seite
+play	Spielen
+playgame	Spielen
+pleasewait	Bitte warten
+reallywantquit	Willst Du wirklich abbrechen ?
+time	Zeit
+yes	Ja

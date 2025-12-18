@@ -1,0 +1,67 @@
+deletefunmail	真的要刪除這封郵件嗎?
+email_to	寄信給%s
+emailrecipient	收件者電子郵件地址
+emailrecipient_exp	請輸入收件人的電子郵件地址
+funmail_birthdayletter	生日快樂!!\n\n耶誕節,情人節,國慶日,除夕...一年之中有很多個大日子,但是最重要的日子應該要算是您的生日了。\nPhotoPlay Net小組在此祝您心想事成,萬事如意,和朋友們共渡一個快樂,溫馨的生日party。\nPhotoPlay Net小組 敬上
+funmail_birthdaylettername	生日快樂!!
+funmail_receiver1	發個有趣的電子郵件,讓您的朋友驚喜一下...或是
+funmail_receiver2	發個好玩的訊息給其他在PhotoPlay網路上的玩家...或是
+funmail_receiver3	跟PhotoPlay管理小組說一說您的意見!
+funmail_to	寄fun.mail給%s
+funmail_welcomeletter	您好!!\n\n歡迎加入這個您前所未見的網路世界,您可以在PhotoPlay Net裡玩遊戲、參加比賽,並且結交新的朋友。再次歡迎您成為網路世界裡的一員。\nMasters競賽:誰會是冠軍?向其他參賽者展現您頂尖的遊戲技巧,或是要寫封fun.mail、寄張電子賀卡?還不只這些,fun.news隨時讓您知道最新、最流行的大小事情。\n別再看了,趕緊去發掘屬於您的PhotoPlay Net吧!\nPhotoPlay Net小組 敬上
+funmail_welcomelettername	歡迎加入PP-Net
+funmailpreview	預視郵件內容
+funmailquit	確定離開?
+mailaction_answer	回信
+mailaction_del	刪除郵件
+mailaction_read	讀取郵件
+newmail_none	讀取舊郵件
+newmail_one	您有一封新郵件!
+newmail_some	您有%d封新郵件!
+pay4mail	您每天只能寄一封免費的fun.mail給PhotoPlay Net小組,從第二封開始,我們將會從您目前的點數中扣除一點。當然,只要等到明天,您就可以再寄一封免費信件告訴我們您想要說的話。
+pay4mail_headline	請注意!本封fun.mail需付費...
+selectmailplayer	請從清單裡挑選郵件收件者
+selmailbackgr	請選擇郵件的背景圖片
+sendfunmail	送出郵件
+sentfunmail	感謝您使用郵件系統!記得回來檢查您的信箱,看看是不是有人回信給您哦...
+sentfunmail_getonefree	感謝您使用fun.mail系統!您將可以再寄一封信,而且是免費的哦!! :)
+whogetsmail	今天準備傳送郵件給誰呢?
+writefunmail	撰寫郵件
+wrongemailaddress	郵件地址錯誤,請再檢查一遍
+attention	注意!!!
+cancel	取消
+changegame	選擇其他遊戲
+credits	點數
+everythingright	確定所有資料都輸入正確?
+exit	離開
+explaination	說明
+goback	回到上個步驟
+hello	您好
+info	情報
+information	情報
+INP_birthdate	生日
+INP_city	縣市
+INP_email	E-mail
+INP_firstname	名字
+INP_gender	性別
+INP_lastname	姓氐
+INP_locationname	本場所名稱
+INP_nickname	玩家代號
+INP_street	街道名稱 + 號碼
+INP_telefon	電話
+INP_zip	郵遞區號
+INP_zipcode	郵遞區號
+insertmoney	請投幣!
+month_long	一月,二月,三月,四月,五月,六月,七月,八月,九月,十月,十一月,十二月
+month_short	一月,二月,三月,四月,五月,六月,七月,八月,九月,十月,十一月,十二月
+nickname	玩家代號
+no	否
+OK	是
+optional	非必要項目
+page	頁數
+play	遊戲開始
+playgame	遊戲開始
+pleasewait	請稍候
+reallywantquit	確定結束遊戲?
+time	時間
+yes	是

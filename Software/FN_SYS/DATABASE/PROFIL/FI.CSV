@@ -1,0 +1,14 @@
+ZIPkb	Z
+cred_masters	100
+cred_funmail	100
+time_funmail	240
+MST_info1	mst_info_masters
+MST_info2	mst_info_rankings
+MST_info3	mst_info_upanddown
+MST_info4	mst_info_points
+MST_info5	mst_info_prizes
+MST_info6	mst_info_law
+DP_pre_CANCEL	cancel
+DP_pre_CONTINUE	OK
+DP_pre_headline	dataprot_agreement
+DP_pre_text	DP_FI_pre_text

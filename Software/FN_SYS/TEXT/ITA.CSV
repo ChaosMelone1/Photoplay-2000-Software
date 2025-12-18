@@ -1,0 +1,84 @@
+ASK_devicelocation	Dove si trova questa macchina?
+ASK_dialinsettings	Come comunica questo Photo Play con la rete?
+ASK_operatorident	Chi è l'operatore?
+autodatatrans	Trasmissione automatica dei dati
+autodatatrans_exp	Se non indicato diversamente, selezionare la trasmissione automatica dei dati.
+basicsettings	Regolazioni base
+datatransmission	Trasmissione dati
+dial_pulse	a impulsi
+dial_tone	a toni
+funnetsetup	Installazione Photo Play net
+HL_datatrans	trasmissione dati
+HL_statsday	statistiche giornaliere
+HL_sysdata	Informazioni sistema
+HL_updates	Aggiornamenti ricevuti
+INP_dialmode	Trasmissione 
+INP_dialmode_exp	La maggior parte dei sistemi di telefonia trasmette a toni, a volte i sistemi più vecchi utilizzano ancora la trasmissione a toni.
+INP_externalline	numero per linea esterna
+INP_externalline_exp	Se questo Photo Play è collegato ad un centralino, bisogna inserire un numero che permetta di accedere alla linea esterna.
+INP_licencenumber	numero licenza
+INP_licencenumber_exp	Inserire il numero di licenza che fun.net vi ha assegnato, per comunicare che questo Photo Play appartiene a voi.
+INP_locinput_exp	E' molto importante inserire l'indirizzo del locale correttamente! Se attivate 2 o più macchine nello stesso locale, prestate attenzione nell'immettere gli stessi dati in tutte le macchine!
+INP_password	Password
+INP_password_exp	Per evitare abusi sulla vostra licenza, inserite la password segreta che vi ha concesso fun.net.
+INP_popnumber	Photo Play net - numero di telefono
+INP_popnumber_exp	Selezionare il numero di telefono idoneo: il numero da utilizzare dipende dal locale in cui si dovranno trasmettere i dati.
+missinghousenumb	Avete dimenticato di inserire il numero civico!
+modeminit	Modem Init
+modeminit_exp	Per adattare il modem nel modo migliore per il locale, è possibile immettere un comando di inizializzazione modem chiedendo il supporto ad un tecnico fun.net 
+modemresponse	risposta modem
+operatorpassword	Password operatore
+plsenterppser	Inserire un numero di serie valido per questo Photo Play.
+plsenterpwd	Inserire la password
+ppserialnumber	Numero di serie Photo Play
+ppserialnumber_exp	Per offrire ai nostri clienti un servizio ottimale, Vi chiediamo il numero di serie di questo Photo Play. (vedere sul retro della macchina)
+reportdatatrans	Analisi dell'ultima trasmissione dati
+SB_datatrans	trasmissione\ndati
+SB_funnetinfo	Informazioni Photo Play net
+SB_register	Inserimento\ndati
+startdatatrans	Inizia la trasmissione dati
+success_no	errore
+success_yes	OK
+transbetween	Trasmissione dati tra le   e le 
+unknown	sconosciuto
+wronglicnumb	Numero di licenza non valido!
+wrongpubadr	Inserire l'indirizzo corretto di questo Photo Play.
+wrongpubname	Inserire il nome corretto del locale.
+wrongzip	Codice postale non valido!
+attention	ATTENZIONE!
+cancel	Annullare
+changegame	Cambiare gioco
+credits	Crediti
+everythingright	Tutti i dati sono corretti?
+exit	Terminare
+explaination	Spiegazioni
+goback	Indietro
+hello	Benvenuti
+info	Info
+information	informazioni
+INP_birthdate	Data di nascita
+INP_city	Città
+INP_email	e-mail
+INP_firstname	Nome
+INP_gender	Sesso
+INP_lastname	Cognome
+INP_locationname	Nome del Locale
+INP_nickname	Soprannome
+INP_street	Via + n°
+INP_telefon	Telefono
+INP_zip	CAP
+INP_zipcode	Codice postale
+insertmoney	Prego inserire i crediti!
+month_long	gennaio,febbraio,marzo,aprile,maggio,giugno,luglio,agosto,settembre,ottobre,novembre,dicembre
+month_short	gen.,feb.,mar.,apr.,mag.,giu.,lug.,ago.,sett.,ott.,nov.,dic.
+nickname	soprannome
+no	no
+OK	OK
+optional	facoltativo
+page	pagina
+play	giocare
+playgame	giocare
+pleasewait	attendere prego
+reallywantquit	Vuoi davvero terminare il gioco?
+time	tempo
+yes	si

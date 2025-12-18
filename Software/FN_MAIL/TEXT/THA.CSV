@@ -1,0 +1,67 @@
+deletefunmail	คุณจะลบ ฟันเมลล์จริงๆหรือ?
+email_to	ส่งอีเมลล์ถึง %s
+emailrecipient	e-mail address ของผู้รับ
+emailrecipient_exp	โปรดใส่ e-mail address ของผู้รับที่คุณต้องการส่งฟันเน็ตไปถึง
+funmail_birthdayletter	สุขสันต์วันเกิด!\nความรักในเบอร์ลิน เทศกาลในริโอ มาสเตอร์เกม การแข่งขันฟุตบอลระดับโลก ทุกอย่างล้วนมีความหมายทั้งสิ้น แต่สิ่งที่สำคัญที่สุดวันเกิดของคุณ คณะผู้จัดทำขออวยพรให้คุณมีความสุขกับเพื่อนฝูง มีเค็กมากมาย และมีแต่รอยยิ้ม ขอให้วันนี้เป็นวันดีของคุณ!\nคณะผู้จัดทำ Photo Net ;-)
+funmail_birthdaylettername	สุขสันต์วันเกิดค่ะ!!!
+funmail_receiver1	แปลกใจมั๊ยจ๊ะ เพื่อนของคุณส่งจดหมายอิเล็คโทรนิคมาให้ หรือ.....
+funmail_receiver2	ส่งข้อความถึงผู้เล่น Photo Play คนอื่นๆ, หรือ....
+funmail_receiver3	ให้บอกสำนักงาน Photo Play ว่าคุณอยากพูดอะไร!
+funmail_to	ส่ง fun.mail ถึง%s
+funmail_welcomeletter	เฮ่ !!\nเล่เข้ามา เชิญเข้ามาร่วมสนุกกับกาารเป็นสมาชิกเล่นเกมกับมาสเตอร์ เพื่อค้นหาเพื่อนๆ และท้าทายความสามารถของคุณในการแข่งขันรอบโลก หรือคุณจะส่งจดหมายอิเล็คโทรนิคหรือการ์ดอิเล็คโทรนิคให้เพื่อนๆ พร้อมกับอ่านข่าวอิเล็คโทรนิคจากรอบโลกที่คุณอยากรู้\nแล้วคุณจะประหลาดใจและสนุกกับการเล่น Photo Play! ลองดูสิ!
+funmail_welcomelettername	ยินดีต้อยรับสู่ PP-net
+funmailpreview	ภาพก่อนแสดง
+funmailquit	คุณต้องการที่จะออกจริงหรือ?
+mailaction_answer	คำตอบ
+mailaction_del	ลบ
+mailaction_read	อ่าน
+newmail_none	อ่านจดหมายจากฟันเมลล์
+newmail_one	คุณมีจดหมายใหม่หนึ่งฉบับ !
+newmail_some	คุณมีจดหมายใหม่ %d ฉบับ
+pay4mail	คุณสามารถที่จะส่ง fun.mail ได้ฟรีหนึ่งครั้งในหนึ่งวัน ถ้าคุณต้องการส่งฉบับที่สอง คุณจำเป็นที่จะต้องจ่ายค่าส่งตามปกติ ขอบคุณค่ะ
+pay4mail_headline	โปรดทราบ! คุณสามารถส่ง fun.mail ได้ฟรีวันละหนึ่งครั้งเท่านั้น 
+selectmailplayer	กรุณาเลือกผู้เล่นที่คุณต้องการจะส่งจดหมายไปถึง
+selmailbackgr	เลือกฉากหลังของคุณเพื่อที่จะใช้ส่ง fun"mail
+sendfunmail	ส่ง fun.mail
+sentfunmail	ขอบคุณที่ใช้บริการ fun.mail แล้วมาใช้บริการอีกนะคะ
+sentfunmail_getonefree	ขอบคุณที่ใช้บริการ fun.mail คุณได้ส่งฟรีอีกหนึ่งครั้งค่ะ
+whogetsmail	ใครคือคนที่คุณจะส่งการ์ดสนุกๆไปให้ในวันนี้?
+writefunmail	เขียน ฟัน.เมลล์
+wrongemailaddress	คุณใส่ที่อยู่จอหมายอิเล็คโทรนิคไม่ถูกต้อง กรุณาตรวจสอบอีกครั้ง
+attention	ตั้งใจให้ดี
+cancel	ยกเลิก
+changegame	เปลี่ยนเกม
+credits	เครดิต
+everythingright	ยืนยันข้อมูล?
+exit	ออก
+explaination	คำอธิบาย
+goback	ย้อนกลับ
+hello	สวัสดีค่ะ
+info	ข้อมูล
+information	ข้อมูลข่าวสาร
+INP_birthdate	วันเกิด
+INP_city	เขต
+INP_email	จดหมายอิเล็คโทรนิค
+INP_firstname	ชื่อจริง
+INP_gender	เพศ
+INP_lastname	นามสกุล
+INP_locationname	ชื่อผับ
+INP_nickname	ชื่อเล่น
+INP_street	ถนน
+INP_telefon	โทรศัพท์
+INP_zip	รหัส
+INP_zipcode	รหัสไปรษณีย์
+insertmoney	กรุณาใส่เหรียญ !
+month_long	มกราคม,กุมภาพันธ์,มีนาคม,เมษายน,พฤษภาคม,มิถุนายน,กรกฏาคม,สิงหาคม,กันยายน,ตุลาคม,พฤษจิกายน,ธันวาคม
+month_short	ม.ค,ก.พ,มี.ค,เม.ย,พ.ค,มิ.ย,ก.ค,ส.ค,ก.ย,ต.ค,พ.ย,ธ.ค
+nickname	ชื่อเล่น
+no	ไม่
+OK	ตกลง
+optional	ตัวเลือก
+page	หน้า
+play	เล่น
+playgame	เล่น
+pleasewait	กรุณารอสักครู่
+reallywantquit	คุณต้องการที่จะเลิกจริงๆหรือ?
+time	เวลา
+yes	ใช่

@@ -1,0 +1,83 @@
+change_address	Je hebt bij jouw aanmelding een ongeldige adres ingegeven. Neem de tijd en verander het adres. Met een verkeerd adres ontvang je geen Photo Play net informatie per post en ben je voor deelname van de TROPHY uitgesloten.
+dataprot_agreement	Data beschermingsovereenkomst
+details	Details
+DP_ALL_cancel	Afbreken
+DP_ALL_goon	Verder
+DP_ALL_okay	Accoord
+DP_ALL_post_headline	Dank je voor jouw aanmelding
+DP_AT_pre_text	-
+DP_BE_post_text	Dank je voor jouw aanmelding. Deze informatie is bestemd voor fun.net Nederland B.V. - Kraaivenstraat 13 - 5048 AB - Tilburg - Nederland. Funnet kan deze informatie overmaken aan derden met inachtname van de bepalingen van de wet op de privacy. In de toepassing van de privacy wetgeving heb je ten allen tijde het recht op toegang en op verbetering van de persoonsgegevens. Door op OK te drukken kun je deelnemen aan het internationale en interactieve Photo Play competitie systeem - MASTERS. Indien je dit niet wenst en niet mee wilt spelen, klik je nu op afbreken. Veel succes met unieke MASTERS Worldwide Championship!
+DP_BE_pre_text	Het MASTERS-team heeft jouw volledige en correcte naam en adres nodig. Deze informatie laat ons toe om je jouw persoonlijke MASTERS ID-kaart te bezorgen. Deze  informatie zal gebruikt worden om met jouw eigen naam in het klassement van de wedstrijd te worden opgenomen en om je op de hoogte te brengen van de organisatie van nieuwe activiteiten en/of spelen.
+DP_CH_pre_text	-
+DP_DE_pre_text	-
+DP_ES_pre_text	-
+DP_FI_pre_text	-
+DP_GR_pre_text	The organizer is engaged to process your data, according to Greek Law No. 2472/1997 for protecting personal-nature data. For any further details you may write a letter to fun.net Hellas S.A.
+DP_IT_post_text	-
+DP_NL_post_text	Door op akkoord te drukken machtig je fun.net Nederland B.V. jouw persoonsgegevens te gebruiken met inachtneming van de Wet Persoonsregistratie (resp. de Wet bescherming Persoonsgegevens).
+DP_NL_pre_text	Het MASTERS-team heeft jouw volledige en correcte naam en adres nodig om je met je eigen naam te klasseren op de ranglijst en om aan jou je persoonlijke MASTERS ID-kaart per post te kunnen versturen. Optioneel om in te vullen zijn je telefoonnummer en email-adres.
+DP_SI_pre_text	In compliance with the provisions of the Law for the protection of personal data ( Offical Gazette RS no. 59/99 ) I allow the company fun.net to keep, maintain and process my personal data ( name, surname, birth date, sex, permanent or temporary residence,... ) and to forward them to other persons for the need of competition (MASTERS) on the machines (Photo Play) for the period of competition. I agree that in compliance with the rules or conditions of the competition a membership card is issued to me.
+ERR_birthdate	Date of birth is invalid or not complete.
+ERR_city	De naam van de plaats is ongeldig.
+ERR_email	Het emailadres is ongeldig.
+ERR_fname	Vul je voornaam in:
+ERR_gender	Wat is je geslacht?
+ERR_input	Invoerfout
+ERR_lname	Vul je achternaam in.
+ERR_street	Het ingegeven adres in ongeldig of het huisnummer ontbreekt!
+ERR_zip	De ingegeven postcode ongeldig!
+exp_idnumber	Gebruik je persoonlijke ID-nummer bij de Photo Play die jou nog niet kent.
+female	vrouwelijk
+ID_number	ID-nummer
+idexp_birth	Speler geboortedag
+idexp_check	Controlesom
+idexp_country	Land code
+idexp_init	Initiale speler
+idexp_zip	Postcode
+INP_pincode	mijn PIN-code (4 cijfers)
+male	man
+portal_login	Aanmelden
+registration_explaination	Voer je bijnaam en PINcode in om je aan te melden. Als PINcode kun je bijvoorbeeld je geboortedag of telefoonnummer nemen.
+registration_headline	Aanmelden
+regselect	Je meldt je voor de eerste keer aan op deze Photo Play! Als je een nieuwe speler bent,moet je je eerst volledig registeren. Als je al  geregistreerd bent gebruik dan je ID-code om te spelen.
+regselect_full_button	Ik ben een nieuwe speler en wil me graag aanmelden voor Photo Play net.
+regselect_id_button	Ik heb me al geregistreerd en gebruik mijn ID-code om te spelen.
+turnoff_final	definitieve afsluiting
+turnoff_msg	Op deze Photo Play is Photo Play net gedeactiveerd. Richt je tot het personeel.
+attention	ATTENTIE!
+cancel	Annuleren
+changegame	Spel veranderen
+credits	Credits
+everythingright	Zijn alle gegevens correct?
+exit	Exit
+explaination	Verklaring
+goback	Ga terug
+hello	Hallo
+info	Info
+information	Informatie
+INP_birthdate	Geboortedatum
+INP_city	Plaats
+INP_email	Email
+INP_firstname	Voornaam
+INP_gender	Geslacht
+INP_lastname	Achternaam
+INP_locationname	Cafénaam
+INP_nickname	mijn bijnaam
+INP_street	Straat + nr.
+INP_telefon	Telefoon
+INP_zip	Code
+INP_zipcode	Postcode
+insertmoney	Geld inwerpen a.u.b.!
+month_long	januari,februari,maart,april,mei,juni,juli,augustus,september,oktober,november,december
+month_short	jan.,feb.,mrt.,apr.,mei.,jun.,jul.,aug.,sep.,okt.,nov.,dec.
+nickname	Bijnaam
+no	nee
+OK	OK
+optional	Optioneel
+page	Pagina
+play	Spelen
+playgame	Speel
+pleasewait	Even wachten a.u.b.
+reallywantquit	Wil je werkelijk stoppen?
+time	tijd
+yes	Ja

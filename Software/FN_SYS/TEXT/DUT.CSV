@@ -1,0 +1,84 @@
+ASK_devicelocation	Waar staat deze machine?
+ASK_dialinsettings	Hoe belt deze Photo Play in?
+ASK_operatorident	Wie is de exploitant?
+autodatatrans	Automatische data overdracht
+autodatatrans_exp	Indien anders aangegeven, selecteer de automatische data overdracht.
+basicsettings	basis instellingen
+datatransmission	Data overdracht
+dial_pulse	Puls
+dial_tone	Toon
+funnetsetup	Photo Play net instellingen
+HL_datatrans	Data overdracht
+HL_statsday	Dagelijkse statistieken
+HL_sysdata	Systeem informatie
+HL_updates	Ontvangen updates
+INP_dialmode	Belinstelling
+INP_dialmode_exp	De meeste telefoonsystemen werken met toon. Bij een oud systeem moet puls gekozen worden.
+INP_externalline	Nummer voor een buitenlijn
+INP_externalline_exp	Als deze Photo Play is aangesloten op een telefooncentrale dan moet je een nummer invoeren voor een buitenlijn
+INP_licencenumber	Licentienummer
+INP_licencenumber_exp	Je hebt een licentienummer ontvangen van fun.net. Voer het nummer in zodat fun.net kan zien van wie deze Photo Play is!
+INP_locinput_exp	Het is belangrijk dat je het juiste adres invoert van de locatie. Als er meerdere Photo Plays op een locatie staan zorg er dan voor dat ze beide precies dezelfde adresgegevens hebben.
+INP_password	Wachtwoord
+INP_password_exp	Om misbruik van je licentienummer te voorkomen, voer je geheime code in.
+INP_popnumber	Photo Play net telefoonnummer
+INP_popnumber_exp	Selecteer het voor jou beste telefoonnummer. Het telefoonnummer dat je kunt gebruiken hangt af van de locatie.
+missinghousenumb	Je bent je huisnummer vergeten!
+modeminit	Modem init
+modeminit_exp	Ten einde de modem ideaal aan te passen voor deze locatie kun je een modem init ingeven. Alleen op aanraden van een fun.net medewerker.
+modemresponse	Modem antwoord
+operatorpassword	Exploitanten wachtwoord
+plsenterppser	Geef een geldig Photo Play serienummer in.
+plsenterpwd	Geef je wachtwoord in.
+ppserialnumber	Photo Play serienummer
+ppserialnumber_exp	Om onze klanten een optimale service te kunnen bieden vragen we om invoering van het serienummer van deze Photo Play (deze is te vinden aan de achterkant van deze automaat).
+reportdatatrans	Analyse van de laatste data-overdracht
+SB_datatrans	Data-\noverdracht
+SB_funnetinfo	Photo Play net informatie
+SB_register	Photo Play net aanmelding
+startdatatrans	start data-overdracht
+success_no	mislukt
+success_yes	succesvol
+transbetween	data-overdracht tussen %s en %s
+unknown	onbekend
+wronglicnumb	Het licentienummer dat je hebt ingegeven is niet correct!
+wrongpubadr	Geef a.u.b. het juiste adres van deze Photo Play in.
+wrongpubname	Geef a.u.b. de juiste naam van deze locatie in.
+wrongzip	Je hebt een foute postcode ingegeven!
+attention	ATTENTIE!
+cancel	Annuleren
+changegame	Spel veranderen
+credits	Credits
+everythingright	Zijn alle gegevens correct?
+exit	Exit
+explaination	Verklaring
+goback	Ga terug
+hello	Hallo
+info	Info
+information	Informatie
+INP_birthdate	Geboortedatum
+INP_city	Plaats
+INP_email	Email
+INP_firstname	Voornaam
+INP_gender	Geslacht
+INP_lastname	Achternaam
+INP_locationname	Cafénaam
+INP_nickname	mijn bijnaam
+INP_street	Straat + nr.
+INP_telefon	Telefoon
+INP_zip	Code
+INP_zipcode	Postcode
+insertmoney	Geld inwerpen a.u.b.!
+month_long	januari,februari,maart,april,mei,juni,juli,augustus,september,oktober,november,december
+month_short	jan.,feb.,mrt.,apr.,mei.,jun.,jul.,aug.,sep.,okt.,nov.,dec.
+nickname	Bijnaam
+no	nee
+OK	OK
+optional	Optioneel
+page	Pagina
+play	Spelen
+playgame	Speel
+pleasewait	Even wachten a.u.b.
+reallywantquit	Wil je werkelijk stoppen?
+time	tijd
+yes	Ja

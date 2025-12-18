@@ -1,0 +1,83 @@
+change_address	Järjestelmä löysi väärän osoitteen. Ole ystävällinen ja tarkista tietosi. Väärän osoitteen käyttäminen tarkoitaa, että sinulle suunnattu Photo Play net-informaatio ei tule perille.
+dataprot_agreement	Tietoturvasopimus
+details	Tunniste
+DP_ALL_cancel	Cancel
+DP_ALL_goon	Go On
+DP_ALL_okay	OK
+DP_ALL_post_headline	Kiitos rekisteröinnistä
+DP_AT_pre_text	_
+DP_BE_post_text	-
+DP_BE_pre_text	-
+DP_CH_pre_text	-
+DP_DE_pre_text	-
+DP_ES_pre_text	-
+DP_FI_pre_text	Kaikkia antamiasi tietoja käsitellään Suomen henkilötietolain mukaisesti. Hyväksyn että antamani tietoja voidaan käyttää suoramarkkinointiin.\n
+DP_GR_pre_text	The organizer is engaged to process your data, according to Greek Law No. 2472/1997 for protecting personal-nature data. For any further details you may write a letter to fun.net Hellas S.A.
+DP_IT_post_text	-
+DP_NL_post_text	-
+DP_NL_pre_text	-
+DP_SI_pre_text	-
+ERR_birthdate	Syntymäpäivämärä on virheellinen tai puutteellinen.
+ERR_city	Paikkakunnan nimi on virheellinen.
+ERR_email	E-mail-osoite on virheellinen.
+ERR_fname	Syötä etunimesi!
+ERR_gender	Syötä sukupuolesi!
+ERR_input	Syöttövirhe
+ERR_lname	Syötä sukunimesi!
+ERR_street	Syöttämäsi osoite on virheellinen tai puutteellinen.
+ERR_zip	Postinumero on virheellinen.
+exp_idnumber	Käytä henkilökohtaista tunnistettasi kun aloitat pelin vieraassa Photo Play -laitteessa.
+female	Nainen
+ID_number	Tunniste
+idexp_birth	Pelaajan syntymäpäivä
+idexp_check	tarkiste
+idexp_country	FI
+idexp_init	Pelaajan nimikirjaimet
+idexp_zip	Postinumero
+INP_pincode	PIN-koodini (4 numeroa)
+male	Mies
+portal_login	Kirjautuminen
+registration_explaination	Syötä kutsumanimi ja PIN-koodi (4 numeroa)
+registration_headline	Kirjautuminen
+regselect	Jos olet pelannut Photo Play netissä aikaisemmin niin käytä tunnistettasi. Mikäli tämä on ensimmäinen kerta sinun täytyy rekisteröityä pelaajaksi.
+regselect_full_button	Olen uusi pelaaja ja tahdon rekisteröidä itseni Photo Play nettiin.
+regselect_id_button	Olen jo rekisteröity ja käytän tunnistettani.
+turnoff_final	Kone samutetaan:
+turnoff_msg	Tämä Photo Play ei ole kytketty Photo Play nettiin . Ilmoita henkilökunnalle.
+attention	HUOM!
+cancel	Paluu
+changegame	Vaihda peliä
+credits	Pelejä
+everythingright	Ovatko kaikki tiedot oikein?
+exit	Paluu
+explaination	Selitys
+goback	Paluu
+hello	Terve
+info	Info
+information	INFO
+INP_birthdate	Syntymäaika
+INP_city	Postitoimipaikka
+INP_email	E-mail
+INP_firstname	Etunimi
+INP_gender	Sukupuoli
+INP_lastname	Sukunimi
+INP_locationname	Sijoituspaikka:
+INP_nickname	Kutsumanimeni
+INP_street	Katu + numero
+INP_telefon	Puh.nro
+INP_zip	Postinumero
+INP_zipcode	Postinumero
+insertmoney	Syötä rahaa!
+month_long	tammikuu, helmikuu, maaliskuu, huhtikuu, toukokuu, kesäkuu, heinäkuu, elokuu, syyskuu, lokakuu, marraskuu, joulukuu
+month_short	tammi, helmi, maalis, huhti, touko, kesä, heinä, elo, syys, loka, marras, joulu
+nickname	Kutsumanimi
+no	Ei
+OK	OK
+optional	valinnainen
+page	sivu
+play	Pelaa
+playgame	Pelaa
+pleasewait	Odota……
+reallywantquit	Haluatko todella lopettaa?
+time	Aika
+yes	Kyllä

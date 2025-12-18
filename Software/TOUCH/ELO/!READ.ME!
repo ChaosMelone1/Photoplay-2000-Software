@@ -1,0 +1,260 @@
+                     ELO TOUCHSYSTEMS, INC.
+                   DOS AND WINDOWS DRIVER DISK
+                          Version 2.0c
+                                
+                              Notes
+                         March 29, 1996
+
+----------------------------------------------------------------
+                          INTRODUCTION
+----------------------------------------------------------------
+
+This disk contains DOS and Windows drivers for Elo TouchSystems
+touchscreens, a demo program, and diagnostic and utility
+programs. This disk specifically includes the ELODEV(TM),
+MonitorMouse(R) for DOS, MonitorMouse for Windows, and
+TouchBack(TM) drivers are included, along with a VGA version of
+ELODEMO. The "DOS and Windows Driver Guide" normally accompanies
+this disk. If you did not receive this manual, contact Elo.
+
+----------------------------------------------------------------
+                 INSTALLATION ON YOUR HARD DISK
+----------------------------------------------------------------
+
+Follow the four steps below to install the DOS and Windows driver
+software on your hard disk:
+
+1) Configure your touchscreen controller if necessary.
+
+2) Install/connect the controller and touchscreen.
+
+3) Install the touchscreen drivers using the INSTALL program on
+this disk.
+
+4) Calibrate the touchscreen.
+
+You must have already completed Steps 1 and 2 before proceeding.
+Refer to Chapter 2 of the Elo DOS and Windows Driver Guide as
+necessary for additional installation information.
+
+To run the INSTALL program, insert the Elo DOS and Windows Driver
+Disk and type:
+
+                            A:INSTALL
+
+INSTALL asks you to select the software to install. The program
+also asks you to select the model of touchscreen controller you
+are using, and how it is configured. See the manual for detailed
+information on the controllers and their configuration. Then
+choose the appropriate items from the displayed list.
+
+INSTALL also asks you for the paths to use during installation,
+or you may use its defaults. INSTALL creates directories as
+necessary, and warns you if they exist.
+
+If you are updating your software, you may wish to specify the
+paths containing the earlier versions, and overwrite the obsolete
+files. All executable programs are upward compatible. For a list
+of differences from each previous version of the drivers, be sure
+to select "Differences from Previous Versions" during the
+installation process.
+
+INSTALL updates your AUTOEXEC.BAT file with the drivers you
+select. INSTALL makes a copy of your original AUTOEXEC.BAT file,
+called AUTOEXEC.OLD. If you already have Elo driver commands in
+your AUTOEXEC.BAT file, they will be commented out.
+
+When INSTALL is finished, it leaves a file called GO.BAT in the
+subdirectory you specified. GO loads the touchscreen driver, runs
+the calibration program ELOCALIB, and gives you some final
+instructions.
+
+If you are using Windows, you will also calibrate the touchscreen
+within Windows with the Touchscreen Control Panel. See Chapter 6
+in the DOS and Windows Driver Guide for more information.
+
+If you need to troubleshoot the installation, see Appendix B in
+the DOS and Windows Driver Guide. Also be sure to read the
+various README files for the drivers you selected for
+installation.
+
+----------------------------------------------------------------
+                     WINDOWS 95 INSTALLATION
+----------------------------------------------------------------
+
+Installing the Elo touchscreen drivers for Windows 95 is almost
+the same as the installation for Windows 3.x described above.
+Follow these steps:
+
+1. Make sure you are loading a DOS mouse driver in the
+AUTOEXEC.BAT file if you have a mouse connected to your system.
+For example:
+
+                         C:\MOUSE\MOUSE
+
+The Windows 95 installation program will have REM'ed-out any
+mouse driver it found in AUTOEXEC.BAT. This driver must be
+reinstalled. Microsoft mouse driver 8.20 or Logitech mouse driver
+6.20 is recommended over more recent versions which occupy more
+memory.
+
+In addition, later Microsoft mouse drivers may cause the cursor
+to jump all over the screen if the Microsoft mouse SETUP program
+is not run. The recommended mouse drivers may be found on the Elo
+BBS in the Miscellaneous Tools file area (#11) at (423) 482-9840.
+
+2. Reboot the system using the "Command prompt only" selection
+from the Windows 95 Startup Menu. To get to the Windows 95
+Startup Menu, reboot the system and quickly press the [F8] key
+when the system displays "Starting Windows 95...".
+
+3. Install the Elo DOS and Windows Driver Disk software as
+described in the previous section.
+
+4. Reboot the PC and start Windows 95. If the message "New
+Hardware Found" is displayed when Windows 95 loads, select "Do
+not install driver".
+
+5. Calibrate the touchscreen in Windows 95 with the Touchscreen
+Control Panel. For more information, see Chapter 6 of the DOS and
+Windows Driver Guide.
+
+----------------------------------------------------------------
+                   CHANGING YOUR CONFIGURATION
+----------------------------------------------------------------
+
+If you change the touchscreen controller model or its
+configuration, run the SETUP program from the \TOUCH directory.
+The DOS and Windows Driver Disk is not required to make these
+changes.
+
+If you wish to add additional software, re-run the INSTALL
+program as described in the section above.
+
+----------------------------------------------------------------
+                      CHANGES TO THE MANUAL
+----------------------------------------------------------------
+
+pg. 77    300 baud should be 4800 baud.
+
+----------------------------------------------------------------
+                    CHANGES FROM VERSION 2.0b
+----------------------------------------------------------------
+
+INSTALL and SETUP - Now autodetects most touchscreen controllers,
+including the new E281-2310 IntelliTouch Ultra serial controller.
+COM3 and COM4 are now supported. Several installation steps were
+streamlined as well.
+
+ELOCALW.CPL 1.6a - Minor typographical changes were made in the
+international versions of the Touchscreen Control Panel.
+
+ELODEV 1.7a - A correction was made which prevented some DOS
+applications from working with ELODEV at upper IRQ's. The -s+
+flag was also re-enabled.
+
+MONMOUSE.COM 1.6a - A problem was fixed where the touchscreen
+would lock up in some DOS programs run from Windows, or ELODEV
+would not be detected.
+----------------------------------------------------------------
+                    CHANGES FROM VERSION 2.0a
+----------------------------------------------------------------
+
+ELODEV 1.7 - Now supports new E281-2310 controller, COM3 and
+COM4, and the 16550 UART FIFO. Fixes problem where serial
+controllers would lock up on some systems with Windows for
+Workgroups.
+
+MONMOUSE.COM 1.6 - Fixes problem in Windows with some video cards
+where the Y-axis would not track with your finger (-w flag is no
+longer required). Program terminations are now faster.
+
+NOMOUSE.COM 1.1 - Code pattern changed so some versions of McAfee
+SCAN program will no longer falsely report a virus.
+
+ELOCALW.CPL - New simplified calibration procedure. Touchscreen
+and driver information display added.
+
+ELOCALIB.EXE - Simplified instructions. Fixes problem where
+screen blanked after calibrating in VESA modes with some SVGA
+cards.
+
+COMDUMP.EXE - Now displays COM port handshaking lines to help
+detect if touchscreen controller is powered-up and connected.
+
+TOUCHES.EXE - Now supports -i<n> flag to specify the software
+interrupt for ELODEV if more than one copy of ELODEV is loaded.
+
+ZAXIS.EXE - Now contains Elo logo icon along with other useful
+touch-related icons.
+
+For more information, see the DIFF.ZIP files in the \TOUCH,
+\MMDOS, and \MMWIN subdirectories on the DOS and Windows Driver
+Disk.
+
+----------------------------------------------------------------
+          ITALIAN, DUTCH, AND PORTUGUESE CONTROL PANELS
+----------------------------------------------------------------
+
+Italian, Dutch, and Portuguese versions of the Windows
+Touchscreen Control Panel are included but not automatically
+installed. Copy the appropriate version from the DOS and Windows
+Driver Disk as in the following examples:
+
+     COPY A:\MMWIN\ITALIAN\ELOCALW.CPL C:\WINDOWS\SYSTEM
+     COPY A:\MMWIN\DUTCH\ELOCALW.CPL C:\WINDOWS\SYSTEM
+     COPY A:\MMWIN\PORTUGUE\ELOCALW.CPL C:\WINDOWS\SYSTEM
+
+----------------------------------------------------------------
+                      NETWORK INSTALLATIONS
+----------------------------------------------------------------
+
+One option for installing MonitorMouse for Windows on a network
+is to place some of the required files on the server for easy
+version control:
+
+     \TOUCH              ELODEV.EXE, MONMOUSE.COM, NOMOUSE.COM,
+                         ELOCALIB.EXE, etc.
+     \WINDOWS            CURSOFF.EXE
+     \WINDOWS\SYSTEM     ELOCALW.CPL, ELOCALW.HLP, MONMOUSE.DRV,
+                         VMMD.386
+
+The WIN.INI and SYSTEM.INI files must be local. WIN.INI contains
+the touchscreen calibration points, different for each user. The
+calibration points stored in WIN.INI take precedence over the
+calibration points on the ELODEV command line while in Windows. 
+SYSTEM.INI specifies the MonitorMouse for Windows drivers as the
+user's mouse drivers.
+
+Each user should have their own AUTOEXEC.BAT file if possible,
+allowing different controller parameters on the ELODEV command
+line.
+
+Each user should locally store ELOGRAPH.CAL, since MonitorMouse
+for DOS uses the calibration points store there. DOS sessions run
+from Windows also use these points. Use the -s and -u flags on
+the ELOCALIB command line to specify paths for AUTOEXEC.BAT and
+ELOGRAPH.CAL. Type ELOCALIB -h for details, or see the manual.
+
+---------------------------------------------------------------
+                        HOW TO REACH ELO
+---------------------------------------------------------------
+
+     Elo TouchSystems, Inc.
+     105 Randolph Road
+     Oak Ridge, TN  37830
+     VOICE: (423) 482-4100  (Eastern Time)
+     FAX:   (423) 482-4943
+
+     Technical Support Line
+     VOICE: (423) 220-4299  (Voice mail after hours)
+     FAX:   (423) 482-6617
+
+     BBS:   (423) 482-9840
+     (Downloads only - up to 14.4K baud - multiple protocols)
+
+     CompuServe: GO ELOTOUCH
+     Select Elo from the Libraries and Messages menus.
+                    
+Your comments and suggestions are welcome.
+

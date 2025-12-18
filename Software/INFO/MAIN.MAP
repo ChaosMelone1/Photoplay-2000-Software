@@ -1,0 +1,13 @@
+#$MTIMFH
+#$-:Image Map file created by Map THIS!
+#$-:Map THIS! free image map editor by Todd C. Wilson
+#$-:Please do not edit lines starting with "#$"
+#$VERSION:1.30
+#$DATE:Wed Aug 30 15:51:36 2000
+#$PATH:Y:\info\
+#$GIF:main.gif
+#$FORMAT:ncsa
+#$EOH
+rect *exit* 27,395 306,455
+rect hiscore 28,213 305,368
+rect home 334,214 612,368

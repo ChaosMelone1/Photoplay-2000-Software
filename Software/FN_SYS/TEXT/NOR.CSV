@@ -1,0 +1,84 @@
+ASK_devicelocation	Hvor er denne maskinen lokalisert?
+ASK_dialinsettings	Hva slags oppringning til nettet er det for denne PP-maskinen?
+ASK_operatorident	Hvem er operatør?
+autodatatrans	automatisk dataoverføring
+autodatatrans_exp	Dersom ikke annet er indikert, velg automatisk dataoverføring.
+basicsettings	Basis-innstillinger
+datatransmission	Dataoverføring
+dial_pulse	puls oppringning
+dial_tone	tone oppringning
+funnetsetup	Photo Play net innstillinger
+HL_datatrans	Dataoverføring
+HL_statsday	Daglig statistikk
+HL_sysdata	System informasjon
+HL_updates	Mottatte oppdateringer
+INP_dialmode	Oppringningstype
+INP_dialmode_exp	De fleste telefonsystemer fungerer med tone-oppringning, men eldre systemer kan benytte puls-oppringning.
+INP_externalline	nummer for å få en utgående linje
+INP_externalline_exp	Dersom denne maskinen er koblet til et internt telefonsystem, må du e.a.s. taste nummeret for å få en utgående linje.
+INP_licencenumber	Lisensnummer
+INP_licencenumber_exp	Du har mottatt et lisensnummer fra fun.net. \nVennligst tast inn dette nummeret for at fun.net kan registrere at denne maskinen tilhører deg.
+INP_locinput_exp	Det er svært viktig at du fyller ut adressen på lokasjonen/oppstillingsstedet helt korrekt. Dersom du opererer to eller flere maskiner på det samme stedet, så sørg for at opplysningen er helt nøyaktig like på alle maskinene.
+INP_password	Passord
+INP_password_exp	For å unngå misbruk av lisensnummeret, vennligst tast inn ditt hemmelige passord.
+INP_popnumber	Photo Play net telefonnummer
+INP_popnumber_exp	Velg det telefonnummeret som passer best. Hvilket telefonnummer som kan benyttes, bestemmes av lokasjonen / oppstillingsstedet.
+missinghousenumb	Du har glemt å oppgi nummer på gateadressen !
+modeminit	Modem Init
+modeminit_exp	For å optimalisere modemet for dette oppstillingsstedet, kan du sette inn en modem init-kommando som anbefalt i den tekniske veiledningen.
+modemresponse	Modem respons
+operatorpassword	Operatør-passord
+plsenterppser	Vennligst skriv inn et gyldig serienummer for denne Photo Play-maskinen.
+plsenterpwd	Vennligst skriv inn ditt passord
+ppserialnumber	Photo Play Serienummer
+ppserialnumber_exp	For å kunne yte våre kunder optimal service, ber vi deg oppgi serienummeret på baksiden av denne Photo Play-maskinen.
+reportdatatrans	Analyser av den siste dataoverføringen
+SB_datatrans	data-\noverføring
+SB_funnetinfo	Photo Play net informasjon
+SB_register	Photo Play net registrering
+startdatatrans	Start dataoverføring
+success_no	Mislykket
+success_yes	Vellykket!
+transbetween	Dataoverføring mellom %s og %s
+unknown	Ukjent
+wronglicnumb	Lisensnummeret som du har tastet er feil !
+wrongpubadr	Vennligst skriv inn den korrekte adressen for denne Photo Play-maskinen.
+wrongpubname	Vennligst skriv inn det korrekte navnet på denne lokasjonen / oppstillingsstedet.
+wrongzip	Postnummeret du har tastet er feil!
+attention	OBS!
+cancel	Avbryt
+changegame	Bytte spill
+credits	kreditt
+everythingright	Er alle opplysningene korrekte?
+exit	Exit
+explaination	Forklaring
+goback	Tilbake
+hello	Hei
+info	info
+information	informasjon
+INP_birthdate	fødselsdato
+INP_city	Sted
+INP_email	Email
+INP_firstname	Fornavn
+INP_gender	Kjønn
+INP_lastname	Etternavn
+INP_locationname	Navn på lokasjon/oppstillingssted
+INP_nickname	Mitt alias/klengenavn
+INP_street	Gate + nr.
+INP_telefon	Telefon
+INP_zip	Postnr.
+INP_zipcode	Postnummer
+insertmoney	Legg på penger!
+month_long	Januar,Februar,Mars,April,Mai,Juni,Juli,August,September,Oktober,November,Desember
+month_short	Jan.,Feb.,Mar.,Apr.,Mai,Jun.,Jul.,Aug.,Sep.,Oct.,Nov.,Des.
+nickname	alias/kallenavn
+no	nei
+OK	OK
+optional	optional
+page	side
+play	Spille
+playgame	Spill
+pleasewait	Vennligst vent
+reallywantquit	Vil du virkelig avslutte ?
+time	tid
+yes	Ja

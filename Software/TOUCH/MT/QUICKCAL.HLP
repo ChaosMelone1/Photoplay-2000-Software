@@ -1,0 +1,650 @@
+#11
+Find touchscreen
+$1
+Searches for a connected touchscreen.
+$2
+Performs an automatic search of the
+communication ports for any connected
+touchscreen, operating with any
+communication parameters.
+
+The touchscreen (if found) is reset, and
+the status box is updated with the correct
+communications parameters, hardware and
+firmware version.
+$3
+Scans the communication ports for a
+connected touchscreen, operating with any
+communication parameters.
+
+If a touchscreen is found, it is reset.
+The status box is then updated with the
+correct communication parameters, the
+hardware and firmware version.
+
+Note that this option does not change the
+controller's active communication 
+parameters: it changes the computer's 
+communication parameters to match the 
+controller.
+
+#12
+Calibrate
+$1
+Calibrate the touchscreen.
+$2
+Calibrate the touchscreen to the 
+active display.
+$3
+IMPORTANT: THIS OPTION WILL DELETE THE
+CALIBRATION DATA CURRENTLY STORED IN THE
+CONTROLLER.
+
+The controller performs calibration.
+You must touch two points on the screen as
+they appear (one in the bottom left, and one
+in the top right).
+
+The controller uses data from these
+touches to establish the usable area
+of the touchscreen.
+
+The calibrated area is stored in EEPROM on
+the controller. Hence, this calibration is
+non-volatile (that is, when the system is 
+switched off, the calibration is not lost).
+
+#13
+Noise Check
+$1
+Noise Check allows the user to adjust the
+operating frequency of the controller to
+optimize rejection of electrical noise from
+the monitor or the touchscreen environment.
+$2
+Noise Check allows the user to adjust the
+operating frequency of the controller to
+optimize rejection of electrical noise from
+the monitor or the touchscreen environment.
+$3
+Noise Check allows the user to adjust the
+operating frequency of the controller to
+optimize rejection of electrical noise from
+the monitor or the touchscreen environment.
+
+#14
+Baud Rate
+$1
+Resets the touch controller to a
+specific communication rate.
+$2
+Resets the touch controller to a
+specific communication rate.
+$3
+Resets the touch controller to a
+specific communication rate.
+
+#15
+Color Bars
+$1
+Used for checking the color purity of  
+the display.
+$2
+Used for checking the color purity of  
+the display.
+$3
+Lets you test the video output of the
+monitor.  This option does not test
+the touchscreen.
+
+When you select the Color Bars option,
+Microcal displays 16 bars that span the 
+color spectrum from black to white. When 
+examining colors, check the following items:
+
+  -- Look at each color. Check that each color
+     matches the description below the bar.
+     
+  -- Look at the edges of the color bar. Check
+     that a color does not bleed at the edge
+     or spread into other colors.
+     
+  -- Use the left and right arrow keys to
+     change the color of the border around
+     the edge of the screen.
+     
+If you notice problems, try adjusting the
+contrast and brightness controls on the 
+monitor. These controls help optimize color 
+convergence.
+
+If there are still problems with the video, 
+you can continue to troubleshoot the problem
+by using the Color Purity option. Remember
+that a bad video indicates a hardware problem
+with the monitor, not the touchscreen.
+
+#16
+Color Purity
+$1
+Used for checking the color purity of the 
+display.
+$2
+Used for checking the color purity of the 
+display.
+$3
+Lets you test the video output of the
+monitor. This option does not test the
+touchscreen.
+
+Every monitor has three electron guns (or 
+signals) that send the primary colors -
+red, green, and blue - to the screen.
+The Color Purity option lets you test that
+each electron gun works properly. You can
+test each primary color individually. You
+can also test combinations of these colors
+to produce the same 16 colors shown in the
+Color Bars options.
+
+The advantage of the Color Purity option is
+that the color fills the screen. You can 
+check a color for consistent appearance and 
+saturation across the screen.
+
+To toggle a color gun on or off, press the
+appropriate number key (1, 2, or 3). Turn
+on combinations of color guns to produce
+different colors. To toggle the intensity of 
+a color, press 4.
+
+When viewing a color with the Color Purity
+option, look for the color to be uniform
+across all areas of the screen. Shading,
+shadows, and distortion in the color indicate 
+there may be problems with the video.
+
+#18
+Exit to DOS
+$1
+Leave Microcal, and return control to DOS.
+$2
+Leave Microcal, and return control to DOS.
+$3
+Leave Microcal, and return control to DOS.
+
+#31
+Set Frequency
+$1
+Set Frequency lets you adjust the operating
+frequency of the controller to optimize
+rejection of electrical noise from the
+monitor or the touchscreen environment.
+
+Select a specific operating frequency or
+choose Test Frequencies to check each
+frequency and list suggested setting(s).
+$2
+Set Frequency lets you adjust the operating
+frequency of the controller to optimize
+rejection of electrical noise from the
+monitor or the touchscreen environment.
+
+Select a specific operating frequency or
+choose Test Frequencies to check each
+frequency and list suggested setting(s).
+$3
+Set Frequency lets you adjust the operating
+frequency of the controller to optimize
+rejection of electrical noise from the
+monitor or the touchscreen environment.
+
+Select a specific operating frequency or
+choose Test Frequencies to check each
+frequency and list suggested setting(s).
+
+#32
+Suggested Frequencies
+$1
+The list of suggested frequencies is shown
+in order of "best" to "worst", based upon
+the amount of monitor noise measured during
+the test just completed.
+
+Note: Due to the nature of monitor noise,
+results of this test may vary each time the
+test is run.  
+
+Suggestion: Choose a frequency at or near the
+top of the list.  You will be given a chance
+to draw using the new operating frequency
+immediately after selection.
+
+Select an operating frequency or press
+ESCape to return to the previous menu.
+$2
+The list of suggested frequencies is shown
+in order of "best" to "worst", based upon
+the amount of monitor noise measured during
+the test just completed.
+
+Note: Due to the nature of monitor noise,
+results of this test may vary each time the
+test is run.  
+
+Suggestion: Choose a frequency at or near the
+top of the list.  You will be given a chance
+to draw using the new operating frequency
+immediately after selection.
+
+Select an operating frequency or press
+ESCape to return to the previous menu.
+$3
+The list of suggested frequencies is shown
+in order of "best" to "worst", based upon
+the amount of monitor noise measured during
+the test just completed.
+
+Note: Due to the nature of monitor noise,
+results of this test may vary each time the
+test is run.  
+
+Suggestion: Choose a frequency at or near the
+top of the list.  You will be given a chance
+to draw using the new operating frequency
+immediately after selection.
+
+Select an operating frequency or press
+ESCape to return to the previous menu.
+
+#81
+F1 - Help
+$1
+Displays help about the current menu option.
+$2
+Displays help information about the menu
+option currently highlighted.
+$3
+Displays help information about the menu
+option currently highlighted (that is, 
+context sensitive help).
+
+For example, suppose the Main Menu is
+displayed, and you need help about the
+'Calibrate' option. Point the menu cursor
+at this option, and then press F1.
+
+#82
+F2 - HelpLevel
+$1
+Lets you select the level of help you
+require.
+$2
+Lets you select the level of help you
+require. Three levels are available:
+
+  1. Reminder.  Provides a brief description 
+     of the function. Use this level if you
+     simply need a reminder of what a 
+     particular menu option does.
+
+  2. Summary.  Provides a more detailed 
+     description of the function.
+
+  3. Detailed.  Provides a full description 
+     of the function. Use this level if you
+     are not familiar with Microcal.
+$3
+Lets you to select the level of help you
+require. Three levels are available:
+
+  1. Reminder. Provides a brief description 
+     of the function. Use this level if you
+     simply need a reminder of what a 
+     particular menu option does.
+
+  2. Summary. Provides a more detailed 
+     description of the function.
+
+  3. Detailed. Provides a full description 
+     of the function. Use this level if you
+     are not familiar with Microcal.
+
+#83
+F3 - Draw
+$1
+Lets you check the touchscreen by
+'finger painting' using your finger or
+the pen on the screen.
+$2
+Lets you check the touchscreen by
+'finger painting' using your finger or
+the pen on the screen.
+
+The following keys are active during draw:
+
+ 1 - 3 : Change the color of the drawing 
+         line (CGA)
+     9 : Change the color palette (CGA)
+ 1 - 9 : Change the color of the drawing 
+         line (EGA/VGA)
+
+ g or G: Displays a 10x10 grid on the screen
+
+ Space : Clear the screen (including the 
+         grid), and then display a blank 
+         screen.
+
+ P     : Select Pen Only mode.
+ F     : Select Finger Only mode.
+ O     : Select Pen or Finger mode.
+
+ Esc   : Exit from the Draw program.
+
+ F1    : Display the text that describes the 
+         keys available when using the Draw
+         program.
+
+ F2    : Clear the screen, and then toggle 
+         the background color.
+$3
+Lets you check the touchscreen by
+'finger painting' using your finger or the
+pen on the screen.
+
+The following keys are active during draw:
+
+ 1 - 3 : Change the color of the drawing 
+         line (CGA)
+     9 : Change the color palette (CGA)
+ 1 - 9 : Change the color of the drawing 
+         line (EGA/VGA)
+
+ g or G: Displays a 10x10 grid on the screen
+
+ Space : Clear the screen (including the 
+         grid), and then display a blank 
+         screen.
+
+ P     : Select Pen Only mode.
+ F     : Select Finger Only mode.
+ O     : Select Pen or Finger mode.
+
+ Esc   : Exit from the Draw program.
+
+ F1    : Display the text that describes the 
+         keys available when using the Draw
+         program.
+
+ F2    : Clear the screen, and then toggle 
+         the background color.
+#84
+F4 - Terminal
+$1
+Send RS-232 data directly to the touchscreen.
+$2
+Characters typed on the keyboard are sent to
+the touchscreen.  Microcal Terminal displays
+typed characters as well as touchscreen
+responses and touch coordinate information.
+$3
+Microcal Terminal allows you to communicate
+with the touchscreen via the keyboard.  You
+may send commands and receive responses and
+touch coordinate information.
+
+Characters typed on the keyboard are sent to
+the touchscreen using the current baud rate
+and communications parameters.  Microcal
+Terminal displays typed characters as well
+as touchscreen responses and touch coordinate
+information.
+
+Characters with an ASCII value of less than
+32 or greater than 127 are displayed using
+the PC's default symbol set.
+
+Microcal Terminal does not display the
+Carriage Return or Line Feed characters,
+but positions the cursor appropriately.
+Carriage Return also causes a line feed.
+
+#85
+F5 - VideoMode
+$1
+Selects the current video mode.
+$2
+Selects the current video mode.
+
+If you change the video mode, be sure to 
+calibrate the touchscreen again because
+the display areas for the various video
+modes are different.
+$3
+Selects the current video mode. 
+
+Before changing the video mode, check
+the Status box to determine the video
+mode currently in use.
+
+To change the video mode, press F5. Each
+time you press F5, the Status box displays
+the new video mode. Continue to press F5
+until the desired video mode appears in
+the Status box.
+
+The available video modes are CGA color, 
+EGA color, VGA color, and Text color.
+
+If you change the video mode, be sure to 
+calibrate the touchscreen again because
+the display areas for the various video
+modes are different.
+
+#86
+F6 - ResetStatus
+$1
+Resets Microcal to its initial state (that
+is, resets all menu options, sets the 
+communication parameters to defaults, and
+displays a 'Search not activated' message
+in the Status box.
+$2
+Resets Microcal to its initial state (that
+is, resets all menu options, sets the 
+communication parameters to defaults, and
+displays a 'Search not activated' message
+in the Status box.
+$3
+Resets Microcal to its initial state (that
+is, resets all menu options, sets the 
+communication parameters to defaults, and
+displays a 'Search not activated' message
+in the Status box.
+
+#91
+Help Level 1: Reminder
+$1
+Sets the help level to 1 (reminder).  When
+you select help, the utility displays a
+short reminder of the subject you chose.
+$2
+Sets the help level to 1 (reminder).  When
+you select help, the utility displays a
+short reminder of the subject you chose.
+$3
+Sets the help level to 1 (reminder).  When
+you select help, the utility displays a
+short reminder of the subject you chose.
+
+#92
+Help Level 2: Summary
+$1
+Sets the help level to 2 (summary).  When
+you select help, the utility displays a
+detailed summary of the subject you chose.
+$2
+Sets the help level to 2 (summary).  When
+you select help, the utility displays a
+detailed summary of the subject you chose.
+$3
+Sets the help level to 2 (summary).  When
+you select help, the utility displays a
+detailed summary of the subject you chose.
+
+#93
+Help Level 3: Detailed
+$1
+Sets the help level to 3 (detailed). 
+When you select help, the utility displays a
+detailed explanation of the subject you chose.
+$2
+Sets the help level to 3 (detailed). 
+When you select help, the utility displays a
+detailed explanation of the subject you chose.
+$3
+Sets the help level to 3 (detailed). 
+When you select help, the utility displays a
+detailed explanation of the subject you chose.
+
+#1
+Introduction to Microcal
+$1
+$2
+$3
+컴컴컴컴컴컴컴컴컴컴컴컴컴컴컴컴컴컴컴컴컴컴컴
+  Introduction
+컴컴컴컴컴컴컴컴컴컴컴컴컴컴컴컴컴컴컴컴컴컴컴
+Microcal is a program designed to allow you
+to calibrate and test monitors fitted with
+MicroTouch touchscreens.
+
+With Microcal you can
+
+  -- Calibrate the touchscreen controller to
+     your own requirements.
+
+  -- Perform more detailed tests on the 
+     accuracy of operation of your
+     touchscreen.
+
+
+컴컴컴컴컴컴컴컴컴컴컴컴컴컴컴컴컴컴컴컴컴컴컴
+  Screen Layout
+컴컴컴컴컴컴컴컴컴컴컴컴컴컴컴컴컴컴컴컴컴컴컴
+
+The Microcal screen has three distinct areas:
+
+  1. Menu.  The current menu of options is
+     shown on the left of the display.
+
+  2. Status.  The status box shows the current
+     RS-232 settings, and the reset status of
+     the touchscreen. The current screen mode,
+     video card detected, and help level are
+     also shown.
+
+  3. Function Key Line.  This line appears at
+     the very bottom of the screen, and shows
+     the various function keys available.
+
+
+컴컴컴컴컴컴컴컴컴컴컴컴컴컴컴컴컴컴컴컴컴컴컴
+  Using Microcal
+컴컴컴컴컴컴컴컴컴컴컴컴컴컴컴컴컴컴컴컴컴컴컴
+
+To select a menu option, use the cursor up
+and down arrow keys to highlight an option.
+After you highlight the option, press Enter
+to select the option.
+
+When the function key line is shown at the
+bottom of the screen, you can press a
+function key instead of selecting a menu
+option.
+
+To exit from any option or menu, press Esc.
+The system always prompts for confirmation
+before exiting from the Microcal utility.
+
+컴컴컴컴컴컴컴컴컴컴컴컴컴컴컴컴컴컴컴컴컴컴컴
+  Help
+컴컴컴컴컴컴컴컴컴컴컴컴컴컴컴컴컴컴컴컴컴컴컴
+
+A comprehensive on-line help facility is
+included in Microcal. You can get help in two
+ways:
+
+  1. Help index. To display an index of
+     all help subjects available, press '?'.
+     Use the cursor arrow keys to highlight
+     the topic you want, and then press Enter.
+
+  2. Context sensitive help. To get help 
+     about an option on a menu, use the
+     cursor arrow keys to highlight the 
+     menu option, and then press the 'F1' 
+     or 'H' key. The system displays help
+     information for the currently selected
+     menu option.
+
+To select the level of help displayed, press
+'F2' (Help Level). Three levels of help are 
+available:
+
+  1. Reminder.  Provides a brief description
+     of the function. Use this level if you
+     simply need a reminder of what a
+     particular menu option does.
+
+  2. Summary.  Provides a more detailed 
+     explanation of the function.
+
+  3. Detailed.  Provides a full description
+     of the function. Use this level if you
+     are not familiar with Microcal.
+
+#80
+Status Box
+$1
+Displays information about the touch
+controller, the current communication
+settings, and the display mode.
+$2
+Displays information about the touch
+controller, the current communication
+settings, and the display mode.
+$3
+Displays information about the touch
+controller, the current communication
+settings, and the display mode.
+
+The Status box contains three sections:
+
+  1. Touchscreen Status:  The top portion
+     of the status box shows the
+     controller's output identity, hardware
+     version, firmware version, and results
+     of the self-test.
+
+  2. Communication Settings: The middle 
+     portion of the Status box shows the
+     current communication port and IRQ,
+     communication rate (baud), and data
+     format (parity, data bits, stop bit)
+     being used by the touch controller.
+
+     These parameters indicate the working
+     parameters of your touchscreen.
+
+  3. Display Information and Help Level:  
+     The bottom portion of the Status box 
+     shows the video card detected, the 
+     current video mode, and the current 
+     help level.
+
+     Note: if you change the display mode,  
+     be sure to calibrate the touchscreen 
+     because the display area is different
+     in each mode.
+

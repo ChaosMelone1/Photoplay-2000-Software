@@ -1,0 +1,248 @@
+                   MicroTouch Systems Inc.
+                       (Sensor Log)
+
+Collected resistance values
+The format looks like this:
+ R1, CR1a, CR1b
+ R2, CR2a, CR2b
+ R3, CR3a, CR3b
+ R4, CR4a, CR4b
+
+   0,    0,    0 
+   0,    0,    0 
+   0,    0,    0 
+   0,    0,    0 
+
+Resistance averages
+Average of R1 and R3
+Average of R2 and R4
+Average of R1, R2, R3 and R4
+
+0.00
+0.00
+0.00
+
+For Continuity >= 1 megaohm:  = 1
+For Continuity  < 1 megaohm:  = 0
+0
+
+
+Number of points of tolerance allowed around collected point averages:
+ 12 
+
+Collected raw values
+format: (1)  x,y(upper left of screen)
+        (2)  x,y
+        (3)  x,y
+        (4)  x,y
+        (5)  x,y(upper right of screen)
+
+        (6)  x,y
+         .
+        (10) x,y
+
+        (21) x,y(lower left of screen)
+         .
+        (25) x,y(lower right of screen)
+
+-690 (fd4eh), 719 ( 2cfh)
+-369 (fe8fh), 681 ( 2a9h)
+  20 (  14h), 669 ( 29dh)
+ 401 ( 191h), 664 ( 298h)
+ 753 ( 2f1h), 693 ( 2b5h)
+
+-673 (fd5fh), 384 ( 180h)
+-360 (fe98h), 364 ( 16ch)
+  24 (  18h), 335 ( 14fh)
+ 398 ( 18eh), 342 ( 156h)
+ 717 ( 2cdh), 343 ( 157h)
+
+-663 (fd69h),  -8 (fff8h)
+-348 (fea4h), -27 (ffe5h)
+  29 (  1dh), -21 (ffebh)
+ 404 ( 194h), -39 (ffd9h)
+ 714 ( 2cah), -47 (ffd1h)
+
+-657 (fd6fh),-403 (fe6dh)
+-342 (feaah),-380 (fe84h)
+  37 (  25h),-398 (fe72h)
+ 414 ( 19eh),-411 (fe65h)
+ 717 ( 2cdh),-432 (fe50h)
+
+-688 (fd50h),-715 (fd35h)
+-356 (fe9ch),-699 (fd45h)
+  47 (  2fh),-699 (fd45h)
+ 426 ( 1aah),-703 (fd41h)
+ 746 ( 2eah),-729 (fd27h)
+
+
+Minimum x,y
+Maximum x,y
+ -768,  -793
+  833,   771
+
+Offset x,y
+Span x,y
+ -779,   796
+ 1627,  1581
+
+
+Normalized values
+ 111 (  6fh),1961 ( 7a9h)
+ 515 ( 203h),1912 ( 778h)
+1005 ( 3edh),1896 ( 768h)
+1484 ( 5cch),1890 ( 762h)
+1927 ( 787h),1927 ( 787h)
+
+ 133 (  85h),1527 ( 5f7h)
+ 527 ( 20fh),1501 ( 5ddh)
+1010 ( 3f2h),1464 ( 5b8h)
+1480 ( 5c8h),1473 ( 5c1h)
+1882 ( 75ah),1474 ( 5c2h)
+
+ 145 (  91h),1020 ( 3fch)
+ 542 ( 21eh), 995 ( 3e3h)
+1016 ( 3f8h),1003 ( 3ebh)
+1488 ( 5d0h), 980 ( 3d4h)
+1878 ( 756h), 969 ( 3c9h)
+
+ 153 (  99h), 508 ( 1fch)
+ 549 ( 225h), 538 ( 21ah)
+1026 ( 402h), 515 ( 203h)
+1500 ( 5dch), 498 ( 1f2h)
+1882 ( 75ah), 471 ( 1d7h)
+
+ 114 (  72h), 104 (  68h)
+ 532 ( 214h), 125 (  7dh)
+1039 ( 40fh), 125 (  7dh)
+1516 ( 5ech), 120 (  78h)
+1918 ( 77eh),  86 (  56h)
+
+
+Ideal values
+ 102 (  66h),1945 ( 799h)
+ 511 ( 1ffh),1945 ( 799h)
+1023 ( 3ffh),1945 ( 799h)
+1535 ( 5ffh),1945 ( 799h)
+1945 ( 799h),1945 ( 799h)
+
+ 102 (  66h),1535 ( 5ffh)
+ 511 ( 1ffh),1535 ( 5ffh)
+1023 ( 3ffh),1535 ( 5ffh)
+1535 ( 5ffh),1535 ( 5ffh)
+1945 ( 799h),1535 ( 5ffh)
+
+ 102 (  66h),1023 ( 3ffh)
+ 511 ( 1ffh),1023 ( 3ffh)
+1023 ( 3ffh),1023 ( 3ffh)
+1535 ( 5ffh),1023 ( 3ffh)
+1945 ( 799h),1023 ( 3ffh)
+
+ 102 (  66h), 511 ( 1ffh)
+ 511 ( 1ffh), 511 ( 1ffh)
+1023 ( 3ffh), 511 ( 1ffh)
+1535 ( 5ffh), 511 ( 1ffh)
+1945 ( 799h), 511 ( 1ffh)
+
+ 102 (  66h), 102 (  66h)
+ 511 ( 1ffh), 102 (  66h)
+1023 ( 3ffh), 102 (  66h)
+1535 ( 5ffh), 102 (  66h)
+1945 ( 799h), 102 (  66h)
+
+
+Calculated coefficients
+   9 (   9h),  16 (  10h)
+   4 (   4h), -33 (ffdfh)
+ -18 (ffeeh), -49 (ffcfh)
+ -51 (ffcdh), -55 (ffc9h)
+ -18 (ffeeh), -18 (ffeeh)
+
+  31 (  1fh),  -8 (fff8h)
+  16 (  10h), -34 (ffdeh)
+ -13 (fff3h), -71 (ffb9h)
+ -55 (ffc9h), -62 (ffc2h)
+ -63 (ffc1h), -61 (ffc3h)
+
+  43 (  2bh),  -3 (fffdh)
+  31 (  1fh), -28 (ffe4h)
+  -7 (fff9h), -20 (ffech)
+ -47 (ffd1h), -43 (ffd5h)
+ -67 (ffbdh), -54 (ffcah)
+
+  51 (  33h),  -3 (fffdh)
+  38 (  26h),  27 (  1bh)
+   3 (   3h),   4 (   4h)
+ -35 (ffddh), -13 (fff3h)
+ -63 (ffc1h), -40 (ffd8h)
+
+  12 (   ch),   2 (   2h)
+  21 (  15h),  23 (  17h)
+  16 (  10h),  23 (  17h)
+ -19 (ffedh),  18 (  12h)
+ -27 (ffe5h), -16 (fff0h)
+
+
+Calculated controller space coefficients!
+   5 (   5h),   8 (   8h)
+   1 (   1h), -16 (fff0h)
+ -10 (fff6h), -24 (ffe8h)
+ -24 (ffe8h), -25 (ffe7h)
+  -8 (fff8h),  -8 (fff8h)
+
+  16 (  10h),  -3 (fffdh)
+   8 (   8h), -17 (ffefh)
+  -8 (fff8h), -34 (ffdeh)
+ -28 (ffe4h), -30 (ffe2h)
+ -29 (ffe3h), -28 (ffe4h)
+
+  22 (  16h),   0 (   0h)
+  15 (   fh), -13 (fff3h)
+  -4 (fffch), -12 (fff4h)
+ -25 (ffe7h), -23 (ffe9h)
+ -35 (ffddh), -28 (ffe4h)
+
+  26 (  1ah),  -4 (fffch)
+  19 (  13h),  12 (   ch)
+   1 (   1h),   2 (   2h)
+ -19 (ffedh),  -8 (fff8h)
+ -34 (ffdeh), -23 (ffe9h)
+
+   6 (   6h),   0 (   0h)
+  10 (   ah),  11 (   bh)
+   8 (   8h),  12 (   ch)
+ -10 (fff6h),   9 (   9h)
+ -15 (fff1h), -10 (fff6h)
+
+
+Tile numbers used to calculate CSC's.
+   0 (   0h),   0 (   0h)
+   0 (   0h),   0 (   0h)
+   2 (   2h),   2 (   2h)
+   3 (   3h),   3 (   3h)
+   3 (   3h),   3 (   3h)
+
+   0 (   0h),   0 (   0h)
+   0 (   0h),   0 (   0h)
+   2 (   2h),   2 (   2h)
+   3 (   3h),   3 (   3h)
+   3 (   3h),   3 (   3h)
+
+   8 (   8h),   8 (   8h)
+   4 (   4h),   4 (   4h)
+   6 (   6h),   6 (   6h)
+   7 (   7h),   7 (   7h)
+   7 (   7h),   7 (   7h)
+
+   8 (   8h),   8 (   8h)
+  12 (   ch),  12 (   ch)
+  13 (   dh),  13 (   dh)
+  11 (   bh),  11 (   bh)
+  11 (   bh),  11 (   bh)
+
+  12 (   ch),  12 (   ch)
+  12 (   ch),  12 (   ch)
+  13 (   dh),  13 (   dh)
+  15 (   fh),  15 (   fh)
+  15 (   fh),  15 (   fh)
+

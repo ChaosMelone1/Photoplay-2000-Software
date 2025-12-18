@@ -1,0 +1,84 @@
+ASK_devicelocation	Var är den här maskinen placerad?
+ASK_dialinsettings	Hur ringer Photo Play upp nätverket?
+ASK_operatorident	Vem är användaren?
+autodatatrans	Automatisk dataöverföring
+autodatatrans_exp	Om inget särskilt skäl finns, välj automatisk dataöverföring.
+basicsettings	Grundläggande inställningar
+datatransmission	Dataöverföring
+dial_pulse	Pulsval
+dial_tone	Tonval
+funnetsetup	Photo Play nätinställningar
+HL_datatrans	dataöverföringar
+HL_statsday	Daglig statistik
+HL_sysdata	Systeminformation
+HL_updates	Mottagna uppdateringar
+INP_dialmode	Uppringningssätt
+INP_dialmode_exp	De flesta telefoner använder tonval, en del gamla telefoner använder pulsval.
+INP_externalline	Nummer för att komma ut på linjen
+INP_externalline_exp	Om det här Photo Play är anslutet till en telefonväxel, så måste du ange numret som behövs för att komma ut på linjen.
+INP_licencenumber	licensnummer
+INP_licencenumber_exp	Du har fått ett licensnummer från fun.net. Skriv in det numret för att visa att det här Photo Play hör till dig.
+INP_locinput_exp	Det är mycket viktigt att du fyller i lokalens adress exakt. Om du har fler än en maskin i samma lokal, se noga till att du fyller i samma adressuppgifter.
+INP_password	Lösenord
+INP_password_exp	För att hindra att någon missbrukar ditt licensnummer, skriv in ditt hemliga lösenord.
+INP_popnumber	Photo Play net - telefonnummer
+INP_popnumber_exp	Välj det telefonnummer som passar dig bäst. Vilka telefonnummer som kan användas beror på var du befinner dig.
+missinghousenumb	Du har glömt att skriva in husnumret!
+modeminit	Modem-init
+modeminit_exp	För att anpassa modemet för den plats du ringer från kan du lägga till ett modem-init kommando, som du får av en fun.net-tekniker.
+modemresponse	Modem - återuppringning
+operatorpassword	Operatörens lösenord
+plsenterppser	Skriv in ditt Photo Plays serienummer.
+plsenterpwd	skriv ditt lösenord
+ppserialnumber	Photo Play serienummer
+ppserialnumber_exp	För att erbjuda våra kunder optimal service vill vi fråga dig om ditt Photo Plays serienummer. ( finns på baksidan av maskinen )
+reportdatatrans	Analys av den senaste dataöverföringen
+SB_datatrans	dataöverföring
+SB_funnetinfo	Photo Play net-information
+SB_register	Photo Play net-registrering
+startdatatrans	Påbörja dataöverföring
+success_no	misslyckades
+success_yes	lyckades
+transbetween	Dataöverföring mellan %s och %s
+unknown	okänt
+wronglicnumb	Licensnummret du skrivit in är felaktigt!
+wrongpubadr	Vänligen skriv in rätt adress för denna Photo Play.
+wrongpubname	Vänligen skriv in lokalens namn.
+wrongzip	Postnumret du skrivit in är fel!
+attention	VARNING!
+cancel	Avbryt
+changegame	Byt spel
+credits	krediter
+everythingright	Är alla inställningar korrekta?
+exit	Avsluta
+explaination	Förklaring
+goback	tillbaka
+hello	Hej
+info	info
+information	information
+INP_birthdate	födelsedatum
+INP_city	Ort
+INP_email	Mejl-adress
+INP_firstname	förnamn
+INP_gender	kön
+INP_lastname	efternamn
+INP_locationname	Namn på lokal
+INP_nickname	Mitt smeknamn
+INP_street	Gata + nummer
+INP_telefon	telefon
+INP_zip	Postnummer
+INP_zipcode	Postnummer
+insertmoney	Lägg i pengar tack!
+month_long	januari, februari, mars, april, maj, juni, juli, augusti, spetember, oktober, november, december
+month_short	jan.,feb.,mars.,april.,maj.,juni.,juli.,augusti.,september.,oktober.,november.,december.
+nickname	smeknamn
+no	nej
+OK	OK
+optional	tillval
+page	sida
+play	spela
+playgame	spela
+pleasewait	var god vänta
+reallywantquit	Vill du verkligen avsluta?
+time	tid
+yes	ja

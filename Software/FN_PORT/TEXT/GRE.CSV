@@ -1,0 +1,83 @@
+change_address	Κατά την εγγραφή σου, δήλωσες λάθος διεύθυνση. Διέθεσε λίγο χρόνο και διόρθωσέ την. Με λάθος διεύθυνση δεν θα λάβεις ταχυδρομικά τις πληροφορίες για το Photo Play net και θα αποκλειστείς από το πρωτάθλημα TROPHY.
+dataprot_agreement	Προστασία Δεδομένων
+details	λεπτομ.
+DP_ALL_cancel	Cancel
+DP_ALL_goon	Go On
+DP_ALL_okay	OK
+DP_ALL_post_headline	Ευχαριστώ για την εγγραφή σου.
+DP_AT_pre_text	-
+DP_BE_post_text	-
+DP_BE_pre_text	-
+DP_CH_pre_text	-
+DP_DE_pre_text	-
+DP_ES_pre_text	-
+DP_FI_pre_text	-
+DP_GR_pre_text	Παρέχεις τη συγκατάθεσή σου στο διοργανωτή για την επεξεργασία των προσωπικών σου μη ευαίσθητων δεδομένων, σύμφωνα με το Νόμο 2472/1997 για την προστασία δεδομένων προσωπικού χαρακτήρα. Για οποιαδήποτε σχετική διευκρίνιση μπορείς να απευθυνθείς γραπτώς στην fun.net Ελλάς Α.Ε.
+DP_IT_post_text	-
+DP_NL_post_text	-
+DP_NL_pre_text	-
+DP_SI_pre_text	-
+ERR_birthdate	Η ημερομηνία γέννησης είναι λάθος ή ελλειπής.
+ERR_city	Το όνομα της πόλης δεν είναι σωστό.
+ERR_email	Η διεύθυνση email δεν είναι σωστή.
+ERR_fname	Παρακαλώ δώστε το όνομά σας.
+ERR_gender	Παρακαλώ δώστε το φύλο σας.
+ERR_input	σφάλμα
+ERR_lname	Παρακαλώ δώστε το επώνυμό σας.
+ERR_street	Η διεύθυνση που δώσατε δεν είναι σωστή ή λείπει ο αριθμός !
+ERR_zip	Το Τ.Κ. είναι λάθος.
+exp_idnumber	Χρησιμοποίησε τον προσωπικό σου ID-κωδικό για να παίξεις στα Photo Play τα οποία δεν σε αναγνωρίζουν.
+female	γυναίκα
+ID_number	ID-κωδικός
+idexp_birth	ημ/νία γέννησης παίκτη
+idexp_check	checksum
+idexp_country	χώρα
+idexp_init	Αρχικά παίκτη
+idexp_zip	Τ.Κ.
+INP_pincode	PIN-Κωδικός ( 4 ψηφία )
+male	ανδρας
+portal_login	έναρξη
+registration_explaination	Παρακαλώ δώσε το ψευδώνυμο και τον μυστικό Pin-κωδικό σου για είσοδο. Σαν Pin-κωδικό μπορείς να δώσεις ένα νούμερο που χρησιμοποιείς συχνά.
+registration_headline	Εγγραφή
+regselect	Εγγράφεσαι για πρώτη φορά σε αυτό το Photo Play! Εάν είσαι νέος παίκτης πρέπει να δώσεις τα πλήρη στοιχεία σου, εάν έχεις ήδη κάνει εγγραφή στο Photo Play net, χρησιμοποίησε τον ID-κωδικό σου για να παίξεις.
+regselect_full_button	Είμαι νέος παίκτης και θα ήθελα να εγγραφώ στο Photo Play net.
+regselect_id_button	Εχω ήδη εγγραφεί και θα χρησιμοποιήσω τον ID-κωδικό μου για να παίξω.
+turnoff_final	τελική διακοπή:
+turnoff_msg	Το Photo Play net απενεργοποιήθηκε σε αυτό το Photo Play. Παρακαλούμε ειδοποιήστε το προσωπικό του καταστήματος.
+attention	ΠΡΟΣΟΧΗ !
+cancel	Διακόπτω
+changegame	αλλαγή παιχνιδιού
+credits	credits
+everythingright	Είναι όλα τα στοιχεία σωστά ?
+exit	Exit
+explaination	επεξήγηση
+goback	πίσω
+hello	Γειά σου
+info	Info
+information	πληροφορίες
+INP_birthdate	ημ/νία γέννησης
+INP_city	πόλη
+INP_email	Email
+INP_firstname	όνομα
+INP_gender	φύλο
+INP_lastname	επώνυμο
+INP_locationname	όνομα καταστήματος
+INP_nickname	ψευδώνυμο
+INP_street	οδός + αριθμός
+INP_telefon	τηλέφωνο
+INP_zip	Τ.Κ.
+INP_zipcode	Ταχυδρομικός Κώδικας
+insertmoney	Ρίξτε κέρμα !
+month_long	Ιανουάριος,Φεβρουάριος,Μάρτιος,Απρίλιος,Μάιος,Ιούνιος,Ιούλιος,Αύγουστος,Σεπτέμβριος,Οκτώβριος,Νοέμβριος,Δεκέμβριος
+month_short	Ιαν.,Φεβρ.,Μαρτ.,Απρ.,Μαι.,Ιουν.,Ιουλ.,Αυγ.,Σεπτ.,Οκτ.,Νοεμ.,Δεκ.
+nickname	ψευδώνυμο
+no	όχι
+OK	ΟΚ
+optional	προαιρ.
+page	σελίδα
+play	παίζω
+playgame	παίζω
+pleasewait	παρακαλώ περιμένετε
+reallywantquit	Θέλετε πραγματικά να διακόψετε ?
+time	ώρα
+yes	ναι

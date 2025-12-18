@@ -1,0 +1,84 @@
+ASK_devicelocation	Που είναι το παιχνίδι τοποθετημένο ?
+ASK_dialinsettings	Με ποιόν τρόπο καλεί το Photo Play το δίκτυο?
+ASK_operatorident	Ποιός είναι ο τοποθετητής?
+autodatatrans	αυτόματη μεταβίβαση δεδομένων
+autodatatrans_exp	Επιλέξτε πάντα την αυτόματη μεταβίβαση, απενεργοποιήστε μόνο σε περίπτωση προβλήματος.
+basicsettings	βασικές ρυθμίσεις
+datatransmission	μεταβίβαση δεδομένων
+dial_pulse	παλμική κλήση
+dial_tone	τονική κλήση
+funnetsetup	Ρυθμίσεις Photo Play net
+HL_datatrans	μεταβιβάσεις δεδομένων
+HL_statsday	ημερήσια στατιστικά
+HL_sysdata	πληροφορίες συστήματος
+HL_updates	update που λήφθησαν
+INP_dialmode	τρόπος κλήσης
+INP_dialmode_exp	Στα περισσότερα τηλεφωνικά δίκτυα λειτουργεί η τονική κλήση,μερικές φορές σε παλαιά τηλεφωνικά δίκτυα χρησιμοποιείται η παλμική κλήση.
+INP_externalline	νούμερο που δίνει εξωτερική γραμμή
+INP_externalline_exp	Εάν αυτό το Photo Play είναι συνδεμένο σε τηλεφωνικό κέντρο, πρέπει να δώσετε το νούμερο που χρειάζεται για να πάρει εξωτερική γραμμή.
+INP_licencenumber	άδεια πρόσβασης
+INP_licencenumber_exp	Εχετε παραλάβει μια άδεια πρόσβασης από την fun.net. Παρακαλώ βάλτε εδώ αυτό τον κωδικό για να δηλώσετε στην fun.net πως αυτό το Photo Play ανήκει σε σας.
+INP_locinput_exp	Είναι πολύ βασικό να συμπληρώσετε τη διεύθυνση της έδρας ακριβώς. Εάν υπάρχουν δύο ή περισσότερα μηχανήματα στην ίδια έδρα, πρέπει πολύ προσεκτικά να μπουν τα ίδια ακριβώς στοιχεία σε όλα τα μηχανήματα !
+INP_password	κωδικός
+INP_password_exp	Για αποφυγή περίπτωσης κατάχρησης της άδειας πρόσβασής σας, παρακαλώ δηλώστε τον προσωπικό κωδικό που σας έδωσε η fun.net.
+INP_popnumber	Photo Play net - νούμερο κλήσης
+INP_popnumber_exp	Επιλέξτε το κατάλληλο νούμερο κλήσης για σας. Το νούμερο αυτό εξαρτάται από την περιοχή που βρίσκεται το κατάστημα.
+missinghousenumb	Δεν δώσατε αριθμό διεύθυνσης !
+modeminit	Modem Init
+modeminit_exp	Για να έχετε ιδανική κλήση ανάλογα με την περιοχή που βρίσκεστε, μπορείτε κατόπιν συμβουλής των τεχνικών της fun.net να δώσετε επιπλέον ρυθμίσεις (modem init).
+modemresponse	απόκριση modem
+operatorpassword	Κωδικός τοποθετητή
+plsenterppser	παρακαλώ δώστε τον αριθμό σειράς του Photo Play.
+plsenterpwd	παρακαλώ δώστε τον κωδικό σας
+ppserialnumber	αριθμός σειράς Photo Play
+ppserialnumber_exp	Για να έχετε το καλύτερο δυνατόν service, σας παρακαλώ δώστε τον αριθμό σειράς αυτού του Photo Play ( δείτε στο πίσω μέρος του μηχανήματος ) 
+reportdatatrans	Ανάλυση της τελευταίας μεταβίβασης δεδομένων
+SB_datatrans	μεταβίβαση\nδεδομένων
+SB_funnetinfo	πληροφορίες Photo Play net
+SB_register	εγγραφή Photo Play net
+startdatatrans	εκκίνηση μεταβίβασης δεδομένων
+success_no	αποτυχία
+success_yes	επιτυχής
+transbetween	μεταβίβαση μεταξύ %s και %s
+unknown	άγνωστο
+wronglicnumb	Η άδεια πρόσβασης είναι λάθος !
+wrongpubadr	Παρακαλώ δώστε τη σωστή διεύθυνση αυτού του Photo Play.
+wrongpubname	Παρακαλώ δώστε το σωστό όνομα καταστήματος.
+wrongzip	Ο Τ.Κ. που δώσατε είναι λάθος !
+attention	ΠΡΟΣΟΧΗ !
+cancel	Διακόπτω
+changegame	αλλαγή παιχνιδιού
+credits	credits
+everythingright	Είναι όλα τα στοιχεία σωστά ?
+exit	Exit
+explaination	επεξήγηση
+goback	πίσω
+hello	Γειά σου
+info	Info
+information	πληροφορίες
+INP_birthdate	ημ/νία γέννησης
+INP_city	πόλη
+INP_email	Email
+INP_firstname	όνομα
+INP_gender	φύλο
+INP_lastname	επώνυμο
+INP_locationname	όνομα καταστήματος
+INP_nickname	ψευδώνυμο
+INP_street	οδός + αριθμός
+INP_telefon	τηλέφωνο
+INP_zip	Τ.Κ.
+INP_zipcode	Ταχυδρομικός Κώδικας
+insertmoney	Ρίξτε κέρμα !
+month_long	Ιανουάριος,Φεβρουάριος,Μάρτιος,Απρίλιος,Μάιος,Ιούνιος,Ιούλιος,Αύγουστος,Σεπτέμβριος,Οκτώβριος,Νοέμβριος,Δεκέμβριος
+month_short	Ιαν.,Φεβρ.,Μαρτ.,Απρ.,Μαι.,Ιουν.,Ιουλ.,Αυγ.,Σεπτ.,Οκτ.,Νοεμ.,Δεκ.
+nickname	ψευδώνυμο
+no	όχι
+OK	ΟΚ
+optional	προαιρ.
+page	σελίδα
+play	παίζω
+playgame	παίζω
+pleasewait	παρακαλώ περιμένετε
+reallywantquit	Θέλετε πραγματικά να διακόψετε ?
+time	ώρα
+yes	ναι

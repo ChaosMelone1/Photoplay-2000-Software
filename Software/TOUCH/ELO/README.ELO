@@ -1,0 +1,50 @@
+                           ELODEV(TM)
+                          Version 1.7a
+                                
+                              Notes
+                         March 28, 1996
+
+----------------------------------------------------------------
+                FILES IN THE \TOUCH SUBDIRECTORY
+----------------------------------------------------------------
+
+This subdirectory contains the following files:
+
+     ELODEV.EXE     Elo's touchscreen driver program.
+     ELOCALIB.EXE   Touchscreen calibration program.
+     ELODEMO.ZIP    Contains VGA touchscreen demo program.
+     INFO.EXE       Diagnostic program which displays the current
+                    settings of ELODEV.
+     TOUCHES.EXE    Example program which displays touch
+                    coordinates using ELODEV.
+     BUSSTAT.EXE    Program for testing bus controllers.
+                    Previously called 141-STAT. See
+                    Troubleshooting below.
+     COMDUMP.EXE    Program for testing serial controllers. See
+                    Troubleshooting below.
+     SAWDUMP.EXE    Diagnostic program for IntelliTouch
+                    touchscreens.
+     @6253.ADF      Description file for the E271-2202 Micro
+                    Channel controller.
+     ELODIFF.ZIP    Contains lists of the differences between
+                    this version of ELODEV and the previous
+                    versions.
+
+----------------------------------------------------------------
+                         TROUBLESHOOTING
+----------------------------------------------------------------
+
+If the calibration program does not respond to your touch, see
+the DOS and Windows Driver Guide for troubleshooting information.
+
+----------------------------------------------------------------
+                     ELODEMO ERROR MESSAGES
+----------------------------------------------------------------
+
+If ELODEMO aborts with error codes 202 or 203 (not enough
+memory), remove any resident (TSR) programs and then run ELODEMO
+again. ELODEMO requires a minumum of 400K bytes free RAM.
+
+If ELODEMO says "ELOGRAPH.CAL not correct format", erase
+ELOGRAPH.CAL, recalibrate, and run ELODEMO again. You had a .CAL
+file from a previous release of ELODEV.

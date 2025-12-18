@@ -1,0 +1,775 @@
+#41
+Adjust sensitivity
+$1
+Adjusts the controller's ability to detect a
+touch. For example, an application may require
+a user to use latex gloves. Increasing the
+controller's sensitivity will allow for
+greater ability to detect the finger through
+the latex glove.
+
+NOTE: Increasing the sensitivity decreases the
+touchscreen's accuracy.
+$2
+Adjusts the controller's ability to detect a
+touch. For example, an application may require
+a user to use latex gloves. Increasing the
+controller's sensitivity will allow for
+greater ability to detect the finger through
+the latex glove.
+
+NOTE: Increasing the sensitivity decreases the
+touchscreen's accuracy.
+$3
+Adjusts the controller's ability to detect a
+touch. For example, an application may require
+a user to use latex gloves. Increasing the
+controller's sensitivity will allow for
+greater ability to detect the finger through
+the latex glove.
+
+NOTE: Increasing the sensitivity decreases the
+touchscreen's accuracy.
+
+#43
+AutoBaud detection
+$1
+You can disable or enable automatic baud rate
+detection. Disabling the AutoBaud feature
+allows the controller to automatically reset
+itself when power is applied at the
+predefined baud rate.
+$2
+You can disable or enable automatic baud rate
+detection. Disabling the AutoBaud feature
+allows the controller to automatically reset
+itself when power is applied at the
+predefined baud rate.
+$3
+You can disable or enable automatic baud rate
+detection. Disabling the AutoBaud feature
+allows the controller to automatically reset
+itself when power is applied at the
+predefined baud rate.
+
+#31
+Set Frequency
+$1
+Set Frequency lets you adjust the operating
+frequency of the controller to optimize
+rejection of electrical noise from the
+monitor or the touchscreen environment.
+
+Select a specific operating frequency or
+choose Test Frequencies to check each
+frequency and list suggested setting(s).
+$2
+Set Frequency lets you adjust the operating
+frequency of the controller to optimize
+rejection of electrical noise from the
+monitor or the touchscreen environment.
+
+Select a specific operating frequency or
+choose Test Frequencies to check each
+frequency and list suggested setting(s).
+$3
+Set Frequency lets you adjust the operating
+frequency of the controller to optimize
+rejection of electrical noise from the
+monitor or the touchscreen environment.
+
+Select a specific operating frequency or
+choose Test Frequencies to check each
+frequency and list suggested setting(s).
+
+#32
+Suggested Frequencies
+$1
+The list of suggested frequencies is shown
+in order of "best" to "worst", based upon
+the amount of monitor noise measured during
+the test just completed.
+
+Note: Due to the nature of monitor noise,
+results of this test may vary each time the
+test is run.  
+
+Suggestion: Choose a frequency at or near the
+top of the list.  You will be given a chance
+to draw using the new operating frequency
+immediately after selection.
+
+Select an operating frequency or press
+ESCape to return to the previous menu.
+$2
+The list of suggested frequencies is shown
+in order of "best" to "worst", based upon
+the amount of monitor noise measured during
+the test just completed.
+
+Note: Due to the nature of monitor noise,
+results of this test may vary each time the
+test is run.  
+
+Suggestion: Choose a frequency at or near the
+top of the list.  You will be given a chance
+to draw using the new operating frequency
+immediately after selection.
+
+Select an operating frequency or press
+ESCape to return to the previous menu.
+$3
+The list of suggested frequencies is shown
+in order of "best" to "worst", based upon
+the amount of monitor noise measured during
+the test just completed.
+
+Note: Due to the nature of monitor noise,
+results of this test may vary each time the
+test is run.  
+
+Suggestion: Choose a frequency at or near the
+top of the list.  You will be given a chance
+to draw using the new operating frequency
+immediately after selection.
+
+Select an operating frequency or press
+ESCape to return to the previous menu.
+
+#22
+Calibration
+$1
+Calibrate the touchscreen.
+$2
+Calibrate the touchscreen to the active
+display.
+$3
+IMPORTANT: THIS OPTION WILL DELETE THE
+CALIBRATION DATA CURRENTLY STORED IN THE
+CONTROLLER.
+
+CONTROLLER CALIBRATION
+======================
+
+Calibration is performed by the controller.
+You must touch two points on the screen as
+they appear (one in the bottom left, and one
+in the top right).
+The data from these touches is used by the
+controller to establish the usable area
+of the touchscreen.
+
+The calibrated area is stored in EEPROM on
+the controller. Hence, this calibration is
+non-volatile.
+i.e. when the system is switched off,
+the calibration is not lost.
+
+#13
+Color Bars
+$1
+Used for checking the color purity of the 
+display.
+$2
+Used for checking the color purity of the 
+display.
+$3
+Used for checking the color purity of the 
+display.
+
+#14
+Color Purity
+$1
+Used for checking the color purity of the 
+display.
+$2
+Used for checking the color purity of the 
+display.
+$3
+Used for checking the color purity of the 
+display.
+
+#44
+Communication parameters
+$1
+You can change the controller's default
+communications parameters to parameters of
+your choice.
+Example: No Parity, 8 DataBits, 1 StopBit
+$2
+You can change the controller's default
+communications parameters to parameters of
+your choice.
+Example: No Parity, 8 DataBits, 1 StopBit
+$3
+You can change the controller's default
+communications parameters to parameters of
+your choice.
+Example: No Parity, 8 DataBits, 1 StopBit
+
+#12
+Configure
+$1
+Allows various controller options to be
+changed.
+$2
+This option passes control to the menu of
+various modifiable options. This menu allows
+adjustment of the controller sensitivity,
+data protocol, autobaud detection and the
+communication parameters.
+$3
+This passes control to the menu of the
+modifiable options.
+ 
+The following options are available:
+
+1) Adjust sensitivity. Adjusts the 
+   controller's ability to detect a touch. 
+   For example a person may be required to 
+   use latex gloves. Increasing the 
+   controller's sensitivity will allow for
+   a greater ability to detect the finger
+   through the latex glove.
+
+2) Data protocol.  You can change the
+   default operating format and mode used on
+   power up.
+
+   Note: This is only required if the
+         default format and mode are not
+         used.
+
+3) AutoBaud detection. You can disable or
+   enable automatic baud rate detection.
+   Disabling the AutoBaud feature allows
+   the controller to automatically reset
+   itself when power is applied at the
+   predefined baud rate.
+
+4) Communication parameters.  You can change
+   the controller's default communications
+   parameters.
+   Example: No Parity, 8 DataBits, 1 StopBit
+
+#42
+Data protocol
+$1
+Change the controller's default operating
+format and mode used on power-up.
+
+Note: This is only required if the default
+      format and mode are not used.
+$2
+Change the controller's default operating
+format and mode used on power-up.
+
+Note: This is only required if the default
+      format and mode are not used.
+$3
+Change the controller's default operating
+format and mode used on power-up.
+
+Note: This is only required if the default
+      format and mode are not used.
+
+#11
+Diagnostics
+$1
+Tests/Adjusts the MicroTouch touchscreen.
+$2
+This selection opens the Diagnostics
+Menu.  This menu allows you to find the
+touchscreen, calibrate, and check the
+controller's ability to ignore
+environmental noise.
+$3
+This selection opens the Diagnostics Menu.
+The following options are available:
+
+1) Find touchscreen.  This option searches
+   all supported communication ports for
+   an active touchscreen.
+
+2) Calibration.  This option allows you to
+   calibrate the touchscreen.
+
+3) Noise check.  This option allows you to
+   change the controller's operating
+   frequency to optimize it's noise
+   rejection capability.
+
+#62
+Disable
+$1
+Configure the controller not to do
+automatic baud rate detection.
+$2
+Configure the controller not to do
+automatic baud rate detection.
+$3
+Configure the controller not to do
+automatic baud rate detection.
+
+#61
+Enable
+$1
+Configure the controller to do automatic
+baud rate detection.
+$2
+Configure the controller to do automatic
+baud rate detection.
+$3
+Configure the controller to do automatic
+baud rate detection.
+
+#16
+Exit to DOS
+$1
+Leave Microcal, and return control to DOS
+$2
+Leave Microcal, and return control to DOS
+$3
+Leave Microcal, and return control to DOS
+
+#46
+Exit to Main Menu from Configure
+$1
+Return to Microcals Main Menu.
+$2
+Return to Microcals Main Menu.
+$3
+Return to Microcals Main Menu.
+
+#25
+Exit to Main Menu from Diagnostics
+$1
+Return to Microcals Main Menu.
+$2
+Return to Microcals Main Menu.
+$3
+Return to Microcals Main Menu.
+
+#81
+F1 - Help
+$1
+Displays help about the current menu option.
+$2
+Displays help information about the menu
+option currently highlighted.
+$3
+Pressing this key will give help information
+about the menu option currently pointed at
+(i.e.  context sensitive help).
+
+For  example, suppose the Main Menu is
+displayed, and you need help about the
+'Re-Configure' option. Point the menu cursor
+at this option, and then press F1.
+
+#82
+F2 - Select help level
+$1
+Allows you to select the level of help you
+require.
+$2
+Allows you to select the level of help you
+require.
+  
+ Three levels are available:
+
+ Reminder: a short description of the
+ function.
+
+ Summary : a more detailed description.
+
+ Detailed help: a full description of the
+ function.
+$3
+Allows you to specify the level of help you
+require.
+
+ You may choose one of three levels of help:
+
+ Reminder - a short description of the
+ function. This level is suitable if you
+ simply  need a short reminder of what a
+ particular function is.
+
+ Summary - a more  detailed  description  of
+ the function.
+
+ Detailed description - This level is useful
+  if you are unfamiliar with Microcal. It
+  displays a full description of the function
+  in question.
+
+#83
+F3 - Draw
+$1
+Allows you to check the touchscreen by
+'finger painting' on the screen.
+$2
+Allows you to check the touchscreen by
+'finger painting' on the screen.
+
+ The following keys are active during draw:
+
+ 1 - 3 : change color (CGA);
+     9 : change color palette (CGA);
+ 1 - 9 : change color (EGA/VGA);
+
+ g or G: draw 10x10 grid over drawing area
+
+ Space : clear screen;
+
+ ESC   : exit drawing mode.
+$3
+Allows you to check the touchscreen by
+'finger painting' on the screen.
+
+ The following keys are active during draw:
+
+ 1 - 3 : change color (CGA);
+     9 : change color palette (CGA);
+ 1 - 9 : change color (EGA/VGA);
+
+ g or G: draw 10x10 grid over drawing area
+
+ Space : clear screen;
+
+ ESC   : exit drawing mode.
+
+#84
+F4 - Terminal
+$1
+Send RS-232 data directly to the touchscreen.
+$2
+Characters typed on the keyboard are sent to
+the touchscreen.  Microcal Terminal displays
+typed characters as well as touchscreen
+responses and touch coordinate information.
+$3
+Microcal Terminal allows you to communicate
+with the touchscreen via the keyboard.  You
+may send commands and receive responses and
+touch coordinate information.
+
+Characters typed on the keyboard are sent to
+the touchscreen using the current baud rate
+and communications parameters.  Microcal
+Terminal displays typed characters as well
+as touchscreen responses and touch coordinate
+information.
+
+Characters with an ASCII value of less than
+32 or greater than 127 are displayed using
+the PC's default symbol set.
+
+Microcal Terminal does not display the
+Carriage Return or Line Feed characters,
+but positions the cursor appropriately.
+Carriage Return also causes a line feed.
+
+#85
+F5 - VideoMode
+$1
+Selects the current video mode from a list
+of available video modes.
+$2
+Selects the current video mode from a list
+of available video modes.
+
+ If the video mode is changed, the touch-
+ screen must be recalibrated, as the display
+ areas for the various video modes are
+ different.
+$3
+Selects the current video mode from a list
+of available video modes.
+
+ If the video mode is changed, the touch-
+ screen must be recalibrated, as the display
+ areas for the various video modes are
+ different.
+
+#86
+F6 - ResetStatus
+$1
+Resets Microcal to its initial state (i.e.
+all menu options reset, comms parameters set
+to defaults, status box set to 'Search not
+active'.
+$2
+Resets  Microcal  to its initial state (i.e.
+all menu options reset, comms parameters set
+to defaults, status box set to 'Search not
+active'.
+$3
+Resets  Microcal  to its initial state (i.e.
+all menu options reset, comms parameters set
+to defaults, status box set to 'Search not
+active'.
+
+#51
+Factory Default
+$1
+Configures the controller's data protocol
+to use format decimal and mode stream.
+$2
+Configures the controller's data protocol
+to use format decimal and mode stream.
+$3
+Configures the controller's data protocol
+to use format decimal and mode stream.
+
+#21
+Find touchscreen
+$1
+This will search for a connected touchscreen.
+$2
+This will perform an automatic search of the
+communication ports for any connected touch-
+screen, operating with any comms parameters.
+
+The touchscreen (if found) is reset, and the
+status box is updated with the correct
+communications parameters, hardware and
+firmware version.
+$3
+This scans the communication ports for a
+connected touchscreen, operating with any
+communication parameters.
+
+If a touchscreen is found, it is reset.
+The status box is then updated with the
+correct communication parameters, the
+hardware and firmware version.
+
+Note that this option does not change the
+controller's active communication parameters:
+it changes the computer's communication
+parameters to match the controller.
+
+#91
+Help level 1 : reminder
+$1
+Sets the help level to 1 (reminder).  When
+you select help, a short reminder of the
+subject chosen will be printed.
+$2
+Sets the help level to 1 (reminder).  When
+you select help, a short reminder of the
+subject chosen will be printed.
+$3
+Sets the help level to 1 (reminder).  When
+you select help, a short reminder of the
+subject chosen will be printed.
+
+#92
+Help level 2 : summary
+$1
+Sets the help level to 2 (summary).  When
+you select help, a detailed summary of the
+subject chosen will be printed.
+$2
+Sets the help level to 2 (summary).  When
+you select help, a detailed summary of the
+subject chosen will be printed.
+$3
+Sets the help level to 2 (summary).  When
+you select help, a detailed summary of the
+subject chosen will be printed.
+
+#93
+Help level 3 : detailed description
+$1
+Sets the help level to 3 (detailed
+description). When you select help,
+a detailed explanation of the chosen
+subject will be given.
+$2
+Sets the help level to 3 (detailed
+description). When you select help,
+a detailed explanation of the chosen
+subject will be given.
+$3
+Sets the help level to 3 (detailed
+description). When you select help,
+a detailed explanation of the chosen
+subject will be given.
+
+#1
+Introduction to Microcal
+$1
+$2
+$3
+ÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ
+Introduction
+ÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ
+Microcal is a program designed to allow you to
+calibrate and test monitors fitted with
+MicroTouch touchscreens.
+
+With Microcal you can:
+
+  Calibrate the touchscreen controller to
+  your own requirements.
+
+  Perform more detailed tests on the accuracy
+  of operation of your touchscreen.
+
+Microcal is designed to be easy to use.
+It will give you plenty of help,
+suggest which step to take next, and will try
+to locate problems for you.
+
+As you perform the various tests in Microcal,
+you will notice the menu bar moves by itself.
+This is Microcal's way of suggesting which
+step you might take next.
+
+ÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ
+  Screen layout
+ÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ
+
+The  Microcal screen is split into several
+distinct areas :
+
+ø Menu.   The current menu of options is shown
+  on the left of the display.
+
+ø Status.  The status box shows the current
+  RS-232 settings,  and the reset status of
+  the touchscreen. The current screen mode,
+  video card detected and help level are
+  also shown.
+
+ø Function key line. This line is displayed
+  at the very bottom of the screen, and shows
+  the various function keys available.
+
+When a new menu page is selected, it is shown
+on top of the previous one, so you can
+keep track of 'where you are'.
+
+ÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ
+  Using Microcal
+ÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ
+
+To select a menu option, use the cursor up or
+down keys to point to an option, then press
+ENTER to select it.
+
+When the function key line is shown, an 'F'
+key may be selected instead of a menu option.
+
+To exit from any option or menu, press ESC.
+
+ÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ
+  Help
+ÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ
+
+A comprehensive on-line help facility is
+included in Microcal. You can get help in two
+ways :
+
+1) Help index. If you press '?', an index of
+   all the help subjects is displayed. Use the
+   cursor keys to point at the one you want,
+   then press the <ENTER> key.
+
+2) Context sensitive help. You can get help
+   about the current menu you are in by simply
+   pressing  F1 or the 'H' key.
+   Help information will be displayed about
+   the menu option currently pointed at.
+
+  The level of help given can also be defined
+  by pressing F2 ('Help level'). Three levels
+  of help are available :
+
+  1) Reminder.  A short reminder of the menu
+     function is displayed.
+
+  2) Summary.  A more detailed explanation of
+     the function is given.
+
+  3) Detailed  help. A full explanation of the
+     function is given, together with examples
+     where relevant.
+
+#23
+Noise check
+$1
+Noise Check allows the user to adjust the
+operating frequency of the controller to
+optimize rejection of electrical noise from
+the monitor or the touchscreen environment.
+$2
+Noise Check allows the user to adjust the
+operating frequency of the controller to
+optimize rejection of electrical noise from
+the monitor or the touchscreen environment.
+$3
+Noise Check allows the user to adjust the
+operating frequency of the controller to
+optimize rejection of electrical noise from
+the monitor or the touchscreen environment.
+
+#52
+Select Protocol
+$1
+Select the controller's data protocol from
+a list of different formats and modes. 
+$2
+Select the controller's data protocol from
+a list of different formats and modes. 
+$3
+Select the controller's data protocol from
+a list of different formats and modes. 
+
+#80
+Status box
+$1
+Displays information about the touch
+controller, the current communication
+settings, and the display mode.
+$2
+Displays information about the touch
+controller, the current communication
+settings, and the display mode.
+$3
+Displays information about the touch
+controller, the current communication
+settings, and the display mode.
+
+The Status box contains three sections:
+
+  1. Touchscreen Status:  The top portion
+     of the status box shows the
+     controller's output identity, hardware
+     version, firmware version, and results
+     of the self-test.
+
+  2. Communication Settings: The middle 
+     portion of the Status box shows the
+     current communication port and IRQ,
+     communication rate (baud), and data
+     format (parity, data bits, stop bit)
+     being used by the touch controller.
+
+     These parameters indicate the working
+     parameters of your touchscreen.
+
+  3. Display Information and Help Level:  
+     The bottom portion of the Status box 
+     shows the video card detected, the 
+     current video mode, and the current 
+     help level.
+
+     Note: if you change the display mode,  
+     be sure to calibrate the touchscreen 
+     because the display area is different
+     in each mode.
+

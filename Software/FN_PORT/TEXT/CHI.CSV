@@ -1,0 +1,75 @@
+change_address	Our system administration encounters an invalid address. Please take a moment to check and correct your data. Using an invalid address will mean that none of your Photo Play net information can be posted to you, and you can't get your personal photo play net ID-card.
+dataprot_agreement	資料保密約定
+details	詳細資料
+DP_AT_pre_text	使用者資料保密規定
+DP_CH_pre_text	bla bla
+DP_DE_pre_text	Du beauftragst den Veranstalter Deine Daten auf Basis des deutschen Datenschutzrechtes zu verarbeitet. Anfragen zu Deinen Daten bitte schriftlich an fun.net Germany GmbH!
+DP_ES_pre_text	Tus datos ser&aacute;n tratados de manera confidencial y solo se utilizar&aacute;n para la elaboraci&oacute;n de la clasificaci&oacute;n. Para m&aacute;s informaci&oacute;n ponte en contacto con fun.net Service GmbH.
+DP_FI_pre_text	-
+DP_GR_pre_text	The organizer is engaged to process your data, according to Greek Law No. 2472/1997 for protecting personal-nature data. For any further details you may write a letter to fun.net Hellas S.A.
+DP_IT_post_text	Hiermit genehmige ich, dass fun.net Italia S.r.l. meine Daten fuer das Abhalten eines Turniersystems und fuer das Zusenden von Werbematerial verwendet. Gemaess dem Gesetz 675/96, Art. 13 habe ich jederzeit das Recht, meine Daten einsehen zu koennen, Aenderungen veranlassen zu koennen und.  Weiters kann ich auch meine Daten loeschen lassen oder jederzeit diese Genehmigung widerrufen (mittels schriftlicher Mitteilung an fun.net Italia Srl).
+DP_SI_pre_text	使用者資料保密規定
+ERR_birthdate	出生日期輸入錯誤或不完整
+ERR_city	城市名稱輸入錯誤
+ERR_email	電子郵件地址輸入錯誤
+ERR_fname	請輸入您的名字!
+ERR_gender	性別欄未輸入!
+ERR_input	輸入錯誤!
+ERR_lname	請輸入姓氐!
+ERR_street	地址輸入錯誤!
+ERR_zip	郵遞區號輸入錯誤!
+exp_idnumber	此識別碼可以讓您在其他PhotoPlay機器上登入
+female	女
+ID_number	辨識號碼
+idexp_birth	玩家生日
+idexp_check	系統檢查碼
+idexp_country	國家
+idexp_init	玩家姓名縮寫
+idexp_zip	郵遞區號
+INP_pincode	密碼(四位數)
+male	男
+portal_login	使用者登入
+registration_explaination	請輸入玩家代號和密碼以便進入註冊畫面,密碼可以用生日或是電話號碼
+registration_headline	使用者註冊
+regselect	這是您第一次登入這台PhotoPlay機器! 假如您從未接觸過PhotoPlay,請先告訴我們您的個人資料;假如您曾經在PhotoPlay網路上註冊過,現在只要輸入您的辨識號碼就可以開始進行遊戲
+regselect_full_button	我是新使用者,我想在PhotoPlay網路上註冊
+regselect_id_button	我已經註冊過了,我要用我的辨識號碼進行遊戲
+turnoff_final	機器停用日期:
+turnoff_msg	這台機器上的PhotoPlay Net功能已經被關閉了,請通知服務人員處理
+attention	注意!!!
+cancel	取消
+changegame	選擇其他遊戲
+credits	點數
+everythingright	確定所有資料都輸入正確?
+exit	離開
+explaination	說明
+goback	返回
+hello	您好
+info	情報
+information	情報
+INP_birthdate	生日
+INP_city	縣市
+INP_email	E-mail
+INP_firstname	名字
+INP_gender	性別
+INP_lastname	姓氐
+INP_locationname	本場所名稱
+INP_nickname	玩家代號
+INP_street	街道名稱 + 號碼
+INP_telefon	電話
+INP_zip	郵遞區號
+INP_zipcode	郵遞區號
+insertmoney	請投幣!
+month_long	一月,二月,三月,四月,五月,六月,七月,八月,九月,十月,十一月,十二月
+month_short	一月,二月,三月,四月,五月,六月,七月,八月,九月,十月,十一月,十二月
+nickname	玩家代號
+no	否
+OK	是
+optional	非必要項目
+page	頁數
+play	遊戲開始
+playgame	遊戲開始
+pleasewait	請稍候
+reallywantquit	確定結束遊戲?
+time	時間
+yes	是

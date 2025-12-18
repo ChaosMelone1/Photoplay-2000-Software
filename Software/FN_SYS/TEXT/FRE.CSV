@@ -1,0 +1,84 @@
+ASK_devicelocation	Où est placé l'appareil?
+ASK_dialinsettings	Comment connecter le Photo Play?
+ASK_operatorident	Qui est l'exploitant ?
+autodatatrans	\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nTransmission automatiques des données\n\n\n\n
+autodatatrans_exp	Sauf indication contraire, sélectionnez toujours le mode automatique de transmisson des données.
+basicsettings	Installations de base
+datatransmission	Transmission des données
+dial_pulse	Numérotation par implulsion
+dial_tone	Numérotation par fréquence vocale
+funnetsetup	Réglages Photo Play Net
+HL_datatrans	transmission de données
+HL_statsday	statistiques quotidiennes
+HL_sysdata	Informations sur le système
+HL_updates	Updates reçus
+INP_dialmode	Mode de numérotation
+INP_dialmode_exp	La plupart des téléphones fonctionnent par tonalité, cependant certains, plus anciens, fonctionnent par implusion.
+INP_externalline	numéro pour obtenir la ligne extérieure
+INP_externalline_exp	Si ce Photo Play est connecté à un standart téléphonique, vous devez entrer le chiffre nécessaire pour prendre la ligne extérieure.
+INP_licencenumber	numéro de licence
+INP_licencenumber_exp	Vous avez reçu un numéro de licence de la part de fun.net. Veuillez entrer ce numéro pour que fun.net puisse identifier ce Photo Play.
+INP_locinput_exp	Il est essentiel que vous indiquiez l'adresse précise de l'emplacement. Si vous exploitez deux appareils ou plus dans cet emplacement, veillez à entrer exactement les mêmes informations dans chacun des appareils.
+INP_password	mot de passe
+INP_password_exp	Afin d'éviter toute utilisation abusive de votre numéro de licence, entrez votre code secret.
+INP_popnumber	Numéro de téléphone Photo Play Net
+INP_popnumber_exp	Validez le numéro de téléphone qui correspond à l'emplacement.
+missinghousenumb	Vous avez oublié d'entrer le numéro de téléphone de l'emplacement !
+modeminit	Initialisation du Modem
+modeminit_exp	Afin d'adapter le Modem à cet emplacement, vous pouvez demander à notre service technique les commandes AT.
+modemresponse	réponse du Modem
+operatorpassword	Mot de passe Exploitant
+plsenterppser	Veuillez entrer le numéro de série réel de ce Photo Play.
+plsenterpwd	veuillez entrer votre mot de passe
+ppserialnumber	N° de série Photo Play
+ppserialnumber_exp	Afin d'offir à nos clients le meilleur service possible, nous vous prions de bien vouloir entrer le numéro de série Photo Play. (ce numéro se trouve à l'arrière de l'appareil).
+reportdatatrans	Analyse de la dernière transmission de données.
+SB_datatrans	transmission de\ndonnées
+SB_funnetinfo	Informations sur Photo Play Net
+SB_register	Inscription sur Photo Play Net
+startdatatrans	Commencer la transmission
+success_no	échec
+success_yes	transmis
+transbetween	transmission des données entre %s et %s
+unknown	inconnu
+wronglicnumb	Le numéro de licence est faux!
+wrongpubadr	Veuillez entrer la bonne adresse de l'emplacement de ce Photo Play.
+wrongpubname	Veuillez entrer le nom de l'emplacement.
+wrongzip	Ce code postal est faux!
+attention	Attention !
+cancel	Annuler
+changegame	Changer de jeu
+credits	Crédits
+everythingright	Les données sont-elles correctes ?
+exit	Quitter
+explaination	Explication
+goback	Retour
+hello	Bonjour
+info	Info
+information	information
+INP_birthdate	date de naissance
+INP_city	Ville
+INP_email	E-mail
+INP_firstname	Prénom
+INP_gender	Sexe
+INP_lastname	Nom
+INP_locationname	Emplacement
+INP_nickname	Pseudonyme
+INP_street	n° et rue
+INP_telefon	Téléphone
+INP_zip	CP
+INP_zipcode	Code Postal
+insertmoney	Introduire des pièces !
+month_long	janvier,février,mars,avril,mai,juin,juillet,août, septembre,octobre,novembre,décembre
+month_short	janv,fév,mar,avr,mai,juin,juil,août,sept,oct,nov,déc
+nickname	Pseudonyme
+no	non
+OK	OK
+optional	en option
+page	page
+play	Jouer
+playgame	Jouer
+pleasewait	Patienter
+reallywantquit	Etes-vous sûr de vouloir quitter ?
+time	temps
+yes	Oui

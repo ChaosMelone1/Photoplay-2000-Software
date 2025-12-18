@@ -1,0 +1,84 @@
+ASK_devicelocation	Where is this machine placed?
+ASK_dialinsettings	How does the Photo Play dial to the network?
+ASK_operatorident	Who is the operator?
+autodatatrans	automatic data transmission
+autodatatrans_exp	Unless otherwise indicated, select automatic data transmission.
+basicsettings	basic settings
+datatransmission	data transmission
+dial_pulse	pulse dial
+dial_tone	tone dial
+funnetsetup	Photo Play net settings
+HL_datatrans	data transmissions
+HL_statsday	daily statistics
+HL_sysdata	system information
+HL_updates	received updates
+INP_dialmode	dialling mode
+INP_dialmode_exp	Most telephone systems should work with tone dialling, sometimes old telephone systems are using puls dialling.
+INP_externalline	number to get an outside line
+INP_externalline_exp	If this Photo Play is attached to a telephone system, you have to enter the number which is needed to get an outside line.
+INP_licencenumber	license number
+INP_licencenumber_exp	You have received a license number from fun.net. Please enter this number to tell fun.net that this Photo Play belongs to you.
+INP_locinput_exp	It is very important that you fill out the address of the location exactly. If you operate two or more devices at this location, be careful and input the same data on all devices accurately!
+INP_password	password
+INP_password_exp	In order to avoid abuse of your license number, please enter your secret password.
+INP_popnumber	Photo Play net telephone number
+INP_popnumber_exp	Select the telephone number best suitable for you. The telephone number which can be used depends on your location.
+missinghousenumb	You have forgotten to enter a house number !
+modeminit	Modem Init
+modeminit_exp	In order to adapt the modem ideally for this location, you can input a modem init command recommend on a fun.net technician.
+modemresponse	modem response
+operatorpassword	Operator-Password
+plsenterppser	please enter a valid serial number for this Photo Play.
+plsenterpwd	please enter your password
+ppserialnumber	Photo Play Serial Number
+ppserialnumber_exp	To offer our customers an optimal service, we would like to ask you for the serial number of this Photo Play. ( see on the backside of the machine )
+reportdatatrans	Analysis of the last data transmission
+SB_datatrans	data-\ntransmission
+SB_funnetinfo	Photo Play net information
+SB_register	Photo Play net registration
+startdatatrans	start data transmission
+success_no	failed
+success_yes	successfull
+transbetween	data transmission between %s and %s
+unknown	unknown
+wronglicnumb	The license number you have entered is wrong !
+wrongpubadr	Please enter the right address of this Photo Play.
+wrongpubname	Please enter the right name of the location.
+wrongzip	The zip-code you have entered is wrong !
+attention	ATTENTION !
+cancel	Cancel
+changegame	change game
+credits	credits
+everythingright	Are all inputs correct?
+exit	Exit
+explaination	explanation
+goback	back
+hello	hello
+info	info
+information	information
+INP_birthdate	birthdate
+INP_city	city
+INP_email	Email
+INP_firstname	first name
+INP_gender	gender
+INP_lastname	last name
+INP_locationname	pubname
+INP_nickname	my nickname
+INP_street	street + nr.
+INP_telefon	telephone
+INP_zip	ZIP
+INP_zipcode	ZIP-code
+insertmoney	Please insert money !
+month_long	january,february,march,april,may,june,july,august,september,october,november,december
+month_short	jan.,feb.,mar.,apr.,mai,jun.,jul.,aug.,sep.,oct.,nov.,dec.
+nickname	nickname
+no	no
+OK	OK
+optional	optional
+page	page
+play	play
+playgame	play
+pleasewait	please wait
+reallywantquit	Do you really want to quit ?
+time	time
+yes	yes

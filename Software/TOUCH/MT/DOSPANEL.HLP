@@ -1,0 +1,143 @@
+#0
+Touch Mode
+
+  Use the Touch Mode options to specify the touch actions that
+  equate to mouse events like clicking, double-clicking, and
+  dragging.  There are three touch modes available: 
+
+     Desktop
+
+     Drawing
+
+     Button
+$
+Desktop Mode      
+
+  Desktop mode is useful for general purpose desktop applications.
+  In desktop mode, the initial touch locates the cursor on the screen.
+  Holding your finger steady is equivalent to pressing and holding
+  the mouse button.  Lifting your finger is equivalent to releasing
+  the mouse button.
+
+  To click, touch the object and then lift your finger off the screen.
+
+  To double-click, quickly tap the object twice, in the same location.
+  The two taps must occur within the time defined by the double-click
+  speed in the Touch Screen control panel.
+$
+Desktop Mode (continued)            
+
+  To drag, touch the object and then slide your finger.  When you are
+  done dragging, lift your finger off the screen.  Lifting your finger
+  is equivalent to releasing the mouse button.
+$
+Drawing Mode   
+
+  In drawing mode, touching the screen is equivalent to pressing and
+  holding down the mouse button.  Drawing mode is useful for draw,
+  paint, illustrator, and graphics applications.
+  
+  To click, touch the object and then lift your finger off the screen.
+  
+  To double-click, quickly tap the object twice, in the same location.
+  The two taps must occur within the time defined by the double-click
+  speed in the Touch Screen control panel.
+  
+  To drag, touch the object and slide your finger.  When you are done
+  dragging, lift your finger off the screen.  Lifting your finger is
+  equivalent to releasing the mouse button.
+$
+Button Mode                                          
+
+  In button mode, touching the screen is equivalent to pressing and
+  releasing the mouse button.  The action happens immediately.  You do
+  not need to lift your finger off the screen for the action to happen.
+  Button mode is useful for applications that use buttons for controls.
+
+  To click, touch the object.
+
+  To double-click, quickly tap the object twice, in the same location.
+  The two taps must occur within the time defined by the double-click
+  speed in the Touch Screen control panel.
+
+  To drag, touch the object and then slide your finger.  When you are
+  done dragging, lift your finger off the screen.
+#3
+Audible Feedback
+
+  Audible Feedback allows you to select whether a tone is generated on
+  mouse button down, mouse button up or not at all.  When enabled, the
+  tone signifies that a mouse button event has been generated.
+
+  Select the Down box to hear a tone on mouse button down or the Up box
+  to hear a tone on mouse button up.  Touching the same box twice will
+  disable the tone.
+#5
+Double-Click Speed
+
+  Double-Click Speed allows you to change how quickly the touch screen
+  must be tapped or touched for the system to register a double-click
+  or drag.  A double-click or drag occurs when you quickly tap or touch
+  the touch screen twice.  Altering the Double-Click Speed setting
+  changes the Double-Click Speed setting for the mouse as well.  
+
+  Not all DOS applications support the concept of double-clicking and
+  those that do support it don't implement it in a common way.  Thus
+  the performance of this feature will vary among applications and some
+  experimentation with the speed setting may be required.
+
+  Drag the scroll bar toward Slow or Fast to decrease or increase
+  the double-click speed respectively.
+#8
+Calibrate
+
+  During the manufacturing process, MicroTouch calibrates every touch
+  screen.  Calibration defines the dimensions of the active area of the
+  screen and determines the edges of the screen image.  In general, you
+  should not have to calibrate the touch screen.  However, you may need
+  to calibrate the touch screen if the cursor does not follow the
+  movement of your finger or if you adjust the size (resolution) of the
+  screen image.  When you calibrate the touch screen, the controller
+  stores the touch points in nonvolatile memory.  Therefore, you do not
+  need to calibrate the touch screen each time you start your system.
+
+  To calibrate the touch screen:
+
+  1.  Choose Calibrate.
+  2.  When calibrating a touch screen, make sure you:
+$
+Calibrate (continued)
+
+      ú Face the monitor directly performing the calibration in the
+        position (sitting or standing) that you will be using it.
+      ú Touch the calibration targets slowly and accurately.  The touch
+        point is registered when you lift your finger off the screen.
+
+  Note: If you do not touch the screen within 20 seconds, the system
+        cancels the calibration process.
+
+  3.  When you finish calibrating the touch screen, test it as follows:
+
+      ú Touch the center of the screen and check that the cursor is
+        located underneath your finger.
+      ú Move your finger to each corner and edge of the screen.  Check
+        that the cursor follows your finger and reaches the edges.
+#9
+Offset 
+
+  Offset allows you to place the cursor at a selected distance
+  away from the exact point that you touch the screen.  Adjusting
+  the cursor to be offset above your finger enables you to see
+  the cursor better when you are trying to touch small items.  
+
+  Select the Offset button to offset the cursor.  Touch the screen
+  at the desired distance below the cursor, within the rectangular
+  space provided.
+
+  Note:  Offset can only be set below the cursor.  Also, Offset
+  will diminish as your finger approaches the bottom edge of the
+  touch screen, allowing you to touch items in this area.  If you
+  do not touch the screen within 20 seconds, the process is cancelled.
+
+                            (End of help)
+

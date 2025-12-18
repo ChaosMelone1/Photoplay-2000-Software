@@ -1,0 +1,67 @@
+deletefunmail	Θέλεις πραγματικά να σβήσεις αυτό το fun.mail ?
+email_to	email προς %s
+emailrecipient	διεύθυνση email του παραλήπτη
+emailrecipient_exp	Δώσε την διεύθυνση email του παραλήπτη.
+funmail_birthdayletter	ΝΑ ΖΗΣΕΙΣ!!.......ΚΑΙ ΧΡΟΝΙΑ ΠΟΛΛΑ!!\n \nΟι Ολυμπιακοί Αγώνες, το Καρναβάλι του Ρίο, το MASTERS, το Παγκόσμιο Πρωτάθλημα Ποδοσφαίρου ... είναι μεγάλες γιορτές, αλλά το πιο σημαντικό γεγονός είναι σίγουρα τα γενέθλιά σου.\nΗ ομάδα του Photo Play net σου εύχεται ό,τι καλύτερο, μια υπέροχη μέρα με τους φίλους σου, πολλά φιλιά, μπαλόνια και χαρούμενα πρόσωπα.\nΧρόνια σου πολλά!\n \nΗ ομάδα Photo Play net :-)
+funmail_birthdaylettername	Χρόνια Πολλά !!!
+funmail_receiver1	Κάνε μια έκπληξη στους φίλους σου με funny email μέσω Internet, ή ...
+funmail_receiver2	γράψε ένα funny μήνυμα σε άλλους παίκτες του Photo Play Net, ή ...
+funmail_receiver3	πες στην Κεντρική έδρα του Photo Play Net αυτό που πάντα ήθελες να πείς !
+funmail_to	fun.mail προς %s
+funmail_welcomeletter	Γειά σου!\n\nΖήσε μέσα στο δίκτυο, απόλαυσε το  παιχνίδι, κάνε \nφιλίες, δοκίμασε τις δυνάμεις σου  γίνε μέλος \nτης net-community!\n\nΕλα στο διπλό MASTERS: διάλεξε ένα ή δύο από τα \nπαράλληλα παιχνίδια και γίνε πρωταθλητής.\nΣτείλε e@cards στο Internet που θα κάνουν όλους \nνα μιλούν για σένα! Κι όχι μόνο αυτό: τα \nπιο φρέσκα fun.news σε περιμένουν μαζί με νέες \nπληροφορίες και με πολλές-πολλές εκπλήξεις μόνο \nγια σένα!  Touch it!\n\nΗ ομάδα σου στο δίκτυο του Photo Play\nPhoto Play net Team :-)
+funmail_welcomelettername	Καλωσήρθες στο PP-net
+funmailpreview	Προεπισκόπηση
+funmailquit	Θέλετε σίγουρα να διακόψετε?
+mailaction_answer	απάντηση
+mailaction_del	σβήνω
+mailaction_read	διάβασε
+newmail_none	διάβασε fun.mails
+newmail_one	ένα νέο fun.mail !
+newmail_some	%d νέα fun.mails !
+pay4mail	Μπορείς να στείλεις μόνο ένα δωρεάν fun.mail την ημέρα στην Κεντρική έδρα Photo Play net. Περισσότερα fun.mails κοστίζουν όσο κι ένα απλό fun.mail. Αύριο μπορείς φυσικά να στείλεις ένα ακόμη δωρεάν fun.mail στην Κεντρική έδρα Photo Play net. Ευχαριστούμε για την κατανόηση!
+pay4mail_headline	ΠΡΟΣΟΧΗ! δεν έχεις δωρεάν fun.mail ...
+selectmailplayer	Επέλεξε έναν παίκτη από τη λίστα για να του στείλεις fun.mail.
+selmailbackgr	Διάλεξε εικόνα για φόντο του fun.mail
+sendfunmail	αποστολή fun.mail
+sentfunmail	Ευχαριστούμε για το fun.mail! Ελεγξε τις επόμενες ημέρες εάν έλαβες απάντηση.
+sentfunmail_getonefree	Ευχαριστούμε για το fun.mail! Στείλε ένα ακόμη fun.mail δωρεάν σαν bonus. :)
+whogetsmail	Ποιός θα είναι ο τυχερός που θα λάβει σήμερα το μήνυμά σου ?
+writefunmail	γράψε fun.mail
+wrongemailaddress	H διεύθυνση email του παραλήπτη\nείναι λάθος, παρακαλώ έλεγξε \nτη διεύθυνση
+attention	ΠΡΟΣΟΧΗ !
+cancel	Διακόπτω
+changegame	αλλαγή παιχνιδιού
+credits	credits
+everythingright	Είναι όλα τα στοιχεία σωστά ?
+exit	Exit
+explaination	επεξήγηση
+goback	πίσω
+hello	Γειά σου
+info	Info
+information	πληροφορίες
+INP_birthdate	ημ/νία γέννησης
+INP_city	πόλη
+INP_email	Email
+INP_firstname	όνομα
+INP_gender	φύλο
+INP_lastname	επώνυμο
+INP_locationname	όνομα καταστήματος
+INP_nickname	ψευδώνυμο
+INP_street	οδός + αριθμός
+INP_telefon	τηλέφωνο
+INP_zip	Τ.Κ.
+INP_zipcode	Ταχυδρομικός Κώδικας
+insertmoney	Ρίξτε κέρμα !
+month_long	Ιανουάριος,Φεβρουάριος,Μάρτιος,Απρίλιος,Μάιος,Ιούνιος,Ιούλιος,Αύγουστος,Σεπτέμβριος,Οκτώβριος,Νοέμβριος,Δεκέμβριος
+month_short	Ιαν.,Φεβρ.,Μαρτ.,Απρ.,Μαι.,Ιουν.,Ιουλ.,Αυγ.,Σεπτ.,Οκτ.,Νοεμ.,Δεκ.
+nickname	ψευδώνυμο
+no	όχι
+OK	ΟΚ
+optional	προαιρ.
+page	σελίδα
+play	παίζω
+playgame	παίζω
+pleasewait	παρακαλώ περιμένετε
+reallywantquit	Θέλετε πραγματικά να διακόψετε ?
+time	ώρα
+yes	ναι

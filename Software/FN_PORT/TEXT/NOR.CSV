@@ -1,0 +1,83 @@
+change_address	Vår systemadministrasjon får en ugyldig adresse. Vennligst bruk et øyeblikk til å sjekke og rette dine data. Å bruke en ugyldig adresse vil si at ingen av dine Photo Play net informasjoner vil nå deg. Da kan vi dessverre ikke invitere deg til trofé-begivenheten eller sende deg gevinster som du kan vinne.
+dataprot_agreement	Avtale for beskyttelse av data/informasjon
+details	detaljer
+DP_ALL_cancel	Cancel
+DP_ALL_goon	Go On
+DP_ALL_okay	OK
+DP_ALL_post_headline	Takk for din registrering.
+DP_AT_pre_text	-
+DP_BE_post_text	-
+DP_BE_pre_text	-
+DP_CH_pre_text	-
+DP_DE_pre_text	-
+DP_ES_pre_text	-
+DP_FI_pre_text	-
+DP_GR_pre_text	The organizer is engaged to process your data, according to Greek Law No. 2472/1997 for protecting personal-nature data. For any further details you may write a letter to fun.net Hellas S.A.
+DP_IT_post_text	-
+DP_NL_post_text	-
+DP_NL_pre_text	-
+DP_SI_pre_text	In compliance with the provisions of the Law for the protection of personal data ( Offical Gazette RS no. 59/99 ) I allow the company fun.net to keep, maintain and process my personal data ( name, surname, birth date, sex, permanent or temporary residence,... ) and to forward them to other persons for the need of competition (MASTERS) on the machines (Photo Play) for the period of competition. I agree that in compliance with the rules or conditions of the competition a membership card is issued to me.
+ERR_birthdate	Fødselsdatoen er ugyldig eller ufullstendig.
+ERR_city	Stedsnavnet er ugyldig.
+ERR_email	Email-adressen er ugyldig.
+ERR_fname	Vennligst skriv inn ditt fornavn.
+ERR_gender	Velg riktig kjønn.
+ERR_input	Feil
+ERR_lname	Vennligst skriv inn ditt etternavn.
+ERR_street	Adressen du har skrevet inn er ugyldig eller ufullstendig.
+ERR_zip	Postnummeret er ugyldig!
+exp_idnumber	Benytt din personlige ID-kode til å logge deg inn mot de Photo Play-maskinene som du ennå ikke har spilt på.
+female	kvinne
+ID_number	ID-nummer
+idexp_birth	Spillerens fødselsdag
+idexp_check	Kontrollsum
+idexp_country	Land
+idexp_init	Spiller-initialer
+idexp_zip	Postnummer
+INP_pincode	min PIN-kode ( 4 sifre )
+male	mann
+portal_login	Logg inn
+registration_explaination	Vennligst skriv inn ditt alias/klengenavn og din PIN-kode får å registrere deg. Som PIN-kode kan du f.eks. bruke din fødselsdato eller sifre fra ditt telefonnummer.
+registration_headline	Registrering
+regselect	Hvis du allerede er registrert i Photo Play net, så bruk ditt ID-nummer for å spille. Hvis det er første gang du registrerer deg, så fyll inn alle data for å blir registrert til Photo Play net.
+regselect_full_button	Jeg er en ny spiller, og jeg vil registrere meg i Photo Play net.
+regselect_id_button	Jeg er allerede registrert, og jeg bruker mitt ID-nummer for å spille.
+turnoff_final	Avstengning:
+turnoff_msg	Photo Play net ble deaktivisert på denne Photo Play-maskinen. Vennligst varsle betjeningen.
+attention	OBS!
+cancel	Avbryt
+changegame	Bytte spill
+credits	kreditt
+everythingright	Er alle opplysningene korrekte?
+exit	Exit
+explaination	Forklaring
+goback	Tilbake
+hello	Hei
+info	info
+information	informasjon
+INP_birthdate	fødselsdato
+INP_city	Sted
+INP_email	Email
+INP_firstname	Fornavn
+INP_gender	Kjønn
+INP_lastname	Etternavn
+INP_locationname	Navn på lokasjon/oppstillingssted
+INP_nickname	Mitt alias/klengenavn
+INP_street	Gate + nr.
+INP_telefon	Telefon
+INP_zip	Postnr.
+INP_zipcode	Postnummer
+insertmoney	Legg på penger!
+month_long	Januar,Februar,Mars,April,Mai,Juni,Juli,August,September,Oktober,November,Desember
+month_short	Jan.,Feb.,Mar.,Apr.,Mai,Jun.,Jul.,Aug.,Sep.,Oct.,Nov.,Des.
+nickname	alias/kallenavn
+no	nei
+OK	OK
+optional	optional
+page	side
+play	Spille
+playgame	Spill
+pleasewait	Vennligst vent
+reallywantquit	Vil du virkelig avslutte ?
+time	tid
+yes	Ja

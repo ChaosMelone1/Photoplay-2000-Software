@@ -1,0 +1,11 @@
+#$MTIMFH
+#$-:Image Map file created by Map THIS!
+#$-:Map THIS! free image map editor by Todd C. Wilson
+#$-:Please do not edit lines starting with "#$"
+#$VERSION:1.30
+#$DATE:Wed Aug 30 15:54:10 2000
+#$PATH:Y:\info\
+#$GIF:home.gif
+#$FORMAT:ncsa
+#$EOH
+rect *back* 1,1 640,480

@@ -1,0 +1,83 @@
+change_address	A administração do nosso sistema encontra um endereço inválido. Por favor verifique e altere os seus dados. Se o endereço for inválido não lhe poderemos enviar informações nem o convidar a participar nos Campeonatos Mundiais.
+dataprot_agreement	Acordo para protecção de dados
+details	Detalhes
+DP_ALL_cancel	Cancel
+DP_ALL_goon	Go On
+DP_ALL_okay	OK
+DP_ALL_post_headline	Thank you for your registration
+DP_AT_pre_text	A organização compromete-se, a processar os seus dados segundo a Lei Austriaca para proteção de dados. Nosso Nº é 0362913. Se tiver alguma dúvida, por favor contacte fun.net International Service GmbH, Schörfling, Austria.
+DP_BE_post_text	-
+DP_BE_pre_text	-
+DP_CH_pre_text	bla bla
+DP_DE_pre_text	-
+DP_ES_pre_text	Os teus dados serão tratados de maneira confidencial e só serão utilizados para a elaboração das classificações. Para mais informações contacta a fun.net Service GmbH.
+DP_FI_pre_text	-
+DP_GR_pre_text	The organizer is engaged to process your data, according to Greek Law No. 2472/1997 for protecting personal-nature data. For any further details you may write a letter to fun.net Hellas S.A.
+DP_IT_post_text	-
+DP_NL_post_text	-
+DP_NL_pre_text	-
+DP_SI_pre_text	De acordo com as provisões da Lei de Protecção de Dados Pessoais (Official Gazette RS nº 59/99), dou permissão á Fun.net para guardar, conservar e processar os meus dados pessoais (nome,apelidos,data de nascimento,sexo,residência...) e remete-los a terceiros por necessidades da competição (MASTERS) nas máquinas (Photo Play) durante o período de competição. Dou permissão para que, de acordo com as regras ou condições da competição, me seja enviado o meu Cartão de Identificação.
+ERR_birthdate	A data de nascimento é inválida ou está incompleta.
+ERR_city	O nome da cidade não é válido.
+ERR_email	A morada do email não é válida.
+ERR_fname	Por favor, escreve o teu nome!
+ERR_gender	Por favor, especificar sexo.
+ERR_input	Data errada
+ERR_lname	Por favor, escreve o teu sobrenome!
+ERR_street	A morada está incorrecta!
+ERR_zip	Este Código Postal não é válido!
+exp_idnumber	Usa o teu Código de Identificação, caso a máquina não te reconheça.
+female	Mulher
+ID_number	Nr. Identificação
+idexp_birth	Data de nascimento do jogador
+idexp_check	Chave aleatória
+idexp_country	País
+idexp_init	Iniciais do jogador
+idexp_zip	Código Postal
+INP_pincode	Código/PIN(4 dígitos)
+male	Homem
+portal_login	Inscreve-te
+registration_explaination	Por favor, escreve o teu nickname e um Código-PIN para te registares. Como password podes utilizar a tua data de nascimento ou o teu número de telefone, por exemplo.
+registration_headline	Inscrição
+regselect	Vais-te inscrever pela primeira vez nesta Photo Play! Se és um novo jogador, deves indicar todos os teus dados e morada completa; Se já te inscreveste na Photo Play Net, utiliza o teu Código do cartão de Identificação para jogares.
+regselect_full_button	Sou um novo jogador, e gostaria de me inscrever na Photo Play Net.
+regselect_id_button	Já estou inscrito e vou usar o meu código do Cartão de Identificação.
+turnoff_final	Desligar por completo
+turnoff_msg	Photo Play Net foi desactivado nesta máquina. Por favor contacte o nosso staff.
+attention	ATENÇÃO!!!
+cancel	Cancelar
+changegame	Mudar de jogo
+credits	Créditos
+everythingright	Os dados estão correctos?
+exit	Sair
+explaination	Explicação
+goback	Atrás
+hello	Olá
+info	Informação
+information	Informação
+INP_birthdate	Aniversário
+INP_city	Cidade
+INP_email	E-mail
+INP_firstname	Nome
+INP_gender	Sexo
+INP_lastname	sobrenome
+INP_locationname	Nome do Local
+INP_nickname	nickname
+INP_street	Morada
+INP_telefon	Telefone
+INP_zip	Código Postal
+INP_zipcode	Código Postal
+insertmoney	Insira moeda, por favor !
+month_long	Janeiro, Fevereiro, Março, Abril, Maio, Junho, Julho, Agosto, Setembro, Outubro, Novembro, Dezembro
+month_short	Jan., Fev., Mar., Abr., Mai., Jun., Jul., Ago., Set., Out., Nov., Dez.
+nickname	Nickname
+no	Não
+OK	OK
+optional	Opcional
+page	Página
+play	Jogar
+playgame	Jogue
+pleasewait	Espere, por favor
+reallywantquit	De certeza que quer desistir ?
+time	Tempo
+yes	Sim

@@ -1,0 +1,83 @@
+change_address	Quando ti sei iscritto hai inserito un indirizzo sbagliato. Ti prego d'inserire l'indirizzo esatto. Con un indirizzo non corretto non possiamo inviarti nessuna informazione relativa al Photo Play net e non sei ammesso a partecipare al torneo.
+dataprot_agreement	Accordo di protezione dei dati.
+details	dettagli
+DP_ALL_cancel	Cancel
+DP_ALL_goon	Go On
+DP_ALL_okay	OK
+DP_ALL_post_headline	grazie per esserti registrato
+DP_AT_pre_text	-
+DP_BE_post_text	-
+DP_BE_pre_text	-
+DP_CH_pre_text	Autorizzo fun.net Switzerland Sevice GmbH al trattamento dei miei dati per la gestione della competizione e per l'invio del materiale informativo. Per ulteriori informazioni di preghiamo di communicarti con fun.net Switzerland Service GmbH!
+DP_DE_pre_text	-
+DP_ES_pre_text	-
+DP_FI_pre_text	-
+DP_GR_pre_text	The organizer is engaged to process your data, according to Greek Law No. 2472/1997 for protecting personal-nature data. For any further details you may write a letter to fun.net Hellas S.A.
+DP_IT_post_text	Autorizzo fun.net Italia s.r.l. al trattamento dei miei dati per la gestione della competizione e per l'invio del materiale informativo o pubblicitario. Informativa sulla legge 675/96: I dati che ci rilascia saranno trattati elettronicamente per consentire la partecipazione alle nostre competizioni. Il loro conferimento è facoltativo, ma è condizione essenziale per poter partecipare alle competizioni. Titolare del trattamento in oggetto è fun.net Italia S.r.l., via Mecenate 84/6 Milano. Per la gestione delle competizioni i suoi dati potranno essere conferiti per un trattamento autonomo e correlato alla nostra capogruppo fun.net International Service G.m.b.H.  con sede in Photo Play Street 1, Schoerfling (Austria).  Ai sensi dell'art. 13 della L. 675/96, potrà in qualsiasi momento e gratuitamente consultare, far modificare, cancellare i  suoi dati o semplicemente opporsi al loro utilizzo per qualsiasi finalità scrivendo a fun.net Italia all'indirizzo sopra indicato. I suoi dati, dietro suo specifico ed espresso consenso, potranno inoltre essere utilizzati da fun.net, nel totale rispetto della loro riservatezza, per informarla sul lancio di nuove competizioni, l'attivazione di nuovi giochi o di nuovi servizi, per comunicazioni in genere sulle iniziative di suo interesse.
+DP_NL_post_text	-
+DP_NL_pre_text	-
+DP_SI_pre_text	-
+ERR_birthdate	Data di nascita non corretta o incompleta.
+ERR_city	Nome della città non valido.
+ERR_email	Indirizzo email non valido.
+ERR_fname	Prego inserire il tuo nome!
+ERR_gender	Prego specificare maschio o femmina.
+ERR_input	Immissione errata
+ERR_lname	Prego inserire il tuo cognome.
+ERR_street	L'indirizzo che hai inserito non è valido o manca il numero civico!
+ERR_zip	Codice postale non valido!
+exp_idnumber	Utilizza il tuo codice giocatore per iscriverti sulle macchine Photo Play diverse da quella del tuo locale abituale.
+female	femmina
+ID_number	Codice giocatore
+idexp_birth	Compleanno del giocatore
+idexp_check	controllo somma
+idexp_country	Stato
+idexp_init	Iniziali del giocatore
+idexp_zip	Codice postale
+INP_pincode	Codice PIN (4 cifre)
+male	maschio
+portal_login	Giocare
+registration_explaination	Per giocare, inserisci il tuo soprannome e un codice PIN segreto. Come codice PIN puoi utilizzare ad esempio la tua data di nascita o il tuo numero di telefono.
+registration_headline	Giocare
+regselect	Hai inserito i tuoi dati in questo Photo Play per la prima volta! Se sei un un nuovo giocatore dovresti indicare il tuo indirizzo completo di numero civico, se sei già iscritto a Photo Play net, utilizza il tuo codice giocatore per giocare.
+regselect_full_button	Sono un nuovo giocatore e vorrei iscrivermi a Photo Play net.
+regselect_id_button	Ho già un'iscrizione e utilizzo il mio codice giocatore per giocare.
+turnoff_final	disattivazione definitiva
+turnoff_msg	Photo Play net was deactivated on this Photo Play. Please contact the staff.
+attention	ATTENZIONE!
+cancel	Annullare
+changegame	Cambiare gioco
+credits	Crediti
+everythingright	Tutti i dati sono corretti?
+exit	Terminare
+explaination	Spiegazioni
+goback	Indietro
+hello	Benvenuti
+info	Info
+information	informazioni
+INP_birthdate	Data di nascita
+INP_city	Città
+INP_email	e-mail
+INP_firstname	Nome
+INP_gender	Sesso
+INP_lastname	Cognome
+INP_locationname	Nome del Locale
+INP_nickname	Soprannome
+INP_street	Via + n°
+INP_telefon	Telefono
+INP_zip	CAP
+INP_zipcode	Codice postale
+insertmoney	Prego inserire i crediti!
+month_long	gennaio,febbraio,marzo,aprile,maggio,giugno,luglio,agosto,settembre,ottobre,novembre,dicembre
+month_short	gen.,feb.,mar.,apr.,mag.,giu.,lug.,ago.,sett.,ott.,nov.,dic.
+nickname	soprannome
+no	no
+OK	OK
+optional	facoltativo
+page	pagina
+play	giocare
+playgame	giocare
+pleasewait	attendere prego
+reallywantquit	Vuoi davvero terminare il gioco?
+time	tempo
+yes	si

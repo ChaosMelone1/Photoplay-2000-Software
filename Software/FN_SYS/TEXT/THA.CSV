@@ -1,0 +1,84 @@
+ASK_devicelocation	เครื่องโฟโต้เพลย์นี้ตั้งอยู่ที่ไหน
+ASK_dialinsettings	เครื่องโฟโต้เพลย์นี้ต่อเข้าระบบเน็ตเวิล์คด้วยวิธีใด
+ASK_operatorident	ใครคือผู้ปฏิบัติการ
+autodatatrans	ถ่ายโอนข้อมูลอัตโนมัติ
+autodatatrans_exp	ให้เลือกถ่ายโอนข้อมูลอัตโนมัติ นอกจากจะเลือกเป็นอย่างอื่น 
+basicsettings	ปรับแต่งเบื้องต้น
+datatransmission	ส่งข้อมูล
+dial_pulse	ระบบหมุน
+dial_tone	ระบบกด
+funnetsetup	ติดตั้งเครือข่าย Photo Play 
+HL_datatrans	ถ่ายเทข้อมูล
+HL_statsday	สถิติประจำวัน
+HL_sysdata	ข้อมูลระบบ
+HL_updates	ข้อมูลใหม่ที่ได้รับ
+INP_dialmode	ระบบหมุนโทรศัพท์
+INP_dialmode_exp	ต้องใช้โทรศัพท์ระบบกด ระบบเก่าส่วนใหญ่จะเป็นระบบหมุน
+INP_externalline	หมายเลขสำหรับรับสายนอก
+INP_externalline_exp	เครื่องโฟโต้เพลย์นี้ได้ต่อเข้ากับสายโทรศัพท์แล้ว คุณต้องใส่หมายเลขโทรศัพท์ที่จะใช้โทรออก
+INP_licencenumber	หมายเลขทะเบียน
+INP_licencenumber_exp	คุณได้รับเลขหมายลงทะเบียนจาก fun.net เพื่อบอก Photo Play ว่าเครื่องนี้เป็นของคุณ
+INP_locinput_exp	จำเป็นอย่างยิ่งที่คุณจะต้องใส่ที่อยู่ให้ถูกต้องและเหมือนกัน ถ้าคุณมีเครื่องมากกว่า 2 เครื่องในสถานที่เดียวกัน 
+INP_password	รหัสผ่าน
+INP_password_exp	กรุณาใส่รหัสผ่านเพื่อป้องกันการใช้ลิกขสิทธิ์
+INP_popnumber	หมายเลขโทรศัพท์ของเครือข่าย
+INP_popnumber_exp	ให้เลือกหมายเลขโทรศัพท์ที่เหมาะสมในสาขานั้นๆ
+missinghousenumb	คุณลืมใส่เลขที่บ้าน !
+modeminit	ระบบโมเด็ม
+modeminit_exp	เพื่อที่จะปรับแต่งโมเด็มให้ถูกต้องในสาขาของท่าน คุณครวจะใส่รายละเอียดของโมเด็มตามที่ช่างได้บอกไว้
+modemresponse	สัญญาณตอบรับของโมเด็ม
+operatorpassword	รหัสผ่านของผู้ดูแลระบบ
+plsenterppser	กรุณาใส่หมายเลขเครื่อง Photo Play เครื่องนี้
+plsenterpwd	กรุณาใส่รหัสผ่าน
+ppserialnumber	หมายเลขเครื่องของ Photo Play
+ppserialnumber_exp	เพื่อให้การบริการเป็นไปอย่างถูกต้อง เรามีความจำเป็นอย่างยิ่งที่จะต้องทราบหมายเลขเครื่องของเครื่อง Photo Play นี้ (โปรดตรวจสอบจากด้านหลังเครื่อง)
+reportdatatrans	ประมวญผลการโอนข้อมูลครั้งที่แล้ว
+SB_datatrans	ข้อมูล-\nสื่อสาร
+SB_funnetinfo	ข้อมูลของระบบเครือข่าย Photo Play
+SB_register	ลงทะเบียน Photot Play
+startdatatrans	เริ่มต้นการถ่ยโอนข้อมูล
+success_no	ล้มเหลว
+success_yes	ประสบผลสำเร็จ
+transbetween	ถ่ายโอนข้อมูลระหว่าง %s กับ %s
+unknown	ไม่ทราบ
+wronglicnumb	คุณใส่หมายเลขลิกขสิทธิ์ไม่ถูกต้อง
+wrongpubadr	กรุณาใส่ที่อยู่ของเครื่องโฟโต้เพลย์นี้
+wrongpubname	โปรดใส่ชื่อของสถานที่ให้ถูกต้อง
+wrongzip	คุณใส่รหัสไปรษณีย์ไม่ถูกต้อง
+attention	ตั้งใจให้ดี
+cancel	ยกเลิก
+changegame	เปลี่ยนเกม
+credits	เครดิต
+everythingright	ยืนยันข้อมูล?
+exit	ออก
+explaination	คำอธิบาย
+goback	ย้อนกลับ
+hello	สวัสดีค่ะ
+info	ข้อมูล
+information	ข้อมูลข่าวสาร
+INP_birthdate	วันเกิด
+INP_city	เขต
+INP_email	จดหมายอิเล็คโทรนิค
+INP_firstname	ชื่อจริง
+INP_gender	เพศ
+INP_lastname	นามสกุล
+INP_locationname	ชื่อผับ
+INP_nickname	ชื่อเล่น
+INP_street	ถนน
+INP_telefon	โทรศัพท์
+INP_zip	รหัส
+INP_zipcode	รหัสไปรษณีย์
+insertmoney	กรุณาใส่เหรียญ !
+month_long	มกราคม,กุมภาพันธ์,มีนาคม,เมษายน,พฤษภาคม,มิถุนายน,กรกฏาคม,สิงหาคม,กันยายน,ตุลาคม,พฤษจิกายน,ธันวาคม
+month_short	ม.ค,ก.พ,มี.ค,เม.ย,พ.ค,มิ.ย,ก.ค,ส.ค,ก.ย,ต.ค,พ.ย,ธ.ค
+nickname	ชื่อเล่น
+no	ไม่
+OK	ตกลง
+optional	ตัวเลือก
+page	หน้า
+play	เล่น
+playgame	เล่น
+pleasewait	กรุณารอสักครู่
+reallywantquit	คุณต้องการที่จะเลิกจริงๆหรือ?
+time	เวลา
+yes	ใช่

@@ -1,0 +1,83 @@
+change_address	Du har angivit en felaktig adress i din anmälning. Var vänlig och ändra till den riktiga. Med en felaktig adress få du ingen Photo Play net information och du blir även utesluteten ur TROPHYN.
+dataprot_agreement	Dataskyddsavtal
+details	Detaljer
+DP_ALL_cancel	avbryta
+DP_ALL_goon	gå vidare
+DP_ALL_okay	ok
+DP_ALL_post_headline	tack för din registrering
+DP_AT_pre_text	-
+DP_BE_post_text	-
+DP_BE_pre_text	-
+DP_CH_pre_text	-
+DP_DE_pre_text	-
+DP_ES_pre_text	-
+DP_FI_pre_text	All information jag ger om mig behandlas enligt personregisterlagen. Jag godkänner att informationen kan användas för direkt marknadsföring.
+DP_GR_pre_text	The organizer is engaged to process your data, according to Greek Law No. 2472/1997 for protecting personal-nature data. For any further details you may write a letter to fun.net Hellas S.A.
+DP_IT_post_text	-
+DP_NL_post_text	-
+DP_NL_pre_text	-
+DP_SI_pre_text	In compliance with the provisions of the Law for the protection of personal data ( Offical Gazette RS no. 59/99 ) I allow the company fun.net to keep, maintain and process my personal data ( name, surname, birth date, sex, permanent or temporary residence,... ) and to forward them to other persons for the need of competition (MASTERS) on the machines (Photo Play) for the period of competition. I agree that in compliance with the rules or conditions of the competition a membership card is issued to me.
+ERR_birthdate	Födelsedatum är ogiltigt eller inte komplett.
+ERR_city	Ortnamnet är felaktigt.
+ERR_email	Mejladressen är felaktig.
+ERR_fname	Var vänlig och skriv in ditt förnamn.
+ERR_gender	Var vänlig specificera kön.
+ERR_input	Inmatningsfel
+ERR_lname	Var vänlig skriv in ditt efternamn.
+ERR_street	Adressen du skrev in är felaktig, eller så saknas husnumret.
+ERR_zip	Postnumret är ogiltigt.
+exp_idnumber	Använd ditt personliga ID-nummer för att logga in på Photo Play-maskiner som inte känner till dig.
+female	Kvinna
+ID_number	ID-nummer
+idexp_birth	Spelarens födelsedatum
+idexp_check	Kontrollsumma
+idexp_country	Land
+idexp_init	Spelarens initialer
+idexp_zip	Postnummer
+INP_pincode	min PIN-kod ( 4 siffror )
+male	man
+portal_login	logga på
+registration_explaination	Skriv ditt smeknamn och en hemlig PIN-kod för att registrera dig. Som PIN-kod kan du använda till exempel din födelsedag eller ditt telefonnummer.
+registration_headline	Registrering
+regselect	Du är ny på den här maskinen! Om du inte har spelat Photo Play net innan, var vänlig fyll i din adress, om du redan är registrerad på Photo Play net, använd ditt ID-nummer för att spela.
+regselect_full_button	Jag är ny på Photo Play net, och skulle gärna vilja registrera mig.
+regselect_id_button	Jag är redan registrerad, så jag använder mitt ID-nummer för att spela.
+turnoff_final	Maskinen stängs av:
+turnoff_msg	Photo Play net har deaktiverats på den här maskinen. Var vänlig kontakta personalen.
+attention	VARNING!
+cancel	Avbryt
+changegame	Byt spel
+credits	krediter
+everythingright	Är alla inställningar korrekta?
+exit	Avsluta
+explaination	Förklaring
+goback	tillbaka
+hello	Hej
+info	info
+information	information
+INP_birthdate	födelsedatum
+INP_city	Ort
+INP_email	Mejl-adress
+INP_firstname	förnamn
+INP_gender	kön
+INP_lastname	efternamn
+INP_locationname	Namn på lokal
+INP_nickname	Mitt smeknamn
+INP_street	Gata + nummer
+INP_telefon	telefon
+INP_zip	Postnummer
+INP_zipcode	Postnummer
+insertmoney	Lägg i pengar tack!
+month_long	januari, februari, mars, april, maj, juni, juli, augusti, spetember, oktober, november, december
+month_short	jan.,feb.,mars.,april.,maj.,juni.,juli.,augusti.,september.,oktober.,november.,december.
+nickname	smeknamn
+no	nej
+OK	OK
+optional	tillval
+page	sida
+play	spela
+playgame	spela
+pleasewait	var god vänta
+reallywantquit	Vill du verkligen avsluta?
+time	tid
+yes	ja

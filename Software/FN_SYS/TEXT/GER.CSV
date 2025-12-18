@@ -1,0 +1,84 @@
+ASK_devicelocation	Wo steht dieses Gerät ?
+ASK_dialinsettings	Wie wählt sich das Gerät ein ?
+ASK_operatorident	Wer ist der Aufsteller ?
+autodatatrans	Automatische Datenübertragung
+autodatatrans_exp	Wählen Sie immer die automatische Datenübertragung, außer es liegt ein driftiger Grund vor diese zu deaktivieren.
+basicsettings	grundlegende Einstellungen
+datatransmission	Datenübertragung
+dial_pulse	Pulswahl
+dial_tone	Tonwahl
+funnetsetup	Photo Play net Einstellungen
+HL_datatrans	Datenübertragungen
+HL_statsday	Tagesstatistiken
+HL_sysdata	System Informationen
+HL_updates	erhaltene Updates
+INP_dialmode	Wahlverfahren
+INP_dialmode_exp	Bei den meisten Telefonsystemen wird es möglich sein mit Tonwahl einzuwählen, bei alten Telefonanlagen bzw. -systemen muß auf die Pulswahl zurückgegriffen werden.
+INP_externalline	Nummer für eine Amtsleitung
+INP_externalline_exp	Wenn dieses Photo Play an eine Telefonanlage angeschlossen ist, so müssen sie hier die Nummer eintragen mit der das Modem eine Amtsleitung erhält.
+INP_licencenumber	Lizenznummer
+INP_licencenumber_exp	Sie haben von fun.net eine Lizenznummer erhalten die sie hier eingeben müssen. Mit dieser Nummer kann fun.net feststellen wem dieses Gerät gehört.
+INP_locinput_exp	Es ist sehr wichtig daß Sie die Adresse des Standortes genau ausfüllen. Wenn Sie mehrere Geräte an einem Standort betreiben, so geben sie auf allen Geräten exakt die gleichen Daten ein !
+INP_password	Passwort
+INP_password_exp	Um Missbrauch ihrer Lizenznummer zu vermeiden, geben Sie hier das geheime Passwort ein das Ihnen fun.net zugeordnet hat.
+INP_popnumber	Photo Play net - Nummer
+INP_popnumber_exp	Wählen Sie die für Sie am besten geeignete Telefonnummer. Die zu verwendende Telefonnummer ist von ihrem Standort abhängig.
+missinghousenumb	Sie haben vergessen eine Hausnummer einzugeben
+modeminit	Modem-Init
+modeminit_exp	Um die Einwahl ideal auf Ihren Standort anzupassen, können Sie auf anraten eines Technikers hier einen Modem-Init Befehl eingeben.
+modemresponse	Modem-Rückmeldung
+operatorpassword	Aufsteller-Passwort
+plsenterppser	Bitte geben Sie eine gültige Seriennummer für diesen Photo Play ein.
+plsenterpwd	Bitte geben Sie ein Passwort ein.
+ppserialnumber	Photo Play Seriennummer
+ppserialnumber_exp	Um unseren Kunden ein optimales Service bieten zu können, bitten wir Sie die Seriennummer des Photo Plays einzugeben. ( siehe Rückseite des Gerätes )
+reportdatatrans	Auswertung der letzten Datenübertragung
+SB_datatrans	Daten-\nübertragung
+SB_funnetinfo	Photo Play net Informationen
+SB_register	Photo Play net Anmeldung
+startdatatrans	Datenübertragung starten
+success_no	nicht erfolgreich
+success_yes	erfolgreich
+transbetween	Datenübertragung zwischen %s und %s
+unknown	unbekannt
+wronglicnumb	Die Lizenznummer die Sie eingegeben haben ist falsch !
+wrongpubadr	Bitte geben Sie die korrekte Adresse dieses Photo Plays ein.
+wrongpubname	Bitte geben Sie einen Lokalnamen ein.
+wrongzip	Die von Ihnen eingegebene Postleitzahl ist falsch !
+attention	ACHTUNG !
+cancel	Abbrechen
+changegame	Spiel wechseln
+credits	Kredite
+everythingright	Sind alle Angaben richtig ?
+exit	Exit
+explaination	Erklärung
+goback	zurück
+hello	Hallo
+info	Info
+information	Informationen
+INP_birthdate	Geburtsdatum
+INP_city	Ort
+INP_email	Email
+INP_firstname	Vorname
+INP_gender	Geschlecht
+INP_lastname	Nachname
+INP_locationname	Lokalname
+INP_nickname	mein Spitzname
+INP_street	Straße + Nr.
+INP_telefon	Telefon
+INP_zip	PLZ
+INP_zipcode	Postleitzahl
+insertmoney	Bitte Geld einwerfen !
+month_long	Jänner,Februar,März,April,Mai,Juni,Juli,August,September,Oktober,November,Dezember
+month_short	Jan.,Feb.,März,April,Mai,Juni,Juli,Aug.,Sep.,Okt.,Nov.,Dez.
+nickname	Spitzname
+no	Nein
+OK	OK
+optional	optional
+page	Seite
+play	Spielen
+playgame	Spielen
+pleasewait	Bitte warten
+reallywantquit	Willst Du wirklich abbrechen ?
+time	Zeit
+yes	Ja

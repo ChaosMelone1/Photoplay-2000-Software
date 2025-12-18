@@ -1,0 +1,84 @@
+ASK_devicelocation	Kje se nahaja aparat?
+ASK_dialinsettings	Na kakšen naèin Photo Play klièe v omrežje?
+ASK_operatorident	Kdo je operater?
+autodatatrans	avtomatski prenos podatkov
+autodatatrans_exp	Izberite avtomatski prenos podatkov, razen, èe imate tehten razlog, da ga izklopite.
+basicsettings	Osnovne nastavitve
+datatransmission	prenos podatkov
+dial_pulse	pulzna izbira
+dial_tone	tonska izbira
+funnetsetup	Photo Play net nastavitve
+HL_datatrans	prenos podatkov
+HL_statsday	dnevna statistika
+HL_sysdata	informacija o sistemu
+HL_updates	podatki obnovljeni
+INP_dialmode	naèin izbiranja
+INP_dialmode_exp	Veèina telefonov deluje s tonskim izbiranjem, starejši pa s pulznim izbiranjem.
+INP_externalline	izhodna številka za zunanjo linijo
+INP_externalline_exp	Èe je ta Photo Play prikljuèen na hišno telefonsko centralo, morate vpisati izhodno številko za zunanjo linijo.
+INP_licencenumber	številka licence
+INP_licencenumber_exp	Številko licence, ki ste jo prejeli od fun.neta vpišite v ta Photo Play, kateri postane vaše igralno mesto.
+INP_locinput_exp	Pomembno je, da vpišete natanèen naslov lokala. Èe operirate z dvema ali veè aparati v istem lokalu, vpišite v vse enake podatke.
+INP_password	geslo
+INP_password_exp	Prosimo vas, da vpišete tajno geslo, z namenom prepreèitve zlorabe vaše številke licence.
+INP_popnumber	telefonska številka Photo Play net
+INP_popnumber_exp	Izberite najprimernejšo telefonsko številko, glede na lokacijo aparata.
+missinghousenumb	Pozabili so vpisati hišno številko !
+modeminit	Inicializacija modema
+modeminit_exp	Z namenom idealne prilagoditve modema tej lokaciji. vpišite priporoèene inicializacijske ukaze za modem.
+modemresponse	odgovor modema
+operatorpassword	Operater-Geslo
+plsenterppser	prosimo vpišite serijsko številko tega Photo Playa.
+plsenterpwd	prosimo vnesite vaše geslo
+ppserialnumber	Photo Play serijska številka
+ppserialnumber_exp	Z namenom nudenja optimalnih storitev našim strankam, vas prosimo za serijsko številko tega Photo Playa, napisano na zadnji strani aparata.
+reportdatatrans	Anelize zadnjega prenosa podatkov
+SB_datatrans	prenos\npodatkov
+SB_funnetinfo	Photo Play net informacija
+SB_register	Photo Play net registracija
+startdatatrans	zaèetek prenosa podatkov
+success_no	napaka
+success_yes	uspešno
+transbetween	prenos podatkov med %s in %s
+unknown	nepoznan
+wronglicnumb	Številka licence, ki ste jo vnesli je napaèna !
+wrongpubadr	Prosimo vpišite pravilen naslov tega Photo Playa.
+wrongpubname	Prosimo vpišite pravilno ime lokacije.
+wrongzip	Vnesena poštna številka je napaèna !
+attention	POZOR !
+cancel	Preklièite
+changegame	zamenjajte igro
+credits	Krediti
+everythingright	Ali so vsi vnešeni podatki pravilni?
+exit	Izhod
+explaination	pojasnilo
+goback	nazaj
+hello	pozdravljeni
+info	info
+information	informacije
+INP_birthdate	datum rojstva
+INP_city	kraj
+INP_email	E-mail
+INP_firstname	ime
+INP_gender	spol
+INP_lastname	priimek
+INP_locationname	ime lokala
+INP_nickname	vzdevek
+INP_street	ulica + št.
+INP_telefon	telefon
+INP_zip	poštna številka
+INP_zipcode	poštna številka
+insertmoney	Prosimo vplaèajte denar !
+month_long	januar,februar,marec,april,maj,junij,julij,avgust,september,oktober,november,december
+month_short	jan.,feb.,mar.,apr.,maj,jun.,jul.,avg.,sep.,okt.,nov.,dec.
+nickname	vzdevek
+no	ne
+OK	OK
+optional	možnost
+page	stran
+play	igra
+playgame	igra
+pleasewait	prosimo poèakajte
+reallywantquit	Ali res želite konèati?
+time	èas
+yes	da

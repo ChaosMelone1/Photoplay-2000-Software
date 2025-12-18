@@ -1,0 +1,133 @@
+REM	-------------------------------------------------------------------
+REM	Standard Keyboard - Groﬂbuchstaben - ENGLISCH
+REM	-------------------------------------------------------------------
+
+REM	-------------------------------------------------------------------
+REM	Language
+
+REM	-------------------------------------------------------------------
+REM	ImgNr	ImageGrafix	
+
+IMAGE	1	\fn_sys\buttons\KBnormal.pcx
+IMAGE	2	\fn_sys\buttons\KBenter.pcx
+IMAGE	3	\fn_sys\buttons\KBspace.pcx
+IMAGE	4	\fn_sys\buttons\KBbacksp.pcx
+IMAGE	5	\fn_sys\buttons\KBexit.pcx
+
+REM	-------------------------------------------------------------------
+REM	FontNr	Flng	Fstyle	Fsize	Fcolor
+
+FONT	1	ENG	arial	18	0
+FONT	2	ENG	unicon	14	0
+
+REM	-------------------------------------------------------------------
+REM	KeyNR	ImgNr	PosX	PosY	FontNr	Text
+
+KEY	101	1	15	245	1	1
+KEY	102	1	62	245	1	2
+KEY	103	1	109	245	1	3
+KEY	104	1	156	245	1	4
+KEY	105	1	203	245	1	5
+KEY	106	1	250	245	1	6
+KEY	107	1	297	245	1	7
+KEY	108	1	344	245	1	8
+KEY	109	1	391	245	1	9
+KEY	111	1	438	245	1	0
+KEY	112	1	485	245	1	-
+
+KEY	201	1	25	290	1	Q
+KEY	202	1	72	290	1	W
+KEY	203	1	119	290	1	E
+KEY	204	1	166	290	1	R
+KEY	205	1	213	290	1	T
+KEY	206	1	260	290	1	Y
+KEY	207	1	307	290	1	U
+KEY	208	1	354	290	1	I
+KEY	209	1	401	290	1	O
+KEY	211	1	448	290	1	P
+KEY	212	1	495	290	1	≈
+
+KEY	301	1	35	335	1	A
+KEY	302	1	82	335	1	S
+KEY	303	1	129	335	1	D
+KEY	304	1	176	335	1	F
+KEY	305	1	223	335	1	G
+KEY	306	1	270	335	1	H
+KEY	307	1	317	335	1	J
+KEY	308	1	364	335	1	K
+KEY	309	1	411	335	1	L
+KEY	311	1	458	335	1	ÿ
+KEY	312	1	505	335	1	∆
+
+KEY	401	1	20	380	1	'
+KEY	402	1	67	380	1	Z
+KEY	403	1	114	380	1	X
+KEY	404	1	161	380	1	C
+KEY	405	1	208	380	1	V
+KEY	406	1	255	380	1	B
+KEY	407	1	302	380	1	N
+KEY	408	1	349	380	1	M
+KEY	409	1	396	380	1	,
+KEY	410	1	443	380	1	.
+KEY	411	1	490	380	1	/
+
+KEY	500	3	100	425	1
+KEY	600	2	555	290	1
+KEY	700	4	540	245	1	
+KEY	800	5	503	425	2	<cancel>
+
+
+REM	-------------------------------------------------------------------
+REM	EventID	Keys
+
+EVENT	1	101
+EVENT	2	102
+EVENT	3	103
+EVENT	4	104
+EVENT	5	105
+EVENT	6	106
+EVENT	7	107
+EVENT	8	108
+EVENT	9	109
+EVENT	0	111
+EVENT	-	112
+
+EVENT	A	301
+EVENT	B	406
+EVENT	C	404
+EVENT	D	303
+EVENT	E	203
+EVENT	F	304
+EVENT	G	305
+EVENT	H	306
+EVENT	I	208
+EVENT	J	307
+EVENT	K	308
+EVENT	L	309
+EVENT	M	408
+EVENT	N	407
+EVENT	O	209
+EVENT	P	211
+EVENT	Q	201
+EVENT	R	204
+EVENT	S	302
+EVENT	T	205
+EVENT	U	207
+EVENT	V	405
+EVENT	W	202
+EVENT	X	403
+EVENT	Y	206
+EVENT	Z	402
+EVENT	≈	212
+EVENT	ÿ	311
+EVENT	∆	312
+
+EVENT	'	401
+EVENT	,	409
+EVENT	.	410
+EVENT	/	411
+
+EVENT	SPC	500
+EVENT	RET	600
+EVENT	BSP	700
+EVENT	ESC	800

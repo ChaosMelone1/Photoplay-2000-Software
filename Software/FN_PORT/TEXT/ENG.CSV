@@ -1,0 +1,83 @@
+change_address	Our system administration encounters an invalid address. Please take a moment to check and correct your data. Using an invalid address will mean that none of your Photo Play net information can be posted to you, and you can't get your personal photo play net ID-card.
+dataprot_agreement	Data protection agreement
+details	details
+DP_ALL_cancel	Cancel
+DP_ALL_goon	Go On
+DP_ALL_okay	OK
+DP_ALL_post_headline	Thank you for your registration
+DP_AT_pre_text	The organizer is engaged to process your data on base of the austrian data protection law. Our DVR No. is 0362913. If you have any questions, please contact fun.net International Service GmbH, Schörfling, Austria.
+DP_BE_post_text	-
+DP_BE_pre_text	-
+DP_CH_pre_text	-
+DP_DE_pre_text	-
+DP_ES_pre_text	-
+DP_FI_pre_text	-
+DP_GR_pre_text	The organizer is engaged to process your data, according to Greek Law No. 2472/1997 for protecting personal-nature data. For any further details you may write a letter to fun.net Hellas S.A.
+DP_IT_post_text	-
+DP_NL_post_text	-
+DP_NL_pre_text	-
+DP_SI_pre_text	In compliance with the provisions of the Law for the protection of personal data ( Offical Gazette RS no. 59/99 ) I allow the company fun.net to keep, maintain and process my personal data ( name, surname, birth date, sex, permanent or temporary residence,... ) and to forward them to other persons for the need of competition (MASTERS) on the machines (Photo Play) for the period of competition. I agree that in compliance with the rules or conditions of the competition a membership card is issued to me.
+ERR_birthdate	Date of birth is invalid or not complete.
+ERR_city	The name of the city is invalid.
+ERR_email	The email address is invalid.
+ERR_fname	Please enter your first name!
+ERR_gender	Please specify gender.
+ERR_input	input error
+ERR_lname	Please enter your last name!
+ERR_street	The address you have entered is invalid or the house number is missing !
+ERR_zip	This ZIP-code is invalid !
+exp_idnumber	Use your personal ID-Number to sign in on Photo Plays you are not known to.
+female	female
+ID_number	ID-number
+idexp_birth	players birth date
+idexp_check	checksum
+idexp_country	country
+idexp_init	Player initials
+idexp_zip	ZIP-Code
+INP_pincode	my PIN-Code ( 4 digits )
+male	male
+portal_login	sign in
+registration_explaination	Please enter your nickname and a secret PIN code to register. As PIN code you can use e.g. your birthday or your telephone number.
+registration_headline	Registration
+regselect	You are register yourself on this Photo Play for the first time! If you are a new player, please tell us your full address; if you are already registered to Photo Play net, use your ID-number to play.
+regselect_full_button	I'm a new player and would like to register for Photo Play net.
+regselect_id_button	I'm  already registered and I am  using my ID-number to play.
+turnoff_final	final shut down:
+turnoff_msg	Photo Play net was deactivated on this Photo Play. Please contact the staff.
+attention	ATTENTION !
+cancel	Cancel
+changegame	change game
+credits	credits
+everythingright	Are all inputs correct?
+exit	Exit
+explaination	explanation
+goback	back
+hello	hello
+info	info
+information	information
+INP_birthdate	birthdate
+INP_city	city
+INP_email	Email
+INP_firstname	first name
+INP_gender	gender
+INP_lastname	last name
+INP_locationname	pubname
+INP_nickname	my nickname
+INP_street	street + nr.
+INP_telefon	telephone
+INP_zip	ZIP
+INP_zipcode	ZIP-code
+insertmoney	Please insert money !
+month_long	january,february,march,april,may,june,july,august,september,october,november,december
+month_short	jan.,feb.,mar.,apr.,mai,jun.,jul.,aug.,sep.,oct.,nov.,dec.
+nickname	nickname
+no	no
+OK	OK
+optional	optional
+page	page
+play	play
+playgame	play
+pleasewait	please wait
+reallywantquit	Do you really want to quit ?
+time	time
+yes	yes

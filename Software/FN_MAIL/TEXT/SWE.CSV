@@ -1,0 +1,67 @@
+deletefunmail	Vill du verkligen radera detta fun.mejl ?
+email_to	Mejla till %s
+emailrecipient	Mottagarens mejladress
+emailrecipient_exp	Skriv in vilken adress du vill skicka dina fun.mejl till
+funmail_birthdayletter	Gratulerar på födelsedagen!!\n\nBerlins Love Parade, Karnivalen i Rio, MASTERS, VM i fotboll. Visst, det är stora fester, men den största är ändå din födelsedag.\nPhoto Plays nät-team önskar dig lycka till, en underbar dag med dina vänner, många kakor, ballonger och lyckliga ansikten.\nHa en bra dag!
+funmail_birthdaylettername	Gratulerar på födelsedagen !!
+funmail_receiver1	Överraska dina vänner med ett roliigt mejl, eller...
+funmail_receiver2	Skriv roliga meddelande till andra Photo Play-spelare, eller...
+funmail_receiver3	Skriv till Photo Plays näthögkvarter och säg det du alltid velat säga!
+funmail_to	fun.mejl till %s
+funmail_welcomeletter	Hej!!\n\nNätverket ger dig helt nya möjligheter, gläd dig åt en obegränsad värld av spel: träffa vänner, visa dina kunskaper, bli en del av nätsamfundet.\nMASTERS-turneringen: Vem blir mästare? Visa din taktiska förmåga och dina kunskaper, skriv ett fun.mejl till de andra spelarna, eller få tillgång till internet med ditt e@kort.\nMen det är inte allt: fun.nytt komer att informera dig om evenemang, fester och annat som du alltid velat veta.\nLåt dig bli överraskad och ge dig hän åt Photo Play-världen!\nTouch it!\n\nDitt Photo Play nät-team :-)\n
+funmail_welcomelettername	Välkommen till PP-nätet
+funmailpreview	Förhandsgranskning
+funmailquit	Vill du verkligen avbryta?
+mailaction_answer	svara
+mailaction_del	radera\n
+mailaction_read	läs
+newmail_none	läs fun.mejl
+newmail_one	ett nytt fun.mejl!
+newmail_some	%d nya fun.mejl!
+pay4mail	Du kan bara sända ett fritt fun.mejl per dag till Photo Play nets huvudkontor. Ytterligare fun.mejl kostar normala fun.mejl-krediter. I morgon kan du naturligtvis komma tillbaka och skicka ett nytt mejl till Photo Play nets huvudkontor.\nTack för din förståelse.
+pay4mail_headline	OBS! det här fun.mejlet är inte gratis ...
+selectmailplayer	Välj en spelare från listan att sända ett fun.mejl till.
+selmailbackgr	Välj bakgrundsbild till ditt fun.mejl
+sendfunmail	skicka fun.mejl
+sentfunmail	Tack för ditt fun.mejl! Kom tillbaka snart och se om du har fått svar.
+sentfunmail_getonefree	Tack för ditt fun.mejl! Skicka ett fun.mejl till gratis, som bonus. :)
+whogetsmail	Vem har du skickat ett festligt gratulationskort till idag?
+writefunmail	skriv fun.mejl
+wrongemailaddress	Mejladressen är felaktig, var vänlig kontrollera den igen.
+attention	VARNING!
+cancel	Avbryt
+changegame	Byt spel
+credits	krediter
+everythingright	Är alla inställningar korrekta?
+exit	Avsluta
+explaination	Förklaring
+goback	tillbaka
+hello	Hej
+info	info
+information	information
+INP_birthdate	födelsedatum
+INP_city	Ort
+INP_email	Mejl-adress
+INP_firstname	förnamn
+INP_gender	kön
+INP_lastname	efternamn
+INP_locationname	Namn på lokal
+INP_nickname	Mitt smeknamn
+INP_street	Gata + nummer
+INP_telefon	telefon
+INP_zip	Postnummer
+INP_zipcode	Postnummer
+insertmoney	Lägg i pengar tack!
+month_long	januari, februari, mars, april, maj, juni, juli, augusti, spetember, oktober, november, december
+month_short	jan.,feb.,mars.,april.,maj.,juni.,juli.,augusti.,september.,oktober.,november.,december.
+nickname	smeknamn
+no	nej
+OK	OK
+optional	tillval
+page	sida
+play	spela
+playgame	spela
+pleasewait	var god vänta
+reallywantquit	Vill du verkligen avsluta?
+time	tid
+yes	ja

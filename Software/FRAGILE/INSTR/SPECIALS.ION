@@ -1,0 +1,46 @@
+// --------------------------------------------------------------------------
+// 			     Soundfile (WAV)
+// --------------------------------------------------------------------------
+
+>wave: "title.wav";
+
+// --------------------------------------------------------------------------
+// 			       Background
+// --------------------------------------------------------------------------
+
+>pic:  "bg.PCX",1,256,0,0,0,0,0,0;
+>text: "%title","arial",24,0,0,640,50,1,3,1;
+
+// --------------------------------------------------------------------------
+// 			Specials
+// --------------------------------------------------------------------------
+
+>text: ">FRAINSerkl3<","arial",18,10,50,630,130,0,3,1;
+
+>pic:  "Color0.pcx",0,256,0,40,130,0,1000,0;
+>text: ">FRAINSerkl4<","arial",14,120,130,640,480,0,4,1;
+//>text: "Färbt Steine in seine Farbe um","arial",14,280,132,630,180,0,4,0;
+
+>pic:  "Tower0.pcx",0,256,0,40,178,0,1000,0;
+>text: ">FRAINSerkl5<","arial",14,120,178,640,480,0,4,1;
+//>text: "Richtet einen Turm von gleichen Steinen auf (Stein auflösen)","arial",14,       280,178,630,228,	0,4,0;
+
+>pic:  "Skip0.pcx",0,256,0,40,226,0,1000,0;
+>text: ">FRAINSerkl6<","arial",14,120,226,640,480,0,4,1;
+//>text: "Bringt dich in den nächsten Level (Stein auflösen)","arial",14,280,228,630,276,	0,4,0;
+
+>pic:  "Joker.pcx",0,256,0,40,274,0,0,0;
+>text: ">FRAINSerkl7<","arial",16,120,274,640,480,0,4,1;
+//>text: "Kann als beliebige Farbe verwendet werden","arial",14,280,276,630,324,	0,4,0;
+
+>pic:  "Sanitary.pcx",0,256,0,40,322,0,	0,0;
+>text: ">FRAINSerkl8<","arial",16,120,322,640,480,0,4,1;
+//>text: "Repariert einzelne Steine","arial",14,280,324,630,372,0,4,0;
+
+>pic:  "Repair.pcx",0,256,0,40,370,0,0,0;
+>text: ">FRAINSerkl9<","arial",16,120,370,640,480,0,4,1;
+//>text: "Repariert alle Steine","arial",14,280,372,630,420,0,4,0;
+
+>pic:  "Heavy.pcx",0,256,0,40,418,0,0,0;
+>text: ">FRAINSerkl10<","arial",16,120,418,640,480,0,4,1;
+//>text: "Zerbricht alle Steine, auf die er fällt","arial",14,280,420,630,468,	0,4,0;

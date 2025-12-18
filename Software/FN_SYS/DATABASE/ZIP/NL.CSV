@@ -1,0 +1,4755 @@
+1000	DUT	Amsterdam
+1001	DUT	Amsterdam
+1002	DUT	Amsterdam
+1003	DUT	Amsterdam
+1005	DUT	Amsterdam
+1006	DUT	Amsterdam
+1007	DUT	Amsterdam
+1008	DUT	Amsterdam
+1009	DUT	Amsterdam
+1011	DUT	Amsterdam
+1012	DUT	Amsterdam
+1013	DUT	Amsterdam
+1014	DUT	Amsterdam
+1015	DUT	Amsterdam
+1016	DUT	Amsterdam
+1017	DUT	Amsterdam
+1018	DUT	Amsterdam
+1019	DUT	Amsterdam
+1020	DUT	Amsterdam
+1021	DUT	Amsterdam
+1022	DUT	Amsterdam
+1023	DUT	Amsterdam
+1024	DUT	Amsterdam
+1025	DUT	Amsterdam
+1026	DUT	Amsterdam
+1027	DUT	Amsterdam
+1028	DUT	Amsterdam
+1030	DUT	Amsterdam
+1031	DUT	Amsterdam
+1032	DUT	Amsterdam
+1033	DUT	Amsterdam
+1034	DUT	Amsterdam
+1035	DUT	Amsterdam
+1037	DUT	Amsterdam
+1040	DUT	Amsterdam
+1041	DUT	Amsterdam
+1042	DUT	Amsterdam
+1043	DUT	Amsterdam
+1044	DUT	Amsterdam
+1045	DUT	Amsterdam
+1046	DUT	Amsterdam
+1047	DUT	Amsterdam
+1051	DUT	Amsterdam
+1052	DUT	Amsterdam
+1053	DUT	Amsterdam
+1054	DUT	Amsterdam
+1055	DUT	Amsterdam
+1056	DUT	Amsterdam
+1057	DUT	Amsterdam
+1058	DUT	Amsterdam
+1059	DUT	Amsterdam
+1060	DUT	Amsterdam
+1061	DUT	Amsterdam
+1062	DUT	Amsterdam
+1063	DUT	Amsterdam
+1064	DUT	Amsterdam
+1065	DUT	Amsterdam
+1066	DUT	Amsterdam
+1067	DUT	Amsterdam
+1068	DUT	Amsterdam
+1069	DUT	Amsterdam
+1070	DUT	Amsterdam
+1071	DUT	Amsterdam
+1072	DUT	Amsterdam
+1073	DUT	Amsterdam
+1074	DUT	Amsterdam
+1075	DUT	Amsterdam
+1076	DUT	Amsterdam
+1077	DUT	Amsterdam
+1078	DUT	Amsterdam
+1079	DUT	Amsterdam
+1080	DUT	Amsterdam
+1081	DUT	Amsterdam
+1082	DUT	Amsterdam
+1083	DUT	Amsterdam
+1090	DUT	Amsterdam
+1091	DUT	Amsterdam
+1092	DUT	Amsterdam
+1093	DUT	Amsterdam
+1094	DUT	Amsterdam
+1095	DUT	Amsterdam
+1096	DUT	Amsterdam
+1097	DUT	Amsterdam
+1098	DUT	Amsterdam
+1099	DUT	Amsterdam
+1100	DUT	Amsterdam Zuidoost
+1101	DUT	Amsterdam Zuidoost
+1102	DUT	Amsterdam Zuidoost
+1103	DUT	Amsterdam Zuidoost
+1104	DUT	Amsterdam Zuidoost
+1105	DUT	Amsterdam Zuidoost
+1106	DUT	Amsterdam Zuidoost
+1107	DUT	Amsterdam Zuidoost
+1108	DUT	Amsterdam Zuidoost
+1109	DUT	Amsterdam Zuidoost
+1110	DUT	Diemen
+1111	DUT	Diemen
+1112	DUT	Diemen
+1113	DUT	Diemen
+1115	DUT	Duivendrecht
+1117	DUT	Schiphol
+1118	DUT	Luchthaven Schiphol
+1119	DUT	Schiphol-Rijk
+1120	DUT	Landsmeer
+1121	DUT	Landsmeer
+1127	DUT	Den Ilp
+1130	DUT	Volendam
+1131	DUT	Volendam
+1132	DUT	Volendam
+1135	DUT	Edam
+1140	DUT	Monnickendam
+1141	DUT	Monnickendam
+1145	DUT	Katwoude
+1150	DUT	Broek In Waterland
+1151	DUT	Broek In Waterland
+1153	DUT	Zuiderwoude
+1154	DUT	Uitdam
+1156	DUT	Marken
+1160	DUT	Zwanenburg
+1161	DUT	Zwanenburg
+1165	DUT	Halfweg Nh
+1170	DUT	Badhoevedorp
+1171	DUT	Badhoevedorp
+1175	DUT	Lijnden
+1180	DUT	Amstelveen
+1181	DUT	Amstelveen
+1182	DUT	Amstelveen
+1183	DUT	Amstelveen
+1184	DUT	Amstelveen
+1185	DUT	Amstelveen
+1186	DUT	Amstelveen
+1187	DUT	Amstelveen
+1188	DUT	Amstelveen
+1189	DUT	Amstelveen
+1190	DUT	Ouderkerk Aan De Amstel
+1191	DUT	Ouderkerk Aan De Amstel
+1200	DUT	Hilversum
+1201	DUT	Hilversum
+1202	DUT	Hilversum
+1211	DUT	Hilversum
+1212	DUT	Hilversum
+1213	DUT	Hilversum
+1214	DUT	Hilversum
+1215	DUT	Hilversum
+1216	DUT	Hilversum
+1217	DUT	Hilversum
+1218	DUT	Hilversum
+1221	DUT	Hilversum
+1222	DUT	Hilversum
+1223	DUT	Hilversum
+1230	DUT	Loosdrecht
+1231	DUT	Loosdrecht
+1240	DUT	Kortenhoef
+1241	DUT	Kortenhoef
+1243	DUT	'S-Graveland
+1244	DUT	Ankeveen
+1250	DUT	Laren Nh
+1251	DUT	Laren Nh
+1260	DUT	Blaricum
+1261	DUT	Blaricum
+1270	DUT	Huizen
+1271	DUT	Huizen
+1272	DUT	Huizen
+1273	DUT	Huizen
+1274	DUT	Huizen
+1275	DUT	Huizen
+1276	DUT	Huizen
+1277	DUT	Huizen
+1300	DUT	Almere
+1301	DUT	Almere
+1302	DUT	Almere
+1303	DUT	Almere
+1305	DUT	Almere
+1309	DUT	Almere
+1311	DUT	Almere
+1312	DUT	Almere
+1313	DUT	Almere
+1314	DUT	Almere
+1315	DUT	Almere
+1316	DUT	Almere
+1317	DUT	Almere
+1318	DUT	Almere
+1320	DUT	Almere
+1321	DUT	Almere
+1322	DUT	Almere
+1323	DUT	Almere
+1324	DUT	Almere
+1325	DUT	Almere
+1326	DUT	Almere
+1327	DUT	Almere
+1328	DUT	Almere
+1329	DUT	Almere
+1331	DUT	Almere
+1332	DUT	Almere
+1333	DUT	Almere
+1334	DUT	Almere
+1335	DUT	Almere
+1338	DUT	Almere
+1339	DUT	Almere
+1341	DUT	Almere
+1343	DUT	Almere
+1349	DUT	Almere
+1351	DUT	Almere
+1352	DUT	Almere
+1353	DUT	Almere
+1354	DUT	Almere
+1355	DUT	Almere
+1356	DUT	Almere
+1357	DUT	Almere
+1358	DUT	Almere
+1359	DUT	Almere
+1361	DUT	Almere
+1380	DUT	Weesp
+1381	DUT	Weesp
+1382	DUT	Weesp
+1383	DUT	Weesp
+1390	DUT	Abcoude
+1391	DUT	Abcoude
+1393	DUT	Nigtevecht
+1394	DUT	Nederhorst Den Berg
+1396	DUT	Baambrugge
+1398	DUT	Muiden
+1399	DUT	Muiderberg
+1400	DUT	Bussum
+1401	DUT	Bussum
+1402	DUT	Bussum
+1403	DUT	Bussum
+1404	DUT	Bussum
+1405	DUT	Bussum
+1406	DUT	Bussum
+1410	DUT	Naarden
+1411	DUT	Naarden
+1412	DUT	Naarden
+1420	DUT	Uithoorn
+1421	DUT	Uithoorn
+1422	DUT	Uithoorn
+1423	DUT	Uithoorn
+1424	DUT	De Kwakel
+1426	DUT	De Hoef
+1427	DUT	Amstelhoek
+1428	DUT	Vrouwenakker
+1430	DUT	Aalsmeer
+1431	DUT	Aalsmeer
+1432	DUT	Aalsmeer
+1433	DUT	Kudelstaart
+1435	DUT	Rijsenhout
+1436	DUT	Aalsmeerderbrug
+1437	DUT	Rozenburg Nh
+1438	DUT	Oude Meer
+1440	DUT	Purmerend
+1441	DUT	Purmerend
+1442	DUT	Purmerend
+1443	DUT	Purmerend
+1444	DUT	Purmerend
+1445	DUT	Purmerend
+1446	DUT	Purmerend
+1447	DUT	Purmerend
+1448	DUT	Purmerend
+1451	DUT	Purmerland
+1452	DUT	Ilpendam
+1454	DUT	Watergang
+1456	DUT	Wijdewormer
+1458	DUT	Spijkerboor Nh
+1461	DUT	Zuidoostbeemster
+1462	DUT	Middenbeemster
+1463	DUT	Noordbeemster
+1464	DUT	Westbeemster
+1471	DUT	Kwadijk
+1472	DUT	Middelie
+1473	DUT	Warder
+1474	DUT	Oosthuizen
+1475	DUT	Beets Nh
+1476	DUT	Schardam
+1477	DUT	Hobrede
+1481	DUT	Purmer
+1482	DUT	Purmer
+1483	DUT	De Rijp
+1484	DUT	Graft
+1485	DUT	Noordeinde Nh
+1486	DUT	West Graftdijk
+1487	DUT	Oost Graftdijk
+1488	DUT	Starnmeer
+1489	DUT	De Woude
+1500	DUT	Zaandam
+1501	DUT	Zaandam
+1502	DUT	Zaandam
+1503	DUT	Zaandam
+1504	DUT	Zaandam
+1505	DUT	Zaandam
+1506	DUT	Zaandam
+1507	DUT	Zaandam
+1508	DUT	Zaandam
+1509	DUT	Zaandam
+1510	DUT	Oostzaan
+1511	DUT	Oostzaan
+1520	DUT	Wormerveer
+1521	DUT	Wormerveer
+1525	DUT	Westknollendam
+1530	DUT	Wormer
+1531	DUT	Wormer
+1534	DUT	Oostknollendam
+1536	DUT	Markenbinnen
+1540	DUT	Koog Aan De Zaan
+1541	DUT	Koog Aan De Zaan
+1544	DUT	Zaandijk
+1546	DUT	Jisp
+1550	DUT	Westzaan
+1551	DUT	Westzaan
+1560	DUT	Krommenie
+1561	DUT	Krommenie
+1562	DUT	Krommenie
+1566	DUT	Assendelft
+1567	DUT	Assendelft
+1600	DUT	Enkhuizen
+1601	DUT	Enkhuizen
+1602	DUT	Enkhuizen
+1606	DUT	Venhuizen
+1607	DUT	Hem
+1608	DUT	Wijdenes
+1609	DUT	Oosterleek
+1610	DUT	Bovenkarspel
+1611	DUT	Bovenkarspel
+1613	DUT	Grootebroek
+1614	DUT	Lutjebroek
+1616	DUT	Hoogkarspel
+1617	DUT	Westwoud
+1619	DUT	Andijk
+1620	DUT	Hoorn Nh
+1621	DUT	Hoorn Nh
+1622	DUT	Hoorn Nh
+1623	DUT	Hoorn Nh
+1624	DUT	Hoorn Nh
+1625	DUT	Hoorn Nh
+1627	DUT	Hoorn Nh
+1628	DUT	Hoorn Nh
+1631	DUT	Oudendijk Nh
+1633	DUT	Avenhorn
+1634	DUT	Scharwoude
+1636	DUT	Schermerhorn
+1640	DUT	Spierdijk
+1641	DUT	Spierdijk
+1642	DUT	Spierdijk
+1643	DUT	Spierdijk
+1645	DUT	Ursem
+1646	DUT	Ursem Gem Schermer
+1647	DUT	Berkhout
+1648	DUT	De Goorn
+1650	DUT	Zuidermeer
+1652	DUT	Zuidermeer
+1654	DUT	Benningbroek
+1655	DUT	Sijbekarspel
+1657	DUT	Abbekerk
+1658	DUT	Lambertschaag
+1660	DUT	De Weere
+1661	DUT	De Weere
+1662	DUT	De Weere
+1663	DUT	De Weere
+1670	DUT	Medemblik
+1671	DUT	Medemblik
+1674	DUT	Opperdoes
+1676	DUT	Twisk
+1678	DUT	Oostwoud
+1679	DUT	Midwoud
+1680	DUT	Zwaagdijk
+1681	DUT	Zwaagdijk
+1682	DUT	Zwaagdijk
+1683	DUT	Zwaagdijk
+1684	DUT	Zwaagdijk
+1685	DUT	Zwaagdijk
+1686	DUT	Zwaagdijk
+1687	DUT	Wognum
+1688	DUT	Nibbixwoud
+1689	DUT	Zwaag
+1691	DUT	Hauwert
+1692	DUT	Hauwert
+1693	DUT	Wervershoof
+1695	DUT	Blokker
+1696	DUT	Oosterblokker
+1697	DUT	Schellinkhout
+1700	DUT	Heerhugowaard
+1701	DUT	Heerhugowaard
+1702	DUT	Heerhugowaard
+1703	DUT	Heerhugowaard
+1704	DUT	Heerhugowaard
+1705	DUT	Heerhugowaard
+1710	DUT	Hensbroek
+1711	DUT	Hensbroek
+1713	DUT	Obdam
+1715	DUT	Spanbroek
+1716	DUT	Opmeer
+1718	DUT	Hoogwoud
+1719	DUT	Aartswoud
+1720	DUT	Broek Op Langedijk
+1721	DUT	Broek Op Langedijk
+1722	DUT	Zuid-Scharwoude
+1723	DUT	Noord-Scharwoude
+1724	DUT	Oudkarspel
+1730	DUT	Winkel
+1731	DUT	Winkel
+1732	DUT	Lutjewinkel
+1733	DUT	Nieuwe Niedorp
+1734	DUT	Oude Niedorp
+1735	DUT	'T Veld
+1736	DUT	Zijdewind
+1738	DUT	Waarland
+1740	DUT	Schagen
+1741	DUT	Schagen
+1742	DUT	Schagen
+1744	DUT	Sint Maarten
+1746	DUT	Dirkshorn
+1747	DUT	Tuitjenhorn
+1749	DUT	Warmenhuizen
+1750	DUT	Schagerbrug
+1751	DUT	Schagerbrug
+1752	DUT	Sint Maartensbrug
+1753	DUT	Sint Maartensvlotbrug
+1754	DUT	Burgerbrug
+1755	DUT	Petten
+1756	DUT	'T Zand Nh
+1757	DUT	Oudesluis
+1759	DUT	Callantsoog
+1760	DUT	Anna Paulowna
+1761	DUT	Anna Paulowna
+1764	DUT	Breezand
+1766	DUT	Wieringerwaard
+1767	DUT	Kolhorn
+1768	DUT	Barsingerhorn
+1770	DUT	Wieringerwerf
+1771	DUT	Wieringerwerf
+1773	DUT	Kreileroord
+1774	DUT	Slootdorp
+1775	DUT	Middenmeer
+1777	DUT	Hippolytushoef
+1778	DUT	Westerland
+1779	DUT	Den Oever
+1780	DUT	Den Helder
+1781	DUT	Den Helder
+1782	DUT	Den Helder
+1783	DUT	Den Helder
+1784	DUT	Den Helder
+1785	DUT	Den Helder
+1786	DUT	Den Helder
+1787	DUT	Den Helder
+1788	DUT	Den Helder
+1790	DUT	Den Burg
+1791	DUT	Den Burg
+1792	DUT	Oudeschild
+1793	DUT	De Waal
+1794	DUT	Oosterend Nh
+1795	DUT	De Cocksdorp
+1796	DUT	De Koog
+1797	DUT	Den Hoorn Texel
+1800	DUT	Alkmaar
+1801	DUT	Alkmaar
+1802	DUT	Alkmaar
+1810	DUT	Alkmaar
+1811	DUT	Alkmaar
+1812	DUT	Alkmaar
+1813	DUT	Alkmaar
+1814	DUT	Alkmaar
+1815	DUT	Alkmaar
+1816	DUT	Alkmaar
+1817	DUT	Alkmaar
+1821	DUT	Alkmaar
+1822	DUT	Alkmaar
+1823	DUT	Alkmaar
+1824	DUT	Alkmaar
+1825	DUT	Alkmaar
+1826	DUT	Alkmaar
+1827	DUT	Alkmaar
+1829	DUT	Oudorp Nh
+1830	DUT	Koedijk
+1831	DUT	Koedijk
+1832	DUT	Koedijk
+1834	DUT	Sint Pancras
+1840	DUT	Stompetoren
+1841	DUT	Stompetoren
+1842	DUT	Oterleek
+1843	DUT	Grootschermer
+1844	DUT	Driehuizen
+1846	DUT	Zuidschermer
+1847	DUT	Zuidschermer
+1850	DUT	Heiloo
+1851	DUT	Heiloo
+1852	DUT	Heiloo
+1860	DUT	Bergen Nh
+1861	DUT	Bergen Nh
+1862	DUT	Bergen Nh
+1865	DUT	Bergen Aan Zee
+1870	DUT	Schoorl
+1871	DUT	Schoorl
+1873	DUT	Groet
+1900	DUT	Castricum
+1901	DUT	Castricum
+1902	DUT	Castricum
+1906	DUT	Limmen
+1910	DUT	Uitgeest
+1911	DUT	Uitgeest
+1920	DUT	Akersloot
+1921	DUT	Akersloot
+1930	DUT	Egmond Aan Zee
+1931	DUT	Egmond Aan Zee
+1934	DUT	Egmond Aan Den Hoef
+1935	DUT	Egmond-Binnen
+1940	DUT	Beverwijk
+1941	DUT	Beverwijk
+1942	DUT	Beverwijk
+1943	DUT	Beverwijk
+1944	DUT	Beverwijk
+1945	DUT	Beverwijk
+1946	DUT	Beverwijk
+1947	DUT	Beverwijk
+1948	DUT	Beverwijk
+1949	DUT	Wijk Aan Zee
+1950	DUT	Velsen-Noord
+1951	DUT	Velsen-Noord
+1960	DUT	Heemskerk
+1961	DUT	Heemskerk
+1962	DUT	Heemskerk
+1963	DUT	Heemskerk
+1964	DUT	Heemskerk
+1965	DUT	Heemskerk
+1966	DUT	Heemskerk
+1967	DUT	Heemskerk
+1968	DUT	Heemskerk
+1969	DUT	Heemskerk
+1970	DUT	Ijmuiden
+1971	DUT	Ijmuiden
+1972	DUT	Ijmuiden
+1973	DUT	Ijmuiden
+1974	DUT	Ijmuiden
+1975	DUT	Ijmuiden
+1976	DUT	Ijmuiden
+1980	DUT	Velsen-Zuid
+1981	DUT	Velsen-Zuid
+1985	DUT	Driehuis Nh
+1990	DUT	Velserbroek
+1991	DUT	Velserbroek
+1992	DUT	Velserbroek
+2000	DUT	Haarlem
+2001	DUT	Haarlem
+2002	DUT	Haarlem
+2003	DUT	Haarlem
+2011	DUT	Haarlem
+2012	DUT	Haarlem
+2013	DUT	Haarlem
+2014	DUT	Haarlem
+2015	DUT	Haarlem
+2019	DUT	Haarlem
+2021	DUT	Haarlem
+2022	DUT	Haarlem
+2023	DUT	Haarlem
+2024	DUT	Haarlem
+2025	DUT	Haarlem
+2026	DUT	Haarlem
+2031	DUT	Haarlem
+2032	DUT	Haarlem
+2033	DUT	Haarlem
+2034	DUT	Haarlem
+2035	DUT	Haarlem
+2036	DUT	Haarlem
+2037	DUT	Haarlem
+2040	DUT	Zandvoort
+2041	DUT	Zandvoort
+2042	DUT	Zandvoort
+2050	DUT	Overveen
+2051	DUT	Overveen
+2060	DUT	Bloemendaal
+2061	DUT	Bloemendaal
+2063	DUT	Spaarndam West
+2064	DUT	Spaarndam
+2065	DUT	Haarlemmerliede
+2070	DUT	Santpoort-Noord
+2071	DUT	Santpoort-Noord
+2080	DUT	Santpoort-Zuid
+2082	DUT	Santpoort-Zuid
+2100	DUT	Heemstede
+2101	DUT	Heemstede
+2102	DUT	Heemstede
+2103	DUT	Heemstede
+2104	DUT	Heemstede
+2105	DUT	Heemstede
+2106	DUT	Heemstede
+2110	DUT	Aerdenhout
+2111	DUT	Aerdenhout
+2114	DUT	Vogelenzang
+2116	DUT	Bentveld
+2120	DUT	Bennebroek
+2121	DUT	Bennebroek
+2130	DUT	Hoofddorp
+2131	DUT	Hoofddorp
+2132	DUT	Hoofddorp
+2133	DUT	Hoofddorp
+2134	DUT	Hoofddorp
+2135	DUT	Hoofddorp
+2136	DUT	Zwaanshoek
+2140	DUT	Vijfhuizen
+2141	DUT	Vijfhuizen
+2142	DUT	Cruquius
+2143	DUT	Boesingheliede
+2144	DUT	Beinsdorp
+2150	DUT	Nieuw Vennep
+2151	DUT	Nieuw Vennep
+2152	DUT	Nieuw Vennep
+2153	DUT	Nieuw Vennep
+2154	DUT	Burgerveen
+2155	DUT	Leimuiderbrug
+2156	DUT	Weteringbrug
+2157	DUT	Abbenes
+2158	DUT	Buitenkaag
+2159	DUT	Kaag
+2160	DUT	Lisse
+2161	DUT	Lisse
+2162	DUT	Lisse
+2163	DUT	Lisse
+2165	DUT	Lisserbroek
+2170	DUT	Sassenheim
+2171	DUT	Sassenheim
+2172	DUT	Sassenheim
+2180	DUT	Hillegom
+2181	DUT	Hillegom
+2182	DUT	Hillegom
+2190	DUT	De Zilk
+2191	DUT	De Zilk
+2200	DUT	Noordwijk Zh
+2201	DUT	Noordwijk Zh
+2202	DUT	Noordwijk Zh
+2203	DUT	Noordwijk Zh
+2204	DUT	Noordwijk Zh
+2210	DUT	Noordwijkerhout
+2211	DUT	Noordwijkerhout
+2215	DUT	Voorhout
+2220	DUT	Katwijk Zh
+2221	DUT	Katwijk Zh
+2222	DUT	Katwijk Zh
+2223	DUT	Katwijk Zh
+2224	DUT	Katwijk Zh
+2225	DUT	Katwijk Zh
+2230	DUT	Rijnsburg
+2231	DUT	Rijnsburg
+2235	DUT	Valkenburg Zh
+2240	DUT	Wassenaar
+2241	DUT	Wassenaar
+2242	DUT	Wassenaar
+2243	DUT	Wassenaar
+2244	DUT	Wassenaar
+2245	DUT	Wassenaar
+2250	DUT	Voorschoten
+2251	DUT	Voorschoten
+2252	DUT	Voorschoten
+2253	DUT	Voorschoten
+2254	DUT	Voorschoten
+2260	DUT	Leidschendam
+2261	DUT	Leidschendam
+2262	DUT	Leidschendam
+2263	DUT	Leidschendam
+2264	DUT	Leidschendam
+2265	DUT	Leidschendam
+2266	DUT	Leidschendam
+2267	DUT	Leidschendam
+2268	DUT	Leidschendam
+2270	DUT	Voorburg
+2271	DUT	Voorburg
+2272	DUT	Voorburg
+2273	DUT	Voorburg
+2274	DUT	Voorburg
+2275	DUT	Voorburg
+2280	DUT	Rijswijk Zh
+2281	DUT	Rijswijk Zh
+2282	DUT	Rijswijk Zh
+2283	DUT	Rijswijk Zh
+2284	DUT	Rijswijk Zh
+2285	DUT	Rijswijk Zh
+2286	DUT	Rijswijk Zh
+2287	DUT	Rijswijk Zh
+2288	DUT	Rijswijk Zh
+2289	DUT	Rijswijk Zh
+2290	DUT	Wateringen
+2291	DUT	Wateringen
+2292	DUT	Wateringen
+2295	DUT	Kwintsheul
+2300	DUT	Leiden
+2301	DUT	Leiden
+2302	DUT	Leiden
+2303	DUT	Leiden
+2311	DUT	Leiden
+2312	DUT	Leiden
+2313	DUT	Leiden
+2314	DUT	Leiden
+2315	DUT	Leiden
+2316	DUT	Leiden
+2317	DUT	Leiden
+2318	DUT	Leiden
+2321	DUT	Leiden
+2322	DUT	Leiden
+2323	DUT	Leiden
+2324	DUT	Leiden
+2331	DUT	Leiden
+2332	DUT	Leiden
+2333	DUT	Leiden
+2334	DUT	Leiden
+2340	DUT	Oegstgeest
+2341	DUT	Oegstgeest
+2342	DUT	Oegstgeest
+2343	DUT	Oegstgeest
+2350	DUT	Leiderdorp
+2351	DUT	Leiderdorp
+2352	DUT	Leiderdorp
+2353	DUT	Leiderdorp
+2355	DUT	Hoogmade
+2360	DUT	Warmond
+2361	DUT	Warmond
+2362	DUT	Warmond
+2370	DUT	Roelofarendsveen
+2371	DUT	Roelofarendsveen
+2374	DUT	Oud Ade
+2375	DUT	Rijpwetering
+2376	DUT	Nieuwe Wetering
+2377	DUT	Oude Wetering
+2380	DUT	Zoeterwoude
+2381	DUT	Zoeterwoude
+2382	DUT	Zoeterwoude
+2390	DUT	Hazerswoude Dorp
+2391	DUT	Hazerswoude Dorp
+2394	DUT	Hazerswoude Rijndijk
+2396	DUT	Koudekerk Aan Den Rijn
+2400	DUT	Alphen Aan Den Rijn
+2401	DUT	Alphen Aan Den Rijn
+2402	DUT	Alphen Aan Den Rijn
+2403	DUT	Alphen Aan Den Rijn
+2404	DUT	Alphen Aan Den Rijn
+2405	DUT	Alphen Aan Den Rijn
+2406	DUT	Alphen Aan Den Rijn
+2407	DUT	Alphen Aan Den Rijn
+2408	DUT	Alphen Aan Den Rijn
+2409	DUT	Alphen Aan Den Rijn
+2410	DUT	Bodegraven
+2411	DUT	Bodegraven
+2415	DUT	Nieuwerbrug
+2420	DUT	Nieuwkoop
+2421	DUT	Nieuwkoop
+2430	DUT	Noorden
+2431	DUT	Noorden
+2432	DUT	Noorden
+2435	DUT	Zevenhoven
+2440	DUT	Nieuwveen
+2441	DUT	Nieuwveen
+2445	DUT	Aarlanderveen
+2450	DUT	Leimuiden
+2451	DUT	Leimuiden
+2460	DUT	Ter Aar
+2461	DUT	Ter Aar
+2465	DUT	Rijnsaterwoude
+2470	DUT	Zwammerdam
+2471	DUT	Zwammerdam
+2480	DUT	Woubrugge
+2481	DUT	Woubrugge
+2500	DUT	'S-Gravenhage
+2501	DUT	'S-Gravenhage
+2502	DUT	'S-Gravenhage
+2503	DUT	'S-Gravenhage
+2504	DUT	'S-Gravenhage
+2505	DUT	'S-Gravenhage
+2506	DUT	'S-Gravenhage
+2507	DUT	'S-Gravenhage
+2508	DUT	'S-Gravenhage
+2509	DUT	'S-Gravenhage
+2511	DUT	'S-Gravenhage
+2512	DUT	'S-Gravenhage
+2513	DUT	'S-Gravenhage
+2514	DUT	'S-Gravenhage
+2515	DUT	'S-Gravenhage
+2516	DUT	'S-Gravenhage
+2517	DUT	'S-Gravenhage
+2518	DUT	'S-Gravenhage
+2521	DUT	'S-Gravenhage
+2522	DUT	'S-Gravenhage
+2523	DUT	'S-Gravenhage
+2524	DUT	'S-Gravenhage
+2525	DUT	'S-Gravenhage
+2526	DUT	'S-Gravenhage
+2531	DUT	'S-Gravenhage
+2532	DUT	'S-Gravenhage
+2533	DUT	'S-Gravenhage
+2541	DUT	'S-Gravenhage
+2542	DUT	'S-Gravenhage
+2543	DUT	'S-Gravenhage
+2544	DUT	'S-Gravenhage
+2545	DUT	'S-Gravenhage
+2546	DUT	'S-Gravenhage
+2547	DUT	'S-Gravenhage
+2548	DUT	'S-Gravenhage
+2551	DUT	'S-Gravenhage
+2552	DUT	'S-Gravenhage
+2553	DUT	'S-Gravenhage
+2554	DUT	'S-Gravenhage
+2555	DUT	'S-Gravenhage
+2561	DUT	'S-Gravenhage
+2562	DUT	'S-Gravenhage
+2563	DUT	'S-Gravenhage
+2564	DUT	'S-Gravenhage
+2565	DUT	'S-Gravenhage
+2566	DUT	'S-Gravenhage
+2571	DUT	'S-Gravenhage
+2572	DUT	'S-Gravenhage
+2573	DUT	'S-Gravenhage
+2574	DUT	'S-Gravenhage
+2581	DUT	'S-Gravenhage
+2582	DUT	'S-Gravenhage
+2583	DUT	'S-Gravenhage
+2584	DUT	'S-Gravenhage
+2585	DUT	'S-Gravenhage
+2586	DUT	'S-Gravenhage
+2587	DUT	'S-Gravenhage
+2591	DUT	'S-Gravenhage
+2592	DUT	'S-Gravenhage
+2593	DUT	'S-Gravenhage
+2594	DUT	'S-Gravenhage
+2595	DUT	'S-Gravenhage
+2596	DUT	'S-Gravenhage
+2597	DUT	'S-Gravenhage
+2600	DUT	Delft
+2601	DUT	Delft
+2611	DUT	Delft
+2612	DUT	Delft
+2613	DUT	Delft
+2614	DUT	Delft
+2616	DUT	Delft
+2622	DUT	Delft
+2623	DUT	Delft
+2624	DUT	Delft
+2625	DUT	Delft
+2626	DUT	Delft
+2627	DUT	Delft
+2628	DUT	Delft
+2629	DUT	Delft
+2630	DUT	Nootdorp
+2631	DUT	Nootdorp
+2633	DUT	Nootdorp
+2635	DUT	Den Hoorn Zh
+2636	DUT	Schipluiden
+2640	DUT	Pijnacker
+2641	DUT	Pijnacker
+2642	DUT	Pijnacker
+2645	DUT	Delfgauw
+2650	DUT	Berkel En Rodenrijs
+2651	DUT	Berkel En Rodenrijs
+2652	DUT	Berkel En Rodenrijs
+2660	DUT	Bergschenhoek
+2661	DUT	Bergschenhoek
+2665	DUT	Bleiswijk
+2670	DUT	Naaldwijk
+2671	DUT	Naaldwijk
+2672	DUT	Naaldwijk
+2675	DUT	Honselersdijk
+2676	DUT	Maasdijk
+2678	DUT	De Lier
+2680	DUT	Monster
+2681	DUT	Monster
+2684	DUT	Ter Heijde
+2685	DUT	Poeldijk
+2690	DUT	'S-Gravenzande
+2691	DUT	'S-Gravenzande
+2692	DUT	'S-Gravenzande
+2693	DUT	'S-Gravenzande
+2694	DUT	'S-Gravenzande
+2700	DUT	Zoetermeer
+2701	DUT	Zoetermeer
+2702	DUT	Zoetermeer
+2711	DUT	Zoetermeer
+2712	DUT	Zoetermeer
+2713	DUT	Zoetermeer
+2715	DUT	Zoetermeer
+2716	DUT	Zoetermeer
+2717	DUT	Zoetermeer
+2718	DUT	Zoetermeer
+2719	DUT	Zoetermeer
+2722	DUT	Zoetermeer
+2723	DUT	Zoetermeer
+2724	DUT	Zoetermeer
+2725	DUT	Zoetermeer
+2726	DUT	Zoetermeer
+2727	DUT	Zoetermeer
+2728	DUT	Zoetermeer
+2729	DUT	Zoetermeer
+2730	DUT	Benthuizen
+2731	DUT	Benthuizen
+2735	DUT	Gelderswoude
+2740	DUT	Waddinxveen
+2741	DUT	Waddinxveen
+2742	DUT	Waddinxveen
+2743	DUT	Waddinxveen
+2750	DUT	Moerkapelle
+2751	DUT	Moerkapelle
+2752	DUT	Moerkapelle
+2760	DUT	Zevenhuizen Zh
+2761	DUT	Zevenhuizen Zh
+2770	DUT	Boskoop
+2771	DUT	Boskoop
+2800	DUT	Gouda
+2801	DUT	Gouda
+2802	DUT	Gouda
+2803	DUT	Gouda
+2804	DUT	Gouda
+2805	DUT	Gouda
+2806	DUT	Gouda
+2807	DUT	Gouda
+2808	DUT	Gouda
+2809	DUT	Gouda
+2810	DUT	Reeuwijk
+2811	DUT	Reeuwijk
+2820	DUT	Stolwijk
+2821	DUT	Stolwijk
+2825	DUT	Berkenwoude
+2830	DUT	Gouderak
+2831	DUT	Gouderak
+2840	DUT	Moordrecht
+2841	DUT	Moordrecht
+2850	DUT	Haastrecht
+2851	DUT	Haastrecht
+2855	DUT	Vlist
+2860	DUT	Bergambacht
+2861	DUT	Bergambacht
+2865	DUT	Ammerstol
+2870	DUT	Schoonhoven
+2871	DUT	Schoonhoven
+2900	DUT	Capelle Aan Den Ijssel
+2901	DUT	Capelle Aan Den Ijssel
+2902	DUT	Capelle Aan Den Ijssel
+2903	DUT	Capelle Aan Den Ijssel
+2904	DUT	Capelle Aan Den Ijssel
+2905	DUT	Capelle Aan Den Ijssel
+2906	DUT	Capelle Aan Den Ijssel
+2907	DUT	Capelle Aan Den Ijssel
+2908	DUT	Capelle Aan Den Ijssel
+2909	DUT	Capelle Aan Den Ijssel
+2910	DUT	Nieuwerkerk Ad Ijssel
+2911	DUT	Nieuwerkerk Ad Ijssel
+2912	DUT	Nieuwerkerk Ad Ijssel
+2913	DUT	Nieuwerkerk Ad Ijssel
+2914	DUT	Nieuwerkerk Ad Ijssel
+2920	DUT	Krimpen Aan Den Ijssel
+2921	DUT	Krimpen Aan Den Ijssel
+2922	DUT	Krimpen Aan Den Ijssel
+2923	DUT	Krimpen Aan Den Ijssel
+2924	DUT	Krimpen Aan Den Ijssel
+2925	DUT	Krimpen Aan Den Ijssel
+2926	DUT	Krimpen Aan Den Ijssel
+2930	DUT	Krimpen Aan De Lek
+2931	DUT	Krimpen Aan De Lek
+2935	DUT	Ouderkerk Aan Den Ijssel
+2940	DUT	Lekkerkerk
+2941	DUT	Lekkerkerk
+2950	DUT	Alblasserdam
+2951	DUT	Alblasserdam
+2952	DUT	Alblasserdam
+2953	DUT	Alblasserdam
+2954	DUT	Alblasserdam
+2957	DUT	Nieuw Lekkerland
+2959	DUT	Streefkerk
+2960	DUT	Kinderdijk
+2961	DUT	Kinderdijk
+2964	DUT	Groot Ammers
+2965	DUT	Nieuwpoort
+2967	DUT	Langerak Zh
+2968	DUT	Waal
+2969	DUT	Oud Alblas
+2970	DUT	Bleskensgraaf Ca
+2971	DUT	Bleskensgraaf Ca
+2973	DUT	Molenaarsgraaf
+2974	DUT	Brandwijk
+2975	DUT	Ottoland
+2977	DUT	Goudriaan
+2980	DUT	Ridderkerk
+2981	DUT	Ridderkerk
+2982	DUT	Ridderkerk
+2983	DUT	Ridderkerk
+2984	DUT	Ridderkerk
+2985	DUT	Ridderkerk
+2986	DUT	Ridderkerk
+2987	DUT	Ridderkerk
+2988	DUT	Ridderkerk
+2989	DUT	Ridderkerk
+2990	DUT	Barendrecht
+2991	DUT	Barendrecht
+2992	DUT	Barendrecht
+2993	DUT	Barendrecht
+2995	DUT	Heerjansdam
+3000	DUT	Rotterdam
+3001	DUT	Rotterdam
+3002	DUT	Rotterdam
+3003	DUT	Rotterdam
+3004	DUT	Rotterdam
+3005	DUT	Rotterdam
+3006	DUT	Rotterdam
+3007	DUT	Rotterdam
+3008	DUT	Rotterdam
+3009	DUT	Rotterdam
+3011	DUT	Rotterdam
+3012	DUT	Rotterdam
+3013	DUT	Rotterdam
+3014	DUT	Rotterdam
+3015	DUT	Rotterdam
+3016	DUT	Rotterdam
+3021	DUT	Rotterdam
+3022	DUT	Rotterdam
+3023	DUT	Rotterdam
+3024	DUT	Rotterdam
+3025	DUT	Rotterdam
+3026	DUT	Rotterdam
+3027	DUT	Rotterdam
+3028	DUT	Rotterdam
+3029	DUT	Rotterdam
+3031	DUT	Rotterdam
+3032	DUT	Rotterdam
+3033	DUT	Rotterdam
+3034	DUT	Rotterdam
+3035	DUT	Rotterdam
+3036	DUT	Rotterdam
+3037	DUT	Rotterdam
+3038	DUT	Rotterdam
+3039	DUT	Rotterdam
+3041	DUT	Rotterdam
+3042	DUT	Rotterdam
+3043	DUT	Rotterdam
+3044	DUT	Rotterdam
+3045	DUT	Rotterdam
+3046	DUT	Rotterdam
+3047	DUT	Rotterdam
+3051	DUT	Rotterdam
+3052	DUT	Rotterdam
+3053	DUT	Rotterdam
+3054	DUT	Rotterdam
+3055	DUT	Rotterdam
+3056	DUT	Rotterdam
+3059	DUT	Rotterdam
+3061	DUT	Rotterdam
+3062	DUT	Rotterdam
+3063	DUT	Rotterdam
+3064	DUT	Rotterdam
+3065	DUT	Rotterdam
+3066	DUT	Rotterdam
+3067	DUT	Rotterdam
+3068	DUT	Rotterdam
+3069	DUT	Rotterdam
+3071	DUT	Rotterdam
+3072	DUT	Rotterdam
+3073	DUT	Rotterdam
+3074	DUT	Rotterdam
+3075	DUT	Rotterdam
+3076	DUT	Rotterdam
+3077	DUT	Rotterdam
+3078	DUT	Rotterdam
+3079	DUT	Rotterdam
+3081	DUT	Rotterdam
+3082	DUT	Rotterdam
+3083	DUT	Rotterdam
+3084	DUT	Rotterdam
+3085	DUT	Rotterdam
+3086	DUT	Rotterdam
+3087	DUT	Rotterdam
+3088	DUT	Rotterdam
+3089	DUT	Rotterdam
+3100	DUT	Schiedam
+3101	DUT	Schiedam
+3102	DUT	Schiedam
+3111	DUT	Schiedam
+3112	DUT	Schiedam
+3113	DUT	Schiedam
+3114	DUT	Schiedam
+3115	DUT	Schiedam
+3116	DUT	Schiedam
+3117	DUT	Schiedam
+3118	DUT	Schiedam
+3119	DUT	Schiedam
+3121	DUT	Schiedam
+3122	DUT	Schiedam
+3123	DUT	Schiedam
+3124	DUT	Schiedam
+3125	DUT	Schiedam
+3130	DUT	Vlaardingen
+3131	DUT	Vlaardingen
+3132	DUT	Vlaardingen
+3133	DUT	Vlaardingen
+3134	DUT	Vlaardingen
+3135	DUT	Vlaardingen
+3136	DUT	Vlaardingen
+3137	DUT	Vlaardingen
+3138	DUT	Vlaardingen
+3140	DUT	Maassluis
+3141	DUT	Maassluis
+3142	DUT	Maassluis
+3143	DUT	Maassluis
+3144	DUT	Maassluis
+3145	DUT	Maassluis
+3146	DUT	Maassluis
+3150	DUT	Hoek Van Holland
+3151	DUT	Hoek Van Holland
+3155	DUT	Maasland
+3160	DUT	Rhoon
+3161	DUT	Rhoon
+3162	DUT	Rhoon
+3165	DUT	Rotterdam Albrands
+3170	DUT	Poortugaal
+3171	DUT	Poortugaal
+3172	DUT	Poortugaal
+3176	DUT	Poortugaal
+3180	DUT	Rozenburg Zh
+3181	DUT	Rozenburg Zh
+3190	DUT	Hoogvliet Rotterdam
+3191	DUT	Hoogvliet Rotterdam
+3192	DUT	Hoogvliet Rotterdam
+3193	DUT	Hoogvliet Rotterdam
+3194	DUT	Hoogvliet Rotterdam
+3195	DUT	Pernis Rotterdam
+3196	DUT	Vondelingenplaat Rt
+3197	DUT	Botlek Rotterdam
+3198	DUT	Europoort Rotterdam
+3199	DUT	Maasvlakte Rotterdam
+3200	DUT	Spijkenisse
+3201	DUT	Spijkenisse
+3202	DUT	Spijkenisse
+3203	DUT	Spijkenisse
+3204	DUT	Spijkenisse
+3205	DUT	Spijkenisse
+3206	DUT	Spijkenisse
+3207	DUT	Spijkenisse
+3208	DUT	Spijkenisse
+3209	DUT	Hekelingen
+3210	DUT	Geervliet
+3211	DUT	Geervliet
+3212	DUT	Simonshaven
+3214	DUT	Zuidland
+3216	DUT	Abbenbroek
+3218	DUT	Heenvliet
+3220	DUT	Hellevoetsluis
+3221	DUT	Hellevoetsluis
+3222	DUT	Hellevoetsluis
+3223	DUT	Hellevoetsluis
+3224	DUT	Hellevoetsluis
+3225	DUT	Hellevoetsluis
+3227	DUT	Oudenhoorn
+3230	DUT	Brielle
+3231	DUT	Brielle
+3232	DUT	Brielle
+3233	DUT	Oostvoorne
+3234	DUT	Tinte
+3235	DUT	Rockanje
+3237	DUT	Vierpolders
+3238	DUT	Zwartewaal
+3240	DUT	Middelharnis
+3241	DUT	Middelharnis
+3243	DUT	Stad Aan 'T Haringvliet
+3244	DUT	Nieuwe Tonge
+3245	DUT	Sommelsdijk
+3247	DUT	Dirksland
+3248	DUT	Melissant
+3249	DUT	Herkingen
+3250	DUT	Stellendam
+3251	DUT	Stellendam
+3252	DUT	Goedereede
+3253	DUT	Ouddorp Zh
+3255	DUT	Oude-Tonge
+3256	DUT	Achthuizen
+3257	DUT	Ooltgensplaat
+3258	DUT	Den Bommel
+3260	DUT	Oud Beijerland
+3261	DUT	Oud Beijerland
+3262	DUT	Oud Beijerland
+3263	DUT	Oud Beijerland
+3264	DUT	Nieuw Beijerland
+3265	DUT	Piershil
+3267	DUT	Goudswaard
+3270	DUT	Mijnsheerenland
+3271	DUT	Mijnsheerenland
+3273	DUT	Westmaas
+3274	DUT	Heinenoord
+3280	DUT	Numansdorp
+3281	DUT	Numansdorp
+3284	DUT	Zuid-Beijerland
+3286	DUT	Klaaswaal
+3290	DUT	Strijen
+3291	DUT	Strijen
+3292	DUT	Strijensas
+3293	DUT	Mookhoek
+3295	DUT	'S-Gravendeel
+3297	DUT	Puttershoek
+3299	DUT	Maasdam
+3300	DUT	Dordrecht
+3301	DUT	Dordrecht
+3311	DUT	Dordrecht
+3312	DUT	Dordrecht
+3313	DUT	Dordrecht
+3314	DUT	Dordrecht
+3315	DUT	Dordrecht
+3316	DUT	Dordrecht
+3317	DUT	Dordrecht
+3318	DUT	Dordrecht
+3319	DUT	Dordrecht
+3328	DUT	Dordrecht
+3329	DUT	Dordrecht
+3330	DUT	Zwijndrecht
+3331	DUT	Zwijndrecht
+3332	DUT	Zwijndrecht
+3333	DUT	Zwijndrecht
+3334	DUT	Zwijndrecht
+3335	DUT	Zwijndrecht
+3336	DUT	Zwijndrecht
+3340	DUT	Hendrik Ido Ambacht
+3341	DUT	Hendrik Ido Ambacht
+3342	DUT	Hendrik Ido Ambacht
+3343	DUT	Hendrik Ido Ambacht
+3350	DUT	Papendrecht
+3351	DUT	Papendrecht
+3352	DUT	Papendrecht
+3353	DUT	Papendrecht
+3354	DUT	Papendrecht
+3355	DUT	Papendrecht
+3356	DUT	Papendrecht
+3360	DUT	Sliedrecht
+3361	DUT	Sliedrecht
+3362	DUT	Sliedrecht
+3363	DUT	Sliedrecht
+3364	DUT	Sliedrecht
+3366	DUT	Wijngaarden Zh
+3370	DUT	Hardinxveld Giessendam
+3371	DUT	Hardinxveld Giessendam
+3372	DUT	Hardinxveld Giessendam
+3373	DUT	Hardinxveld Giessendam
+3380	DUT	Giessenburg
+3381	DUT	Giessenburg
+3400	DUT	Ijsselstein Ut
+3401	DUT	Ijsselstein Ut
+3402	DUT	Ijsselstein Ut
+3403	DUT	Ijsselstein Ut
+3404	DUT	Ijsselstein Ut
+3405	DUT	Benschop
+3410	DUT	Lopik
+3411	DUT	Lopik
+3412	DUT	Lopikerkapel
+3413	DUT	Jaarsveld
+3415	DUT	Polsbroek
+3417	DUT	Montfoort
+3420	DUT	Oudewater
+3421	DUT	Oudewater
+3425	DUT	Snelrewaard
+3430	DUT	Nieuwegein
+3431	DUT	Nieuwegein
+3432	DUT	Nieuwegein
+3433	DUT	Nieuwegein
+3434	DUT	Nieuwegein
+3435	DUT	Nieuwegein
+3436	DUT	Nieuwegein
+3437	DUT	Nieuwegein
+3438	DUT	Nieuwegein
+3439	DUT	Nieuwegein
+3440	DUT	Woerden
+3441	DUT	Woerden
+3442	DUT	Woerden
+3443	DUT	Woerden
+3444	DUT	Woerden
+3445	DUT	Woerden
+3446	DUT	Woerden
+3447	DUT	Woerden
+3448	DUT	Woerden
+3449	DUT	Woerden
+3450	DUT	Vleuten
+3451	DUT	Vleuten
+3453	DUT	De Meern
+3454	DUT	De Meern
+3455	DUT	Haarzuilens
+3460	DUT	Linschoten
+3461	DUT	Linschoten
+3464	DUT	Papekop
+3465	DUT	Driebruggen
+3466	DUT	Waarder
+3467	DUT	Hekendorp
+3470	DUT	Kamerik
+3471	DUT	Kamerik
+3474	DUT	Zegveld
+3480	DUT	Harmelen
+3481	DUT	Harmelen
+3500	DUT	Utrecht
+3501	DUT	Utrecht
+3502	DUT	Utrecht
+3503	DUT	Utrecht
+3504	DUT	Utrecht
+3505	DUT	Utrecht
+3506	DUT	Utrecht
+3507	DUT	Utrecht
+3508	DUT	Utrecht
+3509	DUT	Utrecht
+3511	DUT	Utrecht
+3512	DUT	Utrecht
+3513	DUT	Utrecht
+3514	DUT	Utrecht
+3515	DUT	Utrecht
+3521	DUT	Utrecht
+3522	DUT	Utrecht
+3523	DUT	Utrecht
+3524	DUT	Utrecht
+3525	DUT	Utrecht
+3526	DUT	Utrecht
+3527	DUT	Utrecht
+3528	DUT	Utrecht
+3531	DUT	Utrecht
+3532	DUT	Utrecht
+3533	DUT	Utrecht
+3534	DUT	Utrecht
+3541	DUT	Utrecht
+3542	DUT	Utrecht
+3543	DUT	Utrecht
+3544	DUT	Utrecht
+3545	DUT	Utrecht
+3551	DUT	Utrecht
+3552	DUT	Utrecht
+3553	DUT	Utrecht
+3554	DUT	Utrecht
+3555	DUT	Utrecht
+3561	DUT	Utrecht
+3562	DUT	Utrecht
+3563	DUT	Utrecht
+3564	DUT	Utrecht
+3565	DUT	Utrecht
+3566	DUT	Utrecht
+3571	DUT	Utrecht
+3572	DUT	Utrecht
+3573	DUT	Utrecht
+3581	DUT	Utrecht
+3582	DUT	Utrecht
+3583	DUT	Utrecht
+3584	DUT	Utrecht
+3585	DUT	Utrecht
+3600	DUT	Maarssen
+3601	DUT	Maarssen
+3602	DUT	Maarssen
+3603	DUT	Maarssen
+3604	DUT	Maarssen
+3605	DUT	Maarssen
+3606	DUT	Maarssen
+3607	DUT	Maarssen
+3608	DUT	Maarssen
+3611	DUT	Oud Zuilen
+3612	DUT	Tienhoven Ut
+3615	DUT	Westbroek
+3620	DUT	Breukelen Ut
+3621	DUT	Breukelen Ut
+3625	DUT	Breukeleveen
+3626	DUT	Nieuwer Ter Aa
+3628	DUT	Kockengen
+3630	DUT	Nieuwersluis
+3631	DUT	Nieuwersluis
+3632	DUT	Loenen Aan De Vecht
+3633	DUT	Vreeland
+3634	DUT	Loenersloot
+3640	DUT	Mijdrecht
+3641	DUT	Mijdrecht
+3642	DUT	Mijdrecht
+3643	DUT	Mijdrecht
+3645	DUT	Vinkeveen
+3646	DUT	Waverveen
+3648	DUT	Wilnis
+3651	DUT	Woerdense Verlaat
+3652	DUT	Woerdense Verlaat
+3653	DUT	Woerdense Verlaat
+3700	DUT	Zeist
+3701	DUT	Zeist
+3702	DUT	Zeist
+3703	DUT	Zeist
+3704	DUT	Zeist
+3705	DUT	Zeist
+3706	DUT	Zeist
+3707	DUT	Zeist
+3708	DUT	Zeist
+3709	DUT	Zeist
+3710	DUT	Austerlitz
+3711	DUT	Austerlitz
+3712	DUT	Huis Ter Heide Ut
+3720	DUT	Bilthoven
+3721	DUT	Bilthoven
+3722	DUT	Bilthoven
+3723	DUT	Bilthoven
+3730	DUT	De Bilt
+3731	DUT	De Bilt
+3732	DUT	De Bilt
+3734	DUT	Den Dolder
+3735	DUT	Bosch En Duin
+3737	DUT	Groenekan
+3738	DUT	Maartensdijk
+3739	DUT	Hollandsche Rading
+3740	DUT	Baarn
+3741	DUT	Baarn
+3742	DUT	Baarn
+3743	DUT	Baarn
+3744	DUT	Baarn
+3749	DUT	Lage Vuursche
+3750	DUT	Bunschoten Spakenburg
+3751	DUT	Bunschoten Spakenburg
+3752	DUT	Bunschoten Spakenburg
+3754	DUT	Eemdijk
+3755	DUT	Eemnes
+3760	DUT	Soest
+3761	DUT	Soest
+3762	DUT	Soest
+3763	DUT	Soest
+3764	DUT	Soest
+3765	DUT	Soest
+3766	DUT	Soest
+3768	DUT	Soest
+3769	DUT	Soesterberg
+3770	DUT	Barneveld
+3771	DUT	Barneveld
+3772	DUT	Barneveld
+3773	DUT	Barneveld
+3774	DUT	Kootwijkerbroek
+3775	DUT	Kootwijk
+3776	DUT	Stroe
+3780	DUT	Voorthuizen
+3781	DUT	Voorthuizen
+3784	DUT	Terschuur
+3785	DUT	Zwartebroek
+3790	DUT	Achterveld
+3791	DUT	Achterveld
+3792	DUT	Achterveld
+3794	DUT	De Glind
+3800	DUT	Amersfoort
+3802	DUT	Amersfoort
+3811	DUT	Amersfoort
+3812	DUT	Amersfoort
+3813	DUT	Amersfoort
+3814	DUT	Amersfoort
+3815	DUT	Amersfoort
+3816	DUT	Amersfoort
+3817	DUT	Amersfoort
+3818	DUT	Amersfoort
+3819	DUT	Amersfoort
+3821	DUT	Amersfoort
+3822	DUT	Amersfoort
+3823	DUT	Amersfoort
+3824	DUT	Amersfoort
+3828	DUT	Hoogland
+3829	DUT	Hooglanderveen
+3830	DUT	Leusden
+3831	DUT	Leusden
+3832	DUT	Leusden
+3833	DUT	Leusden
+3834	DUT	Leusden
+3835	DUT	Stoutenburg
+3836	DUT	Stoutenburg Noord
+3840	DUT	Harderwijk
+3841	DUT	Harderwijk
+3842	DUT	Harderwijk
+3843	DUT	Harderwijk
+3844	DUT	Harderwijk
+3845	DUT	Harderwijk
+3846	DUT	Harderwijk
+3847	DUT	Harderwijk
+3848	DUT	Harderwijk
+3849	DUT	Hierden
+3850	DUT	Ermelo
+3851	DUT	Ermelo
+3852	DUT	Ermelo
+3853	DUT	Ermelo
+3860	DUT	Nijkerk Gld
+3861	DUT	Nijkerk Gld
+3862	DUT	Nijkerk Gld
+3863	DUT	Nijkerk Gld
+3864	DUT	Nijkerkerveen
+3870	DUT	Hoevelaken
+3871	DUT	Hoevelaken
+3880	DUT	Putten
+3881	DUT	Putten
+3882	DUT	Putten
+3886	DUT	Garderen
+3888	DUT	Uddel
+3890	DUT	Zeewolde
+3891	DUT	Zeewolde
+3892	DUT	Zeewolde
+3893	DUT	Zeewolde
+3894	DUT	Zeewolde
+3895	DUT	Zeewolde
+3896	DUT	Zeewolde
+3897	DUT	Zeewolde
+3898	DUT	Zeewolde
+3899	DUT	Zeewolde
+3900	DUT	Veenendaal
+3901	DUT	Veenendaal
+3902	DUT	Veenendaal
+3903	DUT	Veenendaal
+3904	DUT	Veenendaal
+3905	DUT	Veenendaal
+3906	DUT	Veenendaal
+3907	DUT	Veenendaal
+3910	DUT	Rhenen
+3911	DUT	Rhenen
+3912	DUT	Rhenen
+3920	DUT	Elst Ut
+3921	DUT	Elst Ut
+3922	DUT	Elst Ut
+3925	DUT	Scherpenzeel Gld
+3927	DUT	Renswoude
+3930	DUT	Woudenberg
+3931	DUT	Woudenberg
+3940	DUT	Doorn
+3941	DUT	Doorn
+3945	DUT	Cothen
+3947	DUT	Langbroek
+3950	DUT	Maarn
+3951	DUT	Maarn
+3953	DUT	Maarsbergen
+3956	DUT	Leersum
+3958	DUT	Amerongen
+3959	DUT	Overberg
+3960	DUT	Wijk Bij Duurstede
+3961	DUT	Wijk Bij Duurstede
+3962	DUT	Wijk Bij Duurstede
+3970	DUT	Driebergen-Rijsenburg
+3971	DUT	Driebergen-Rijsenburg
+3972	DUT	Driebergen-Rijsenburg
+3980	DUT	Bunnik
+3981	DUT	Bunnik
+3984	DUT	Odijk
+3985	DUT	Werkhoven
+3989	DUT	Ossenwaard Zh
+3990	DUT	Houten
+3991	DUT	Houten
+3992	DUT	Houten
+3993	DUT	Houten
+3994	DUT	Houten
+3995	DUT	Houten
+3997	DUT	'T Goy
+3998	DUT	Schalkwijk
+3999	DUT	Tull En 'T Waal
+4000	DUT	Tiel
+4001	DUT	Tiel
+4002	DUT	Tiel
+4003	DUT	Tiel
+4004	DUT	Tiel
+4005	DUT	Tiel
+4006	DUT	Tiel
+4007	DUT	Tiel
+4010	DUT	Zoelen
+4011	DUT	Zoelen
+4012	DUT	Kerk Avezaath
+4013	DUT	Kapel Avezaath
+4014	DUT	Wadenoijen
+4016	DUT	Kapel Avezaath Buren
+4017	DUT	Kerk Avezaath Tiel
+4020	DUT	Maurik
+4021	DUT	Maurik
+4023	DUT	Rijswijk Gld
+4024	DUT	Eck En Wiel
+4030	DUT	Ingen
+4031	DUT	Ingen
+4032	DUT	Ommeren
+4033	DUT	Lienden
+4040	DUT	Kesteren
+4041	DUT	Kesteren
+4043	DUT	Opheusden
+4050	DUT	Ochten
+4051	DUT	Ochten
+4053	DUT	Ijzendoorn
+4054	DUT	Echteld
+4060	DUT	Ophemert
+4061	DUT	Ophemert
+4062	DUT	Zennewijnen
+4063	DUT	Heesselt
+4064	DUT	Varik
+4100	DUT	Culemborg
+4101	DUT	Culemborg
+4102	DUT	Culemborg
+4103	DUT	Culemborg
+4104	DUT	Culemborg
+4105	DUT	Culemborg
+4106	DUT	Culemborg
+4107	DUT	Culemborg
+4110	DUT	Zoelmond
+4111	DUT	Zoelmond
+4112	DUT	Beusichem
+4115	DUT	Asch
+4116	DUT	Buren Gld
+4117	DUT	Erichem
+4119	DUT	Ravenswaaij
+4120	DUT	Everdingen
+4121	DUT	Everdingen
+4122	DUT	Zijderveld
+4124	DUT	Hagestein
+4126	DUT	Hei En Boeicop
+4128	DUT	Lexmond
+4130	DUT	Vianen Zh
+4131	DUT	Vianen Zh
+4132	DUT	Vianen Zh
+4133	DUT	Vianen Zh
+4140	DUT	Leerdam
+4141	DUT	Leerdam
+4142	DUT	Leerdam
+4143	DUT	Leerdam
+4145	DUT	Schoonrewoerd
+4147	DUT	Asperen
+4150	DUT	Acquoy
+4151	DUT	Acquoy
+4152	DUT	Rhenoy
+4153	DUT	Beesd
+4155	DUT	Gellicum
+4156	DUT	Rumpt
+4157	DUT	Enspijk
+4158	DUT	Deil
+4160	DUT	Heukelum
+4161	DUT	Heukelum
+4163	DUT	Oosterwijk
+4170	DUT	Herwijnen
+4171	DUT	Herwijnen
+4174	DUT	Hellouw
+4175	DUT	Haaften
+4176	DUT	Tuil
+4180	DUT	Waardenburg
+4181	DUT	Waardenburg
+4182	DUT	Neerijnen
+4184	DUT	Opijnen
+4185	DUT	Est
+4190	DUT	Geldermalsen
+4191	DUT	Geldermalsen
+4194	DUT	Meteren
+4196	DUT	Tricht
+4197	DUT	Buurmalsen
+4200	DUT	Gorinchem
+4201	DUT	Gorinchem
+4202	DUT	Gorinchem
+4203	DUT	Gorinchem
+4204	DUT	Gorinchem
+4205	DUT	Gorinchem
+4206	DUT	Gorinchem
+4207	DUT	Gorinchem
+4209	DUT	Schelluinen
+4211	DUT	Spijk Gem Lingewaal
+4212	DUT	Spijk Gem Lingewaal
+4213	DUT	Dalem
+4214	DUT	Vuren
+4220	DUT	Hoogblokland
+4221	DUT	Hoogblokland
+4223	DUT	Hoornaar
+4225	DUT	Noordeloos
+4230	DUT	Meerkerk
+4231	DUT	Meerkerk
+4233	DUT	Ameide
+4235	DUT	Tienhoven Zh
+4240	DUT	Arkel
+4241	DUT	Arkel
+4243	DUT	Nieuwland
+4245	DUT	Leerbroek
+4247	DUT	Kedichem
+4250	DUT	Werkendam
+4251	DUT	Werkendam
+4254	DUT	Sleeuwijk
+4255	DUT	Nieuwendijk Nb
+4260	DUT	Wijk En Aalburg
+4261	DUT	Wijk En Aalburg
+4264	DUT	Veen
+4265	DUT	Genderen
+4266	DUT	Eethen
+4267	DUT	Drongelen
+4268	DUT	Meeuwen
+4269	DUT	Babylonienbroek
+4270	DUT	Dussen
+4271	DUT	Dussen
+4273	DUT	Hank
+4280	DUT	Andel
+4281	DUT	Andel
+4283	DUT	Giessen
+4284	DUT	Rijswijk Nb
+4285	DUT	Woudrichem
+4286	DUT	Almkerk
+4287	DUT	Waardhuizen
+4288	DUT	Uitwijk
+4300	DUT	Zierikzee
+4301	DUT	Zierikzee
+4302	DUT	Zierikzee
+4303	DUT	Zierikzee
+4305	DUT	Ouwerkerk
+4306	DUT	Nieuwerkerk
+4307	DUT	Oosterland
+4308	DUT	Sirjansland
+4310	DUT	Bruinisse
+4311	DUT	Bruinisse
+4315	DUT	Dreischor
+4316	DUT	Zonnemaire
+4317	DUT	Noordgouwe
+4318	DUT	Brouwershaven
+4320	DUT	Kerkwerve
+4321	DUT	Kerkwerve
+4322	DUT	Scharendijke
+4323	DUT	Ellemeet
+4325	DUT	Renesse
+4326	DUT	Noordwelle
+4327	DUT	Serooskerke Schouwen
+4328	DUT	Burgh Haamstede
+4330	DUT	Middelburg
+4331	DUT	Middelburg
+4332	DUT	Middelburg
+4333	DUT	Middelburg
+4334	DUT	Middelburg
+4335	DUT	Middelburg
+4336	DUT	Middelburg
+4337	DUT	Middelburg
+4338	DUT	Middelburg
+4339	DUT	Nieuw En Sint Joosland
+4340	DUT	Arnemuiden
+4341	DUT	Arnemuiden
+4350	DUT	Veere
+4351	DUT	Veere
+4352	DUT	Gapinge
+4353	DUT	Serooskerke Walcheren
+4354	DUT	Vrouwenpolder
+4356	DUT	Oostkapelle
+4357	DUT	Domburg
+4360	DUT	Westkapelle
+4361	DUT	Westkapelle
+4363	DUT	Aagtekerke
+4364	DUT	Grijpskerke
+4365	DUT	Meliskerke
+4370	DUT	Koudekerke
+4371	DUT	Koudekerke
+4373	DUT	Biggekerke
+4374	DUT	Zoutelande
+4380	DUT	Vlissingen
+4381	DUT	Vlissingen
+4382	DUT	Vlissingen
+4383	DUT	Vlissingen
+4384	DUT	Vlissingen
+4385	DUT	Vlissingen
+4386	DUT	Vlissingen
+4387	DUT	Vlissingen
+4388	DUT	Oost-Souburg
+4389	DUT	Ritthem
+4400	DUT	Yerseke
+4401	DUT	Yerseke
+4410	DUT	Rilland
+4411	DUT	Rilland
+4413	DUT	Krabbendijke
+4414	DUT	Waarde
+4415	DUT	Oostdijk
+4416	DUT	Kruiningen
+4417	DUT	Hansweert
+4420	DUT	Kapelle
+4421	DUT	Kapelle
+4423	DUT	Schore
+4424	DUT	Wemeldinge
+4430	DUT	'S-Gravenpolder
+4431	DUT	'S-Gravenpolder
+4433	DUT	Hoedekenskerke
+4434	DUT	Kwadendamme
+4435	DUT	Baarland
+4436	DUT	Oudelande
+4437	DUT	Ellewoutsdijk
+4438	DUT	Driewegen
+4440	DUT	Ovezande
+4441	DUT	Ovezande
+4443	DUT	Nisse
+4444	DUT	'S-Heer Abtskerke
+4450	DUT	Heinkenszand
+4451	DUT	Heinkenszand
+4453	DUT	'S-Heerenhoek
+4454	DUT	Borssele
+4455	DUT	Nieuwdorp Zld
+4456	DUT	Lewedorp
+4458	DUT	'S-Heer Arendskerke
+4460	DUT	Goes
+4461	DUT	Goes
+4462	DUT	Goes
+4463	DUT	Goes
+4464	DUT	Goes
+4465	DUT	Goes
+4470	DUT	Wolphaartsdijk
+4471	DUT	Wolphaartsdijk
+4472	DUT	'S-Heer Hendrikskinderen
+4474	DUT	Kattendijke
+4475	DUT	Wilhelminadorp
+4480	DUT	Kloetinge
+4481	DUT	Kloetinge
+4482	DUT	Kloetinge
+4484	DUT	Kortgene
+4485	DUT	Kats
+4486	DUT	Colijnsplaat
+4490	DUT	Wissenkerke
+4491	DUT	Wissenkerke
+4493	DUT	Kamperland
+4494	DUT	Geersdijk
+4500	DUT	Oostburg
+4501	DUT	Oostburg
+4503	DUT	Groede
+4504	DUT	Nieuwvliet
+4505	DUT	Zuidzande
+4506	DUT	Cadzand
+4507	DUT	Schoondijke
+4508	DUT	Waterlandkerkje
+4510	DUT	Breskens
+4511	DUT	Breskens
+4513	DUT	Hoofdplaat
+4515	DUT	Ijzendijke
+4520	DUT	Biervliet
+4521	DUT	Biervliet
+4522	DUT	Biervliet
+4524	DUT	Sluis
+4525	DUT	Retranchement
+4527	DUT	Aardenburg
+4528	DUT	Sint Kruis
+4529	DUT	Eede Zld
+4530	DUT	Terneuzen
+4531	DUT	Terneuzen
+4532	DUT	Terneuzen
+4533	DUT	Terneuzen
+4535	DUT	Terneuzen
+4536	DUT	Terneuzen
+4537	DUT	Terneuzen
+4538	DUT	Terneuzen
+4539	DUT	Spui
+4540	DUT	Sluiskil
+4541	DUT	Sluiskil
+4542	DUT	Hoek
+4543	DUT	Zaamslag
+4550	DUT	Sas Van Gent
+4551	DUT	Sas Van Gent
+4553	DUT	Philippine
+4554	DUT	Westdorpe
+4560	DUT	Hulst
+4561	DUT	Hulst
+4562	DUT	Hulst
+4564	DUT	Sint Jansteen
+4565	DUT	Kapellebrug
+4566	DUT	Heikant
+4567	DUT	Clinge
+4568	DUT	Nieuw Namen
+4569	DUT	Graauw
+4570	DUT	Axel
+4571	DUT	Axel
+4574	DUT	Zuiddorpe
+4575	DUT	Overslag
+4576	DUT	Koewacht
+4580	DUT	Vogelwaarde
+4581	DUT	Vogelwaarde
+4583	DUT	Terhole
+4584	DUT	Kuitaart
+4585	DUT	Hengstdijk
+4586	DUT	Lamswaarde
+4587	DUT	Kloosterzande
+4588	DUT	Walsoorden
+4589	DUT	Ossenisse
+4600	DUT	Bergen Op Zoom
+4601	DUT	Bergen Op Zoom
+4602	DUT	Bergen Op Zoom
+4611	DUT	Bergen Op Zoom
+4612	DUT	Bergen Op Zoom
+4613	DUT	Bergen Op Zoom
+4614	DUT	Bergen Op Zoom
+4615	DUT	Bergen Op Zoom
+4616	DUT	Bergen Op Zoom
+4617	DUT	Bergen Op Zoom
+4621	DUT	Bergen Op Zoom
+4622	DUT	Bergen Op Zoom
+4623	DUT	Bergen Op Zoom
+4624	DUT	Bergen Op Zoom
+4625	DUT	Bergen Op Zoom
+4630	DUT	Hoogerheide
+4631	DUT	Hoogerheide
+4634	DUT	Woensdrecht
+4635	DUT	Huijbergen
+4640	DUT	Ossendrecht
+4641	DUT	Ossendrecht
+4645	DUT	Putte
+4650	DUT	Steenbergen Nb
+4651	DUT	Steenbergen Nb
+4652	DUT	Steenbergen Nb
+4655	DUT	De Heen
+4660	DUT	Halsteren
+4661	DUT	Halsteren
+4664	DUT	Lepelstraat
+4670	DUT	Dinteloord
+4671	DUT	Dinteloord
+4675	DUT	Sint Philipsland
+4680	DUT	Nieuw Vossemeer
+4681	DUT	Nieuw Vossemeer
+4690	DUT	Tholen
+4691	DUT	Tholen
+4693	DUT	Poortvliet
+4694	DUT	Scherpenisse
+4695	DUT	Sint Maartensdijk
+4696	DUT	Stavenisse
+4697	DUT	Sint Annaland
+4698	DUT	Oud Vossemeer
+4700	DUT	Roosendaal
+4701	DUT	Roosendaal
+4702	DUT	Roosendaal
+4703	DUT	Roosendaal
+4704	DUT	Roosendaal
+4705	DUT	Roosendaal
+4706	DUT	Roosendaal
+4707	DUT	Roosendaal
+4708	DUT	Roosendaal
+4709	DUT	Nispen
+4710	DUT	Sint Willebrord
+4711	DUT	Sint Willebrord
+4714	DUT	Sprundel
+4715	DUT	Rucphen
+4720	DUT	Schijf
+4721	DUT	Schijf
+4722	DUT	Schijf
+4724	DUT	Wouw
+4725	DUT	Wouwse Plantage
+4726	DUT	Heerle
+4727	DUT	Moerstraten
+4730	DUT	Oudenbosch
+4731	DUT	Oudenbosch
+4735	DUT	Zegge
+4740	DUT	Hoeven
+4741	DUT	Hoeven
+4744	DUT	Bosschenhoofd
+4750	DUT	Oud Gastel
+4751	DUT	Oud Gastel
+4754	DUT	Stampersgat
+4756	DUT	Kruisland
+4758	DUT	Standdaarbuiten
+4760	DUT	Zevenbergen
+4761	DUT	Zevenbergen
+4762	DUT	Zevenbergen
+4765	DUT	Zevenbergschen Hoek
+4766	DUT	Zevenbergschen Hoek Dri
+4770	DUT	Langeweg
+4771	DUT	Langeweg
+4772	DUT	Langeweg
+4780	DUT	Moerdijk
+4781	DUT	Moerdijk
+4782	DUT	Moerdijk
+4790	DUT	Klundert
+4791	DUT	Klundert
+4793	DUT	Fijnaart
+4794	DUT	Heijningen
+4796	DUT	Oudemolen Nb
+4797	DUT	Willemstad Nb
+4800	DUT	Breda
+4801	DUT	Breda
+4802	DUT	Breda
+4803	DUT	Breda
+4811	DUT	Breda
+4812	DUT	Breda
+4813	DUT	Breda
+4814	DUT	Breda
+4815	DUT	Breda
+4816	DUT	Breda
+4817	DUT	Breda
+4818	DUT	Breda
+4819	DUT	Breda
+4822	DUT	Breda
+4823	DUT	Breda
+4824	DUT	Breda
+4825	DUT	Breda
+4826	DUT	Breda
+4827	DUT	Breda
+4834	DUT	Breda
+4835	DUT	Breda
+4836	DUT	Breda
+4837	DUT	Breda
+4838	DUT	Breda
+4839	DUT	Breda
+4840	DUT	Prinsenbeek
+4841	DUT	Prinsenbeek
+4844	DUT	Terheijden
+4845	DUT	Wagenberg
+4847	DUT	Teteringen
+4849	DUT	Dorst
+4850	DUT	Ulvenhout
+4851	DUT	Ulvenhout
+4854	DUT	Bavel
+4855	DUT	Galder
+4856	DUT	Strijbeek
+4858	DUT	Ulvenhout Ac
+4859	DUT	Bavel Ac
+4860	DUT	Chaam
+4861	DUT	Chaam
+4870	DUT	Etten-Leur
+4871	DUT	Etten-Leur
+4872	DUT	Etten-Leur
+4873	DUT	Etten-Leur
+4874	DUT	Etten-Leur
+4875	DUT	Etten-Leur
+4876	DUT	Etten-Leur
+4877	DUT	Etten-Leur
+4878	DUT	Etten-Leur
+4879	DUT	Etten-Leur
+4880	DUT	Zundert
+4881	DUT	Zundert
+4882	DUT	Zundert
+4884	DUT	Wernhout
+4885	DUT	Achtmaal
+4890	DUT	Rijsbergen
+4891	DUT	Rijsbergen
+4900	DUT	Oosterhout Nb
+4901	DUT	Oosterhout Nb
+4902	DUT	Oosterhout Nb
+4903	DUT	Oosterhout Nb
+4904	DUT	Oosterhout Nb
+4905	DUT	Oosterhout Nb
+4906	DUT	Oosterhout Nb
+4907	DUT	Oosterhout Nb
+4908	DUT	Oosterhout Nb
+4909	DUT	Oosteind
+4911	DUT	Den Hout Nb
+4920	DUT	Made
+4921	DUT	Made
+4924	DUT	Drimmelen
+4926	DUT	Lage Zwaluwe
+4927	DUT	Hooge Zwaluwe
+4930	DUT	Geertruidenberg
+4931	DUT	Geertruidenberg
+4940	DUT	Raamsdonksveer
+4941	DUT	Raamsdonksveer
+4942	DUT	Raamsdonksveer
+4944	DUT	Raamsdonk
+5000	DUT	Tilburg
+5001	DUT	Tilburg
+5003	DUT	Tilburg
+5004	DUT	Tilburg
+5011	DUT	Tilburg
+5012	DUT	Tilburg
+5013	DUT	Tilburg
+5014	DUT	Tilburg
+5015	DUT	Tilburg
+5017	DUT	Tilburg
+5018	DUT	Tilburg
+5021	DUT	Tilburg
+5022	DUT	Tilburg
+5025	DUT	Tilburg
+5026	DUT	Tilburg
+5032	DUT	Tilburg
+5034	DUT	Tilburg
+5035	DUT	Tilburg
+5036	DUT	Tilburg
+5037	DUT	Tilburg
+5038	DUT	Tilburg
+5041	DUT	Tilburg
+5042	DUT	Tilburg
+5043	DUT	Tilburg
+5044	DUT	Tilburg
+5045	DUT	Tilburg
+5046	DUT	Tilburg
+5047	DUT	Tilburg
+5048	DUT	Tilburg
+5049	DUT	Tilburg
+5050	DUT	Goirle
+5051	DUT	Goirle
+5052	DUT	Goirle
+5053	DUT	Goirle
+5056	DUT	Berkel-Enschot
+5059	DUT	Heukelom Nb
+5060	DUT	Oisterwijk
+5061	DUT	Oisterwijk
+5062	DUT	Oisterwijk
+5063	DUT	Oisterwijk
+5066	DUT	Moergestel
+5070	DUT	Udenhout
+5071	DUT	Udenhout
+5074	DUT	Biezenmortel
+5076	DUT	Haaren
+5080	DUT	Hilvarenbeek
+5081	DUT	Hilvarenbeek
+5084	DUT	Biest Houtakker
+5085	DUT	Esbeek
+5087	DUT	Diessen
+5089	DUT	Haghorst
+5090	DUT	Oost West En Middelbeers
+5091	DUT	Oost West En Middelbeers
+5094	DUT	Lage Mierde
+5095	DUT	Hooge Mierde
+5096	DUT	Hulsel
+5100	DUT	Dongen
+5101	DUT	Dongen
+5102	DUT	Dongen
+5103	DUT	Dongen
+5104	DUT	Dongen
+5105	DUT	Dongen
+5106	DUT	Dongen
+5107	DUT	Dongen
+5109	DUT	'S Gravenmoer
+5110	DUT	Baarle Nassau
+5111	DUT	Baarle Nassau
+5113	DUT	Ulicoten
+5114	DUT	Castelre
+5120	DUT	Rijen
+5121	DUT	Rijen
+5122	DUT	Rijen
+5124	DUT	Molenschot
+5125	DUT	Hulten
+5126	DUT	Gilze
+5130	DUT	Alphen Nb
+5131	DUT	Alphen Nb
+5133	DUT	Riel
+5140	DUT	Waalwijk
+5141	DUT	Waalwijk
+5142	DUT	Waalwijk
+5143	DUT	Waalwijk
+5144	DUT	Waalwijk
+5145	DUT	Waalwijk
+5150	DUT	Drunen
+5151	DUT	Drunen
+5152	DUT	Drunen
+5154	DUT	Elshout
+5160	DUT	Sprang-Capelle
+5161	DUT	Sprang-Capelle
+5165	DUT	Waspik
+5170	DUT	Kaatsheuvel
+5171	DUT	Kaatsheuvel
+5172	DUT	Kaatsheuvel
+5175	DUT	Loon Op Zand
+5176	DUT	De Moer
+5200	DUT	'S-Hertogenbosch
+5201	DUT	'S-Hertogenbosch
+5202	DUT	'S-Hertogenbosch
+5203	DUT	'S-Hertogenbosch
+5211	DUT	'S-Hertogenbosch
+5212	DUT	'S-Hertogenbosch
+5213	DUT	'S-Hertogenbosch
+5215	DUT	'S-Hertogenbosch
+5216	DUT	'S-Hertogenbosch
+5221	DUT	'S-Hertogenbosch
+5222	DUT	'S-Hertogenbosch
+5223	DUT	'S-Hertogenbosch
+5224	DUT	'S-Hertogenbosch
+5231	DUT	'S-Hertogenbosch
+5232	DUT	'S-Hertogenbosch
+5233	DUT	'S-Hertogenbosch
+5234	DUT	'S-Hertogenbosch
+5235	DUT	'S-Hertogenbosch
+5236	DUT	'S-Hertogenbosch
+5237	DUT	'S-Hertogenbosch
+5240	DUT	Rosmalen
+5241	DUT	Rosmalen
+5242	DUT	Rosmalen
+5243	DUT	Rosmalen
+5244	DUT	Rosmalen
+5245	DUT	Rosmalen
+5246	DUT	Rosmalen
+5247	DUT	Rosmalen
+5248	DUT	Rosmalen
+5249	DUT	Rosmalen
+5250	DUT	Vlijmen
+5251	DUT	Vlijmen
+5252	DUT	Vlijmen
+5253	DUT	Nieuwkuijk
+5254	DUT	Haarsteeg
+5256	DUT	Heusden Gem Heusden
+5258	DUT	Berlicum Nb
+5260	DUT	Vught
+5261	DUT	Vught
+5262	DUT	Vught
+5263	DUT	Vught
+5264	DUT	Vught
+5266	DUT	Cromvoirt
+5268	DUT	Helvoirt
+5270	DUT	Sint Michielsgestel
+5271	DUT	Sint Michielsgestel
+5272	DUT	Sint Michielsgestel
+5275	DUT	Den Dungen
+5280	DUT	Boxtel
+5281	DUT	Boxtel
+5282	DUT	Boxtel
+5283	DUT	Boxtel
+5290	DUT	Gemonde
+5291	DUT	Gemonde
+5292	DUT	Gemonde
+5293	DUT	Gemonde
+5294	DUT	Gemonde
+5296	DUT	Esch
+5298	DUT	Liempde
+5300	DUT	Zaltbommel
+5301	DUT	Zaltbommel
+5302	DUT	Zaltbommel
+5305	DUT	Zuilichem
+5306	DUT	Brakel
+5307	DUT	Poederoijen
+5308	DUT	Aalst Gld
+5310	DUT	Gameren
+5311	DUT	Gameren
+5313	DUT	Nieuwaal
+5314	DUT	Bruchem
+5315	DUT	Kerkwijk
+5316	DUT	Delwijnen
+5317	DUT	Nederhemert
+5318	DUT	Bern
+5320	DUT	Hedel
+5321	DUT	Hedel
+5324	DUT	Ammerzoden
+5325	DUT	Well Gld
+5327	DUT	Hurwenen
+5328	DUT	Rossum Gld
+5330	DUT	Kerkdriel
+5331	DUT	Kerkdriel
+5333	DUT	Hoenzadriel
+5334	DUT	Velddriel
+5335	DUT	Alem
+5340	DUT	Oss
+5341	DUT	Oss
+5342	DUT	Oss
+5343	DUT	Oss
+5344	DUT	Oss
+5345	DUT	Oss
+5346	DUT	Oss
+5347	DUT	Oss
+5348	DUT	Oss
+5349	DUT	Oss
+5350	DUT	Berghem
+5351	DUT	Berghem
+5360	DUT	Grave
+5361	DUT	Grave
+5363	DUT	Velp Nb
+5364	DUT	Escharen
+5366	DUT	Megen
+5367	DUT	Macharen
+5368	DUT	Haren Nb
+5370	DUT	Ravenstein
+5371	DUT	Ravenstein
+5373	DUT	Herpen
+5374	DUT	Schaijk
+5375	DUT	Reek
+5381	DUT	Vinkel
+5382	DUT	Vinkel
+5383	DUT	Vinkel
+5384	DUT	Heesch
+5386	DUT	Geffen
+5388	DUT	Nistelrode
+5390	DUT	Nuland
+5391	DUT	Nuland
+5392	DUT	Nuland
+5394	DUT	Oijen
+5395	DUT	Teeffelen
+5396	DUT	Lithoijen
+5397	DUT	Lith
+5398	DUT	Maren Kessel
+5400	DUT	Uden
+5401	DUT	Uden
+5402	DUT	Uden
+5403	DUT	Uden
+5404	DUT	Uden
+5405	DUT	Uden
+5406	DUT	Uden
+5408	DUT	Volkel
+5409	DUT	Odiliapeel
+5410	DUT	Zeeland
+5411	DUT	Zeeland
+5420	DUT	Gemert
+5421	DUT	Gemert
+5422	DUT	Gemert
+5423	DUT	Handel
+5424	DUT	Elsendorp
+5425	DUT	De Mortel
+5427	DUT	Boekel
+5428	DUT	Venhorst
+5430	DUT	Cuijk
+5431	DUT	Cuijk
+5432	DUT	Cuijk
+5433	DUT	Katwijk Nb
+5434	DUT	Vianen Nb
+5435	DUT	Sint Agatha
+5437	DUT	Beers Nb
+5438	DUT	Gassel
+5439	DUT	Linden
+5440	DUT	Oeffelt
+5441	DUT	Oeffelt
+5443	DUT	Haps
+5445	DUT	Landhorst
+5446	DUT	Wanroij
+5447	DUT	Rijkevoort
+5449	DUT	Rykevoort-De Walsert
+5450	DUT	Mill
+5451	DUT	Mill
+5453	DUT	Langenboom
+5454	DUT	Sint Hubert
+5455	DUT	Wilbertoord
+5460	DUT	Veghel
+5461	DUT	Veghel
+5462	DUT	Veghel
+5463	DUT	Veghel
+5464	DUT	Veghel
+5465	DUT	Veghel
+5466	DUT	Veghel
+5467	DUT	Veghel
+5469	DUT	Erp
+5471	DUT	Loosbroek
+5472	DUT	Loosbroek
+5473	DUT	Heeswijk Dinther
+5476	DUT	Vorstenbosch
+5480	DUT	Schijndel
+5481	DUT	Schijndel
+5482	DUT	Schijndel
+5483	DUT	Schijndel
+5490	DUT	Sint Oedenrode
+5491	DUT	Sint Oedenrode
+5492	DUT	Sint Oedenrode
+5500	DUT	Veldhoven
+5501	DUT	Veldhoven
+5502	DUT	Veldhoven
+5503	DUT	Veldhoven
+5504	DUT	Veldhoven
+5505	DUT	Veldhoven
+5506	DUT	Veldhoven
+5507	DUT	Veldhoven
+5508	DUT	Veldhoven
+5509	DUT	Veldhoven
+5511	DUT	Knegsel
+5512	DUT	Vessem
+5513	DUT	Wintelre
+5520	DUT	Eersel
+5521	DUT	Eersel
+5524	DUT	Steensel
+5525	DUT	Duizel
+5527	DUT	Hapert
+5528	DUT	Hoogeloon
+5529	DUT	Casteren
+5530	DUT	Bladel
+5531	DUT	Bladel
+5534	DUT	Netersel
+5540	DUT	Reusel
+5541	DUT	Reusel
+5550	DUT	Valkenswaard
+5551	DUT	Valkenswaard
+5552	DUT	Valkenswaard
+5553	DUT	Valkenswaard
+5554	DUT	Valkenswaard
+5555	DUT	Valkenswaard
+5556	DUT	Valkenswaard
+5560	DUT	Riethoven
+5561	DUT	Riethoven
+5563	DUT	Westerhoven
+5570	DUT	Bergeyk
+5571	DUT	Bergeyk
+5575	DUT	Luyksgestel
+5580	DUT	Waalre
+5581	DUT	Waalre
+5582	DUT	Waalre
+5583	DUT	Waalre
+5590	DUT	Heeze
+5591	DUT	Heeze
+5595	DUT	Leende
+5600	DUT	Eindhoven
+5601	DUT	Eindhoven
+5602	DUT	Eindhoven
+5603	DUT	Eindhoven
+5604	DUT	Eindhoven
+5605	DUT	Eindhoven
+5611	DUT	Eindhoven
+5612	DUT	Eindhoven
+5613	DUT	Eindhoven
+5614	DUT	Eindhoven
+5615	DUT	Eindhoven
+5616	DUT	Eindhoven
+5621	DUT	Eindhoven
+5622	DUT	Eindhoven
+5623	DUT	Eindhoven
+5624	DUT	Eindhoven
+5625	DUT	Eindhoven
+5626	DUT	Eindhoven
+5627	DUT	Eindhoven
+5628	DUT	Eindhoven
+5629	DUT	Eindhoven
+5631	DUT	Eindhoven
+5632	DUT	Eindhoven
+5633	DUT	Eindhoven
+5641	DUT	Eindhoven
+5642	DUT	Eindhoven
+5643	DUT	Eindhoven
+5644	DUT	Eindhoven
+5645	DUT	Eindhoven
+5646	DUT	Eindhoven
+5647	DUT	Eindhoven
+5651	DUT	Eindhoven
+5652	DUT	Eindhoven
+5653	DUT	Eindhoven
+5654	DUT	Eindhoven
+5655	DUT	Eindhoven
+5656	DUT	Eindhoven
+5657	DUT	Eindhoven
+5658	DUT	Eindhoven
+5660	DUT	Geldrop
+5661	DUT	Geldrop
+5662	DUT	Geldrop
+5663	DUT	Geldrop
+5664	DUT	Geldrop
+5665	DUT	Geldrop
+5666	DUT	Geldrop
+5667	DUT	Geldrop
+5670	DUT	Nuenen
+5671	DUT	Nuenen
+5672	DUT	Nuenen
+5673	DUT	Nuenen
+5674	DUT	Nuenen
+5680	DUT	Best
+5681	DUT	Best
+5682	DUT	Best
+5683	DUT	Best
+5684	DUT	Best
+5685	DUT	Best
+5688	DUT	Oirschot
+5690	DUT	Son
+5691	DUT	Son
+5692	DUT	Son
+5694	DUT	Breugel
+5700	DUT	Helmond
+5701	DUT	Helmond
+5702	DUT	Helmond
+5703	DUT	Helmond
+5704	DUT	Helmond
+5705	DUT	Helmond
+5706	DUT	Helmond
+5707	DUT	Helmond
+5708	DUT	Helmond
+5709	DUT	Helmond
+5710	DUT	Someren
+5711	DUT	Someren
+5712	DUT	Someren
+5715	DUT	Lierop
+5720	DUT	Asten
+5721	DUT	Asten
+5724	DUT	Ommel
+5725	DUT	Heusden Gem Asten
+5730	DUT	Mierlo
+5731	DUT	Mierlo
+5735	DUT	Aarle Rixtel
+5737	DUT	Lieshout
+5738	DUT	Mariahout
+5740	DUT	Beek En Donk
+5741	DUT	Beek En Donk
+5750	DUT	Deurne
+5751	DUT	Deurne
+5752	DUT	Deurne
+5753	DUT	Deurne
+5754	DUT	Deurne
+5756	DUT	Vlierden
+5757	DUT	Liessel
+5758	DUT	Neerkant
+5759	DUT	Helenaveen
+5760	DUT	Bakel
+5761	DUT	Bakel
+5763	DUT	Milheeze
+5764	DUT	De Rips
+5766	DUT	Griendtsveen
+5768	DUT	Meijel
+5800	DUT	Venray
+5801	DUT	Venray
+5802	DUT	Venray
+5803	DUT	Venray
+5804	DUT	Venray
+5807	DUT	Oostrum Lb
+5808	DUT	Oirlo
+5809	DUT	Leunen
+5811	DUT	Castenray
+5812	DUT	Heide
+5813	DUT	Ysselsteyn Lb
+5814	DUT	Veulen
+5815	DUT	Merselo
+5816	DUT	Vredepeel
+5817	DUT	Smakt
+5820	DUT	Vierlingsbeek
+5821	DUT	Vierlingsbeek
+5823	DUT	Maashees
+5824	DUT	Holthees
+5825	DUT	Overloon
+5826	DUT	Groeningen
+5827	DUT	Vortum Mullem
+5830	DUT	Boxmeer
+5831	DUT	Boxmeer
+5835	DUT	Beugen
+5836	DUT	Sambeek
+5840	DUT	Oploo
+5841	DUT	Oploo
+5843	DUT	Westerbeek
+5844	DUT	Stevensbeek
+5845	DUT	Sint Anthonis
+5846	DUT	Ledeacker
+5850	DUT	Afferden Lb
+5851	DUT	Afferden Lb
+5853	DUT	Siebengewald
+5854	DUT	Bergen Lb
+5855	DUT	Well Lb
+5856	DUT	Wellerlooi
+5860	DUT	Wanssum
+5861	DUT	Wanssum
+5862	DUT	Geijsteren
+5863	DUT	Blitterswijck
+5864	DUT	Meerlo
+5865	DUT	Tienray
+5866	DUT	Swolgen
+5870	DUT	Broekhuizenvorst
+5871	DUT	Broekhuizenvorst
+5872	DUT	Broekhuizen Lb
+5900	DUT	Venlo
+5901	DUT	Venlo
+5902	DUT	Venlo
+5911	DUT	Venlo
+5912	DUT	Venlo
+5913	DUT	Venlo
+5914	DUT	Venlo
+5915	DUT	Venlo
+5916	DUT	Venlo
+5921	DUT	Venlo
+5922	DUT	Venlo
+5923	DUT	Venlo
+5924	DUT	Venlo
+5925	DUT	Venlo
+5926	DUT	Venlo
+5927	DUT	Venlo
+5928	DUT	Venlo
+5930	DUT	Tegelen
+5931	DUT	Tegelen
+5932	DUT	Tegelen
+5935	DUT	Steijl
+5940	DUT	Velden
+5941	DUT	Velden
+5943	DUT	Lomm
+5944	DUT	Arcen
+5950	DUT	Belfeld
+5951	DUT	Belfeld
+5953	DUT	Reuver
+5954	DUT	Beesel
+5960	DUT	Horst
+5961	DUT	Horst
+5962	DUT	Horst
+5963	DUT	Horst
+5964	DUT	Horst
+5966	DUT	America
+5970	DUT	Grubbenvorst
+5971	DUT	Grubbenvorst
+5973	DUT	Lottum
+5975	DUT	Sevenum
+5976	DUT	Kronenberg
+5977	DUT	Evertsoord
+5980	DUT	Panningen
+5981	DUT	Panningen
+5984	DUT	Koningslust
+5985	DUT	Grashoek
+5986	DUT	Beringe
+5987	DUT	Egchel
+5988	DUT	Helden
+5990	DUT	Baarlo Lb
+5991	DUT	Baarlo Lb
+5993	DUT	Maasbree
+5995	DUT	Kessel Lb
+6000	DUT	Weert
+6001	DUT	Weert
+6002	DUT	Weert
+6003	DUT	Weert
+6004	DUT	Weert
+6005	DUT	Weert
+6006	DUT	Weert
+6010	DUT	Ell
+6011	DUT	Ell
+6012	DUT	Haler
+6013	DUT	Hunsel
+6014	DUT	Ittervoort
+6015	DUT	Neeritter
+6017	DUT	Thorn
+6019	DUT	Wessem
+6020	DUT	Budel
+6021	DUT	Budel
+6023	DUT	Budel-Schoot
+6024	DUT	Budel Dorplein
+6026	DUT	Maarheeze
+6027	DUT	Soerendonk
+6028	DUT	Gastel
+6029	DUT	Sterksel
+6030	DUT	Nederweert
+6031	DUT	Nederweert
+6034	DUT	Nederweert Eind
+6035	DUT	Ospel
+6037	DUT	Kelpen-Oler
+6039	DUT	Stramproy
+6040	DUT	Roermond
+6041	DUT	Roermond
+6042	DUT	Roermond
+6043	DUT	Roermond
+6044	DUT	Roermond
+6045	DUT	Roermond
+6049	DUT	Herten
+6050	DUT	Maasbracht
+6051	DUT	Maasbracht
+6060	DUT	Posterholt
+6061	DUT	Posterholt
+6063	DUT	Vlodrop
+6065	DUT	Montfort
+6067	DUT	Linne
+6070	DUT	Swalmen
+6071	DUT	Swalmen
+6074	DUT	Melick
+6075	DUT	Herkenbosch
+6077	DUT	Sint Odilienberg
+6080	DUT	Haelen
+6081	DUT	Haelen
+6082	DUT	Buggenum
+6083	DUT	Nunhem
+6085	DUT	Horn
+6086	DUT	Neer
+6088	DUT	Roggel
+6089	DUT	Heibloem
+6091	DUT	Leveroy
+6092	DUT	Leveroy
+6093	DUT	Heythuysen
+6095	DUT	Baexem
+6096	DUT	Grathem
+6097	DUT	Heel
+6099	DUT	Beegden
+6100	DUT	Echt
+6101	DUT	Echt
+6102	DUT	Echt
+6104	DUT	Koningsbosch
+6105	DUT	Maria Hoop
+6107	DUT	Stevensweert
+6109	DUT	Ohe En Laak
+6111	DUT	Sint Joost
+6112	DUT	Sint Joost
+6114	DUT	Susteren
+6116	DUT	Roosteren
+6118	DUT	Nieuwstadt
+6120	DUT	Born
+6121	DUT	Born
+6122	DUT	Buchten
+6123	DUT	Holtum
+6124	DUT	Papenhoven
+6125	DUT	Obbicht
+6127	DUT	Grevenbicht
+6129	DUT	Urmond
+6130	DUT	Sittard
+6131	DUT	Sittard
+6132	DUT	Sittard
+6133	DUT	Sittard
+6134	DUT	Sittard
+6135	DUT	Sittard
+6136	DUT	Sittard
+6137	DUT	Sittard
+6140	DUT	Limbricht
+6141	DUT	Limbricht
+6142	DUT	Einighausen
+6143	DUT	Guttecoven
+6150	DUT	Munstergeleen
+6151	DUT	Munstergeleen
+6153	DUT	Windraak
+6155	DUT	Puth
+6160	DUT	Geleen
+6161	DUT	Geleen
+6162	DUT	Geleen
+6163	DUT	Geleen
+6164	DUT	Geleen
+6165	DUT	Geleen
+6166	DUT	Geleen
+6167	DUT	Geleen
+6170	DUT	Stein Lb
+6171	DUT	Stein Lb
+6174	DUT	Sweikhuizen
+6176	DUT	Spaubeek
+6180	DUT	Elsloo Lb
+6181	DUT	Elsloo Lb
+6190	DUT	Beek Lb
+6191	DUT	Beek Lb
+6192	DUT	Beek Lb
+6200	DUT	Maastricht
+6201	DUT	Maastricht
+6202	DUT	Maastricht
+6203	DUT	Maastricht
+6211	DUT	Maastricht
+6212	DUT	Maastricht
+6213	DUT	Maastricht
+6214	DUT	Maastricht
+6215	DUT	Maastricht
+6216	DUT	Maastricht
+6217	DUT	Maastricht
+6218	DUT	Maastricht
+6219	DUT	Maastricht
+6221	DUT	Maastricht
+6222	DUT	Maastricht
+6223	DUT	Maastricht
+6224	DUT	Maastricht
+6225	DUT	Maastricht
+6226	DUT	Maastricht
+6227	DUT	Maastricht
+6228	DUT	Maastricht
+6229	DUT	Maastricht
+6230	DUT	Meerssen
+6231	DUT	Meerssen
+6235	DUT	Ulestraten
+6236	DUT	Luchthaven Zuid-Limburg
+6237	DUT	Moorveld
+6240	DUT	Bunde
+6241	DUT	Bunde
+6243	DUT	Geulle
+6245	DUT	Eijsden
+6247	DUT	Gronsveld
+6251	DUT	Eckelrade
+6252	DUT	Eckelrade
+6255	DUT	Noorbeek
+6260	DUT	Mheer
+6261	DUT	Mheer
+6262	DUT	Banholt
+6265	DUT	Sint Geertruid
+6267	DUT	Cadier En Keer
+6268	DUT	Bemelen
+6269	DUT	Margraten
+6270	DUT	Gulpen
+6271	DUT	Gulpen
+6273	DUT	Ingber
+6274	DUT	Reijmerstok
+6276	DUT	Heijenrath
+6277	DUT	Slenaken
+6278	DUT	Beutenaken
+6280	DUT	Mechelen
+6281	DUT	Mechelen
+6285	DUT	Epen
+6286	DUT	Wittem
+6287	DUT	Eys
+6289	DUT	Elkenrade
+6290	DUT	Vaals
+6291	DUT	Vaals
+6294	DUT	Vijlen
+6295	DUT	Lemiers
+6300	DUT	Valkenburg Lb
+6301	DUT	Valkenburg Lb
+6305	DUT	Schin Op Geul
+6307	DUT	Scheulder
+6311	DUT	Ransdaal
+6312	DUT	Ransdaal
+6320	DUT	Wijlre
+6321	DUT	Wijlre
+6325	DUT	Berg En Terblijt
+6333	DUT	Schimmert
+6336	DUT	Hulsberg
+6341	DUT	Walem
+6342	DUT	Walem
+6343	DUT	Klimmen
+6350	DUT	Bocholtz
+6351	DUT	Bocholtz
+6353	DUT	Baneheide
+6360	DUT	Nuth
+6361	DUT	Nuth
+6363	DUT	Wijnandsrade
+6365	DUT	Schinnen
+6367	DUT	Voerendaal
+6369	DUT	Simpelveld
+6370	DUT	Landgraaf
+6371	DUT	Landgraaf
+6372	DUT	Landgraaf
+6373	DUT	Landgraaf
+6374	DUT	Landgraaf
+6400	DUT	Heerlen
+6401	DUT	Heerlen
+6411	DUT	Heerlen
+6412	DUT	Heerlen
+6413	DUT	Heerlen
+6414	DUT	Heerlen
+6415	DUT	Heerlen
+6416	DUT	Heerlen
+6417	DUT	Heerlen
+6418	DUT	Heerlen
+6419	DUT	Heerlen
+6421	DUT	Heerlen
+6422	DUT	Heerlen
+6430	DUT	Hoensbroek
+6431	DUT	Hoensbroek
+6432	DUT	Hoensbroek
+6433	DUT	Hoensbroek
+6436	DUT	Amstenrade
+6438	DUT	Oirsbeek
+6439	DUT	Doenrade
+6440	DUT	Brunssum
+6441	DUT	Brunssum
+6442	DUT	Brunssum
+6443	DUT	Brunssum
+6444	DUT	Brunssum
+6445	DUT	Brunssum
+6446	DUT	Brunssum
+6447	DUT	Merkelbeek
+6450	DUT	Schinveld
+6451	DUT	Schinveld
+6454	DUT	Jabeek
+6456	DUT	Bingelrade
+6460	DUT	Kerkrade
+6461	DUT	Kerkrade
+6462	DUT	Kerkrade
+6463	DUT	Kerkrade
+6464	DUT	Kerkrade
+6465	DUT	Kerkrade
+6466	DUT	Kerkrade
+6467	DUT	Kerkrade
+6468	DUT	Kerkrade
+6469	DUT	Kerkrade
+6470	DUT	Eygelshoven
+6471	DUT	Eygelshoven
+6500	DUT	Nijmegen
+6501	DUT	Nijmegen
+6503	DUT	Nijmegen
+6504	DUT	Nijmegen
+6511	DUT	Nijmegen
+6512	DUT	Nijmegen
+6521	DUT	Nijmegen
+6522	DUT	Nijmegen
+6523	DUT	Nijmegen
+6524	DUT	Nijmegen
+6525	DUT	Nijmegen
+6531	DUT	Nijmegen
+6532	DUT	Nijmegen
+6533	DUT	Nijmegen
+6534	DUT	Nijmegen
+6535	DUT	Nijmegen
+6536	DUT	Nijmegen
+6537	DUT	Nijmegen
+6538	DUT	Nijmegen
+6541	DUT	Nijmegen
+6542	DUT	Nijmegen
+6543	DUT	Nijmegen
+6544	DUT	Nijmegen
+6545	DUT	Nijmegen
+6546	DUT	Nijmegen
+6550	DUT	Weurt
+6551	DUT	Weurt
+6560	DUT	Groesbeek
+6561	DUT	Groesbeek
+6562	DUT	Groesbeek
+6564	DUT	Heilig Landstichting
+6566	DUT	Millingen Aan De Rijn
+6570	DUT	Berg En Dal
+6571	DUT	Berg En Dal
+6572	DUT	Berg En Dal
+6573	DUT	Beek Ubbergen
+6574	DUT	Ubbergen
+6575	DUT	Persingen
+6576	DUT	Ooij
+6577	DUT	Erlecom
+6578	DUT	Leuth
+6579	DUT	Kekerdom
+6580	DUT	Malden
+6581	DUT	Malden
+6582	DUT	Heumen
+6584	DUT	Molenhoek Lb
+6585	DUT	Mook
+6586	DUT	Plasmolen
+6587	DUT	Middelaar
+6590	DUT	Gennep
+6591	DUT	Gennep
+6595	DUT	Ottersum
+6596	DUT	Milsbeek
+6598	DUT	Heijen
+6600	DUT	Wijchen
+6601	DUT	Wijchen
+6602	DUT	Wijchen
+6603	DUT	Wijchen
+6604	DUT	Wijchen
+6605	DUT	Wijchen
+6606	DUT	Niftrik
+6610	DUT	Overasselt
+6611	DUT	Overasselt
+6612	DUT	Nederasselt
+6613	DUT	Balgoij
+6615	DUT	Leur
+6616	DUT	Hernen
+6617	DUT	Bergharen
+6620	DUT	Dreumel
+6621	DUT	Dreumel
+6624	DUT	Heerewaarden
+6626	DUT	Alphen Gld
+6627	DUT	Maasbommel
+6628	DUT	Altforst
+6629	DUT	Appeltern
+6630	DUT	Horssen
+6631	DUT	Horssen
+6634	DUT	Batenburg
+6640	DUT	Beuningen Gld
+6641	DUT	Beuningen Gld
+6642	DUT	Beuningen Gld
+6644	DUT	Ewijk
+6645	DUT	Winssen
+6650	DUT	Druten
+6651	DUT	Druten
+6652	DUT	Druten
+6653	DUT	Deest
+6654	DUT	Afferden Gld
+6655	DUT	Puiflijk
+6657	DUT	Boven Leeuwen
+6658	DUT	Beneden Leeuwen
+6659	DUT	Wamel
+6660	DUT	Elst Gld
+6661	DUT	Elst Gld
+6662	DUT	Elst Gld
+6663	DUT	Lent
+6665	DUT	Driel
+6666	DUT	Heteren
+6668	DUT	Randwijk
+6669	DUT	Dodewaard
+6670	DUT	Zetten
+6671	DUT	Zetten
+6672	DUT	Hemmen
+6673	DUT	Andelst
+6674	DUT	Herveld
+6675	DUT	Valburg
+6676	DUT	Homoet
+6677	DUT	Slijk Ewijk
+6678	DUT	Oosterhout Gld
+6679	DUT	Oosterhout Gem Nijmegen
+6680	DUT	Bemmel
+6681	DUT	Bemmel
+6683	DUT	Ressen Gem Nijmegen
+6684	DUT	Ressen
+6685	DUT	Haalderen
+6686	DUT	Doornenburg
+6687	DUT	Angeren
+6690	DUT	Gendt
+6691	DUT	Gendt
+6700	DUT	Wageningen
+6701	DUT	Wageningen
+6702	DUT	Wageningen
+6703	DUT	Wageningen
+6704	DUT	Wageningen
+6705	DUT	Wageningen
+6706	DUT	Wageningen
+6707	DUT	Wageningen
+6708	DUT	Wageningen
+6709	DUT	Wageningen
+6710	DUT	Ede Gld
+6711	DUT	Ede Gld
+6712	DUT	Ede Gld
+6713	DUT	Ede Gld
+6714	DUT	Ede Gld
+6715	DUT	Ede Gld
+6716	DUT	Ede Gld
+6717	DUT	Ede Gld
+6718	DUT	Ede Gld
+6720	DUT	Bennekom
+6721	DUT	Bennekom
+6730	DUT	Otterlo
+6731	DUT	Otterlo
+6732	DUT	Harskamp
+6733	DUT	Wekerom
+6740	DUT	Lunteren
+6741	DUT	Lunteren
+6744	DUT	Ederveen
+6745	DUT	De Klomp
+6800	DUT	Arnhem
+6801	DUT	Arnhem
+6802	DUT	Arnhem
+6803	DUT	Arnhem
+6804	DUT	Arnhem
+6811	DUT	Arnhem
+6812	DUT	Arnhem
+6813	DUT	Arnhem
+6814	DUT	Arnhem
+6815	DUT	Arnhem
+6816	DUT	Arnhem
+6821	DUT	Arnhem
+6822	DUT	Arnhem
+6823	DUT	Arnhem
+6824	DUT	Arnhem
+6825	DUT	Arnhem
+6826	DUT	Arnhem
+6827	DUT	Arnhem
+6828	DUT	Arnhem
+6831	DUT	Arnhem
+6832	DUT	Arnhem
+6833	DUT	Arnhem
+6834	DUT	Arnhem
+6835	DUT	Arnhem
+6836	DUT	Arnhem
+6841	DUT	Arnhem
+6842	DUT	Arnhem
+6843	DUT	Arnhem
+6844	DUT	Arnhem
+6845	DUT	Arnhem
+6846	DUT	Arnhem
+6850	DUT	Huissen
+6851	DUT	Huissen
+6852	DUT	Huissen
+6860	DUT	Oosterbeek
+6861	DUT	Oosterbeek
+6862	DUT	Oosterbeek
+6865	DUT	Doorwerth
+6866	DUT	Heelsum
+6870	DUT	Renkum
+6871	DUT	Renkum
+6874	DUT	Wolfheze
+6877	DUT	Deelen
+6880	DUT	Velp Gld
+6881	DUT	Velp Gld
+6882	DUT	Velp Gld
+6883	DUT	Velp Gld
+6891	DUT	Rozendaal
+6900	DUT	Zevenaar
+6901	DUT	Zevenaar
+6902	DUT	Zevenaar
+6903	DUT	Zevenaar
+6904	DUT	Zevenaar
+6905	DUT	Zevenaar
+6909	DUT	Babberich
+6910	DUT	Pannerden
+6911	DUT	Pannerden
+6913	DUT	Aerdt
+6914	DUT	Herwen
+6915	DUT	Lobith
+6916	DUT	Tolkamer
+6917	DUT	Spijk Gld
+6920	DUT	Duiven
+6921	DUT	Duiven
+6922	DUT	Duiven
+6923	DUT	Groessen
+6924	DUT	Loo Gld
+6930	DUT	Westervoort
+6931	DUT	Westervoort
+6932	DUT	Westervoort
+6940	DUT	Didam
+6941	DUT	Didam
+6942	DUT	Didam
+6950	DUT	Dieren
+6951	DUT	Dieren
+6952	DUT	Dieren
+6953	DUT	Dieren
+6955	DUT	Ellecom
+6956	DUT	Spankeren
+6957	DUT	Laag Soeren
+6960	DUT	Eerbeek
+6961	DUT	Eerbeek
+6964	DUT	Hall
+6970	DUT	Brummen
+6971	DUT	Brummen
+6974	DUT	Leuvenheim
+6975	DUT	Tonden
+6980	DUT	Doesburg
+6981	DUT	Doesburg
+6982	DUT	Doesburg
+6983	DUT	Doesburg
+6984	DUT	Doesburg
+6986	DUT	Angerlo
+6987	DUT	Giesbeek
+6988	DUT	Lathum
+6990	DUT	Rheden
+6991	DUT	Rheden
+6994	DUT	De Steeg
+6996	DUT	Drempt
+6997	DUT	Hoog Keppel
+6998	DUT	Laag Keppel
+6999	DUT	Hummelo
+7000	DUT	Doetinchem
+7001	DUT	Doetinchem
+7002	DUT	Doetinchem
+7003	DUT	Doetinchem
+7004	DUT	Doetinchem
+7005	DUT	Doetinchem
+7006	DUT	Doetinchem
+7007	DUT	Doetinchem
+7008	DUT	Doetinchem
+7009	DUT	Doetinchem
+7010	DUT	Gaanderen
+7011	DUT	Gaanderen
+7020	DUT	Zelhem
+7021	DUT	Zelhem
+7025	DUT	Halle
+7030	DUT	Wehl
+7031	DUT	Wehl
+7035	DUT	Kilder
+7036	DUT	Loerbeek
+7037	DUT	Beek Gem Bergh
+7038	DUT	Zeddam
+7039	DUT	Stokkum
+7040	DUT	'S-Heerenberg
+7041	DUT	'S-Heerenberg
+7044	DUT	Lengel
+7045	DUT	Azewijn
+7046	DUT	Vethuizen
+7047	DUT	Braamt
+7048	DUT	Wijnbergen
+7050	DUT	Varsseveld
+7051	DUT	Varsseveld
+7054	DUT	Westendorp
+7055	DUT	Heelweg
+7060	DUT	Terborg
+7061	DUT	Terborg
+7064	DUT	Silvolde
+7065	DUT	Sinderen
+7070	DUT	Ulft
+7071	DUT	Ulft
+7075	DUT	Etten Gld
+7076	DUT	Varsselder Veldhunten
+7077	DUT	Netterden
+7078	DUT	Megchelen
+7080	DUT	Gendringen
+7081	DUT	Gendringen
+7083	DUT	Voorst Gem Gendringen
+7084	DUT	Breedenbroek
+7089	DUT	Sinderen Gem Gendringen
+7090	DUT	Dinxperlo
+7091	DUT	Dinxperlo
+7095	DUT	De Heurne
+7100	DUT	Winterswijk
+7101	DUT	Winterswijk
+7102	DUT	Winterswijk
+7103	DUT	Winterswijk
+7104	DUT	Winterswijk Meddo
+7105	DUT	Winterswijk Huppel
+7106	DUT	Winterswijk Ratum
+7107	DUT	Winterswijk Kotten
+7108	DUT	Winterswijk Woold
+7109	DUT	Winterswijk Miste
+7113	DUT	Winterswijk Henxel
+7115	DUT	Winterswijk Brinkheurne
+7119	DUT	Winterswijk Corle
+7120	DUT	Aalten
+7121	DUT	Aalten
+7122	DUT	Aalten
+7123	DUT	Aalten
+7125	DUT	Heurne
+7126	DUT	Bredevoort
+7130	DUT	Lichtenvoorde
+7131	DUT	Lichtenvoorde
+7132	DUT	Lichtenvoorde
+7134	DUT	Vragender
+7135	DUT	Harreveld
+7136	DUT	Zieuwent
+7137	DUT	Lievelde
+7140	DUT	Groenlo
+7141	DUT	Groenlo
+7150	DUT	Eibergen
+7151	DUT	Eibergen
+7152	DUT	Eibergen
+7156	DUT	Beltrum
+7157	DUT	Rekken
+7160	DUT	Neede
+7161	DUT	Neede
+7165	DUT	Rietmolen
+7200	DUT	Zutphen
+7201	DUT	Zutphen
+7202	DUT	Zutphen
+7203	DUT	Zutphen
+7204	DUT	Zutphen
+7205	DUT	Zutphen
+7206	DUT	Zutphen
+7207	DUT	Zutphen
+7210	DUT	Eefde
+7211	DUT	Eefde
+7213	DUT	Gorssel
+7214	DUT	Epse
+7215	DUT	Joppe
+7216	DUT	Kring Van Dorth
+7217	DUT	Harfsen
+7218	DUT	Almen
+7220	DUT	Steenderen
+7221	DUT	Steenderen
+7223	DUT	Baak
+7224	DUT	Rha
+7225	DUT	Olburgen
+7226	DUT	Bronkhorst
+7227	DUT	Toldijk
+7230	DUT	Warnsveld
+7231	DUT	Warnsveld
+7232	DUT	Warnsveld
+7233	DUT	Vierakker
+7234	DUT	Wichmond
+7240	DUT	Lochem
+7241	DUT	Lochem
+7242	DUT	Lochem
+7244	DUT	Barchem
+7245	DUT	Laren Gld
+7250	DUT	Vorden
+7251	DUT	Vorden
+7255	DUT	Hengelo Gld
+7256	DUT	Keijenborg
+7260	DUT	Ruurlo
+7261	DUT	Ruurlo
+7263	DUT	Marienvelde
+7270	DUT	Borculo
+7271	DUT	Borculo
+7273	DUT	Haarlo
+7274	DUT	Geesteren Gld
+7275	DUT	Gelselaar
+7300	DUT	Apeldoorn
+7301	DUT	Apeldoorn
+7302	DUT	Apeldoorn
+7303	DUT	Apeldoorn
+7311	DUT	Apeldoorn
+7312	DUT	Apeldoorn
+7313	DUT	Apeldoorn
+7314	DUT	Apeldoorn
+7315	DUT	Apeldoorn
+7316	DUT	Apeldoorn
+7317	DUT	Apeldoorn
+7320	DUT	Apeldoorn
+7321	DUT	Apeldoorn
+7322	DUT	Apeldoorn
+7323	DUT	Apeldoorn
+7324	DUT	Apeldoorn
+7325	DUT	Apeldoorn
+7326	DUT	Apeldoorn
+7327	DUT	Apeldoorn
+7328	DUT	Apeldoorn
+7329	DUT	Apeldoorn
+7330	DUT	Apeldoorn
+7331	DUT	Apeldoorn
+7332	DUT	Apeldoorn
+7333	DUT	Apeldoorn
+7334	DUT	Apeldoorn
+7335	DUT	Apeldoorn
+7336	DUT	Apeldoorn
+7339	DUT	Ugchelen
+7341	DUT	Beemte Broekland
+7345	DUT	Wenum Wiesel
+7346	DUT	Hoog Soeren
+7350	DUT	Hoenderloo
+7351	DUT	Hoenderloo
+7352	DUT	Hoenderloo
+7360	DUT	Beekbergen
+7361	DUT	Beekbergen
+7364	DUT	Lieren
+7370	DUT	Loenen Gld
+7371	DUT	Loenen Gld
+7380	DUT	Klarenbeek
+7381	DUT	Klarenbeek
+7382	DUT	Klarenbeek
+7383	DUT	Voorst Gem Voorst
+7384	DUT	Wilp Gld
+7390	DUT	Twello
+7391	DUT	Twello
+7395	DUT	Teuge
+7396	DUT	Terwolde
+7397	DUT	Nijbroek
+7399	DUT	Empe
+7400	DUT	Deventer
+7401	DUT	Deventer
+7411	DUT	Deventer
+7412	DUT	Deventer
+7413	DUT	Deventer
+7414	DUT	Deventer
+7415	DUT	Deventer
+7416	DUT	Deventer
+7417	DUT	Deventer
+7418	DUT	Deventer
+7419	DUT	Deventer
+7420	DUT	Deventer
+7421	DUT	Deventer
+7422	DUT	Deventer
+7423	DUT	Deventer
+7424	DUT	Deventer
+7425	DUT	Deventer
+7426	DUT	Deventer
+7427	DUT	Deventer
+7428	DUT	Deventer
+7429	DUT	Colmschate
+7430	DUT	Diepenveen
+7431	DUT	Diepenveen
+7433	DUT	Schalkhaar
+7434	DUT	Lettele
+7435	DUT	Okkenbroek
+7437	DUT	Bathmen
+7439	DUT	Steenenkamer
+7440	DUT	Nijverdal
+7441	DUT	Nijverdal
+7442	DUT	Nijverdal
+7443	DUT	Nijverdal
+7447	DUT	Hellendoorn
+7448	DUT	Haarle Gem Hellendoorn
+7450	DUT	Holten
+7451	DUT	Holten
+7460	DUT	Rijssen
+7461	DUT	Rijssen
+7462	DUT	Rijssen
+7463	DUT	Rijssen
+7466	DUT	Zuna
+7467	DUT	Notter
+7468	DUT	Enter
+7470	DUT	Goor
+7471	DUT	Goor
+7472	DUT	Goor
+7475	DUT	Markelo
+7478	DUT	Diepenheim
+7480	DUT	Haaksbergen
+7481	DUT	Haaksbergen
+7482	DUT	Haaksbergen
+7483	DUT	Haaksbergen
+7490	DUT	Delden
+7491	DUT	Delden
+7495	DUT	Ambt Delden
+7496	DUT	Hengevelde
+7497	DUT	Bentelo
+7500	DUT	Enschede
+7502	DUT	Enschede
+7503	DUT	Enschede
+7504	DUT	Enschede
+7511	DUT	Enschede
+7512	DUT	Enschede
+7513	DUT	Enschede
+7514	DUT	Enschede
+7521	DUT	Enschede
+7522	DUT	Enschede
+7523	DUT	Enschede
+7524	DUT	Enschede
+7525	DUT	Enschede
+7531	DUT	Enschede
+7532	DUT	Enschede
+7533	DUT	Enschede
+7534	DUT	Enschede
+7535	DUT	Enschede
+7536	DUT	Enschede
+7541	DUT	Enschede
+7542	DUT	Enschede
+7543	DUT	Enschede
+7544	DUT	Enschede
+7545	DUT	Enschede
+7546	DUT	Enschede
+7547	DUT	Enschede
+7548	DUT	Enschede
+7550	DUT	Hengelo Ov
+7551	DUT	Hengelo Ov
+7552	DUT	Hengelo Ov
+7553	DUT	Hengelo Ov
+7554	DUT	Hengelo Ov
+7555	DUT	Hengelo Ov
+7556	DUT	Hengelo Ov
+7557	DUT	Hengelo Ov
+7558	DUT	Hengelo Ov
+7559	DUT	Hengelo Ov
+7560	DUT	Deurningen
+7561	DUT	Deurningen
+7570	DUT	Oldenzaal
+7571	DUT	Oldenzaal
+7572	DUT	Oldenzaal
+7573	DUT	Oldenzaal
+7574	DUT	Oldenzaal
+7575	DUT	Oldenzaal
+7576	DUT	Oldenzaal
+7577	DUT	Oldenzaal
+7580	DUT	Losser
+7581	DUT	Losser
+7582	DUT	Losser
+7585	DUT	Glane
+7586	DUT	Overdinkel
+7587	DUT	De Lutte
+7588	DUT	Beuningen Ov
+7590	DUT	Denekamp
+7591	DUT	Denekamp
+7595	DUT	Weerselo
+7596	DUT	Rossum Ov
+7597	DUT	Saasveld
+7600	DUT	Almelo
+7601	DUT	Almelo
+7602	DUT	Almelo
+7603	DUT	Almelo
+7604	DUT	Almelo
+7605	DUT	Almelo
+7606	DUT	Almelo
+7607	DUT	Almelo
+7608	DUT	Almelo
+7609	DUT	Almelo
+7610	DUT	Aadorp
+7611	DUT	Aadorp
+7614	DUT	Mariaparochie
+7615	DUT	Harbrinkhoek
+7620	DUT	Borne
+7621	DUT	Borne
+7622	DUT	Borne
+7623	DUT	Borne
+7625	DUT	Zenderen
+7626	DUT	Hertme
+7627	DUT	Bornerbroek
+7630	DUT	Ootmarsum
+7631	DUT	Ootmarsum
+7634	DUT	Tilligte
+7635	DUT	Lattrop Breklenkamp
+7636	DUT	Agelo
+7637	DUT	Oud Ootmarsum
+7638	DUT	Nutter
+7640	DUT	Wierden
+7641	DUT	Wierden
+7642	DUT	Wierden
+7645	DUT	Hoge Hexel
+7650	DUT	Tubbergen
+7651	DUT	Tubbergen
+7660	DUT	Vasse
+7661	DUT	Vasse
+7662	DUT	Hezingen
+7663	DUT	Mander
+7664	DUT	Manderveen
+7665	DUT	Albergen
+7666	DUT	Fleringen
+7667	DUT	Reutum
+7668	DUT	Haarle Gem Tubbergen
+7670	DUT	Vriezenveen
+7671	DUT	Vriezenveen
+7672	DUT	Vriezenveen
+7675	DUT	Bruinehaar
+7676	DUT	Westerhaar-Vriezenv Wijk
+7678	DUT	Geesteren Ov
+7679	DUT	Langeveen
+7680	DUT	Vroomshoop
+7681	DUT	Vroomshoop
+7683	DUT	Den Ham Ov
+7685	DUT	Beerzerveld
+7687	DUT	Daarlerveen
+7688	DUT	Daarle
+7690	DUT	Bergentheim
+7691	DUT	Bergentheim
+7692	DUT	Marienberg
+7693	DUT	Sibculo
+7694	DUT	Kloosterhaar
+7695	DUT	Bruchterveld
+7696	DUT	Brucht
+7700	DUT	Dedemsvaart
+7701	DUT	Dedemsvaart
+7702	DUT	Dedemsvaart
+7705	DUT	Drogteropslagen
+7707	DUT	Balkbrug
+7710	DUT	Nieuwleusen
+7711	DUT	Nieuwleusen
+7715	DUT	Punthorst
+7720	DUT	Dalfsen
+7721	DUT	Dalfsen
+7722	DUT	Dalfsen
+7730	DUT	Ommen
+7731	DUT	Ommen
+7734	DUT	Vilsteren
+7735	DUT	Arrien
+7736	DUT	Beerze
+7737	DUT	Stegeren
+7738	DUT	Witharen
+7739	DUT	Vinkenbuurt
+7740	DUT	Coevorden
+7741	DUT	Coevorden
+7742	DUT	Coevorden
+7750	DUT	Dalen
+7751	DUT	Dalen
+7753	DUT	Dalerpeel
+7754	DUT	Wachtum
+7755	DUT	Dalerveen
+7756	DUT	Stieltjeskanaal
+7760	DUT	Schoonebeek
+7761	DUT	Schoonebeek
+7764	DUT	Zandpol
+7765	DUT	Weiteveen
+7766	DUT	Nieuw Schoonebeek
+7770	DUT	Hardenberg
+7771	DUT	Hardenberg
+7772	DUT	Hardenberg
+7775	DUT	Lutten
+7776	DUT	Slagharen
+7777	DUT	Schuinesloot
+7778	DUT	Loozen
+7779	DUT	Holthone
+7780	DUT	De Krim
+7781	DUT	De Krim
+7782	DUT	De Krim
+7783	DUT	Gramsbergen
+7784	DUT	Ane
+7785	DUT	Anevelde
+7786	DUT	Den Velde
+7787	DUT	Holtheme
+7788	DUT	Anerveen
+7791	DUT	Radewijk
+7792	DUT	Venebrugge
+7793	DUT	Hoogenweg
+7794	DUT	Rheeze
+7795	DUT	Diffelen
+7796	DUT	Heemserveen
+7797	DUT	Rheezerveen
+7798	DUT	Collendoorn
+7800	DUT	Emmen
+7801	DUT	Emmen
+7811	DUT	Emmen
+7812	DUT	Emmen
+7814	DUT	Emmen
+7815	DUT	Emmen
+7821	DUT	Emmen
+7822	DUT	Emmen
+7823	DUT	Emmen
+7824	DUT	Emmen
+7825	DUT	Emmen
+7826	DUT	Emmen
+7827	DUT	Emmen
+7828	DUT	Emmen
+7830	DUT	Nieuw Weerdinge
+7831	DUT	Nieuw Weerdinge
+7833	DUT	Nieuw Amsterdam
+7840	DUT	Sleen
+7841	DUT	Sleen
+7842	DUT	Diphoorn
+7843	DUT	Erm
+7844	DUT	Veenoord
+7845	DUT	Holsloot
+7846	DUT	Noord Sleen
+7847	DUT	'T Haantje
+7848	DUT	Schoonoord
+7849	DUT	De Kiel
+7851	DUT	Zweeloo
+7852	DUT	Wezup
+7853	DUT	Wezuperbrug
+7854	DUT	Aalden
+7855	DUT	Meppen
+7856	DUT	Benneveld
+7858	DUT	Eeserveen
+7859	DUT	Eeserveen
+7860	DUT	Oosterhesselen
+7861	DUT	Oosterhesselen
+7863	DUT	Gees
+7864	DUT	Zwinderen
+7871	DUT	Klijndijk
+7872	DUT	Valthe
+7873	DUT	Odoorn
+7874	DUT	Odoornerveen
+7875	DUT	Exloo
+7876	DUT	Valthermond
+7877	DUT	Tweede Valthermond
+7880	DUT	Emmer Compascuum
+7881	DUT	Emmer Compascuum
+7884	DUT	Barger Compascuum
+7885	DUT	Nieuw Dordrecht
+7887	DUT	Erica
+7890	DUT	Klazienaveen
+7891	DUT	Klazienaveen
+7894	DUT	Zwartemeer
+7895	DUT	Roswinkel
+7900	DUT	Hoogeveen
+7901	DUT	Hoogeveen
+7902	DUT	Hoogeveen
+7903	DUT	Hoogeveen
+7904	DUT	Hoogeveen
+7905	DUT	Hoogeveen
+7906	DUT	Hoogeveen
+7907	DUT	Hoogeveen
+7908	DUT	Hoogeveen
+7909	DUT	Hoogeveen
+7911	DUT	Nieuweroord
+7912	DUT	Nieuweroord
+7913	DUT	Hollandscheveld
+7914	DUT	Noordscheschut
+7915	DUT	Alteveer Gem Hoogeveen
+7916	DUT	Elim
+7917	DUT	Geesbrug
+7918	DUT	Nieuwlande
+7920	DUT	Zuidwolde Dr
+7921	DUT	Zuidwolde Dr
+7924	DUT	Veeningen
+7925	DUT	Linde Dr
+7926	DUT	Kerkenveld
+7927	DUT	Alteveer Gem De Wolden
+7929	DUT	Nieuwlande Coevorden
+7931	DUT	Fluitenberg
+7932	DUT	Echten Dr
+7933	DUT	Pesse
+7934	DUT	Stuifzand
+7935	DUT	Eursinge Gem De Wolden
+7936	DUT	Tiendeveen
+7938	DUT	Nieuw Balinge
+7940	DUT	Meppel
+7941	DUT	Meppel
+7942	DUT	Meppel
+7943	DUT	Meppel
+7944	DUT	Meppel
+7946	DUT	Wanneperveen
+7948	DUT	Nijeveen
+7949	DUT	Rogat
+7950	DUT	Staphorst
+7951	DUT	Staphorst
+7954	DUT	Rouveen
+7955	DUT	Ijhorst
+7957	DUT	De Wijk
+7958	DUT	Koekange
+7960	DUT	Ruinerwold
+7961	DUT	Ruinerwold
+7963	DUT	Ruinen
+7964	DUT	Ansen
+7965	DUT	Broekhuizen Dr
+7966	DUT	De Schiphorst
+7970	DUT	Havelte
+7971	DUT	Havelte
+7973	DUT	Darp
+7974	DUT	Havelterberg
+7975	DUT	Uffelte
+7980	DUT	Diever
+7981	DUT	Diever
+7983	DUT	Wapse
+7984	DUT	Dieverbrug
+7985	DUT	Geeuwenbrug
+7986	DUT	Wittelte
+7990	DUT	Dwingeloo
+7991	DUT	Dwingeloo
+8000	DUT	Zwolle
+8001	DUT	Zwolle
+8002	DUT	Zwolle
+8003	DUT	Zwolle
+8004	DUT	Zwolle
+8007	DUT	Zwolle
+8011	DUT	Zwolle
+8012	DUT	Zwolle
+8013	DUT	Zwolle
+8014	DUT	Zwolle
+8015	DUT	Zwolle
+8016	DUT	Zwolle
+8017	DUT	Zwolle
+8019	DUT	Zwolle
+8021	DUT	Zwolle
+8022	DUT	Zwolle
+8023	DUT	Zwolle
+8024	DUT	Zwolle
+8025	DUT	Zwolle
+8026	DUT	Zwolle
+8028	DUT	Zwolle
+8031	DUT	Zwolle
+8032	DUT	Zwolle
+8033	DUT	Zwolle
+8034	DUT	Zwolle
+8035	DUT	Zwolle
+8041	DUT	Zwolle
+8042	DUT	Zwolle
+8043	DUT	Zwolle
+8050	DUT	Hattem
+8051	DUT	Hattem
+8052	DUT	Hattem
+8055	DUT	Laag Zuthem
+8060	DUT	Hasselt
+8061	DUT	Hasselt
+8064	DUT	Zwartsluis
+8066	DUT	Belt Schutsloot
+8070	DUT	Nunspeet
+8071	DUT	Nunspeet
+8072	DUT	Nunspeet
+8075	DUT	Elspeet
+8076	DUT	Vierhouten
+8077	DUT	Hulshorst
+8079	DUT	Noordeinde Gld
+8080	DUT	Elburg
+8081	DUT	Elburg
+8084	DUT	'T Harde
+8085	DUT	Doornspijk
+8090	DUT	Wezep
+8091	DUT	Wezep
+8094	DUT	Hattemerbroek
+8095	DUT	'T Loo Oldebroek
+8096	DUT	Oldebroek
+8097	DUT	Oosterwolde Gld
+8100	DUT	Raalte
+8101	DUT	Raalte
+8102	DUT	Raalte
+8103	DUT	Raalte
+8105	DUT	Luttenberg
+8106	DUT	Marienheem
+8107	DUT	Broekland Ov
+8110	DUT	Heeten
+8111	DUT	Heeten
+8112	DUT	Nieuw Heeten
+8120	DUT	Olst
+8121	DUT	Olst
+8124	DUT	Wesepe
+8130	DUT	Wijhe
+8131	DUT	Wijhe
+8140	DUT	Heino
+8141	DUT	Heino
+8144	DUT	Lierderholthuis
+8146	DUT	Dalmsholte
+8147	DUT	Giethmen
+8148	DUT	Lemele
+8150	DUT	Lemelerveld
+8151	DUT	Lemelerveld
+8152	DUT	Lemelerveld
+8153	DUT	Lemelerveld
+8154	DUT	Lemelerveld
+8160	DUT	Epe
+8161	DUT	Epe
+8162	DUT	Epe
+8166	DUT	Emst
+8167	DUT	Oene
+8170	DUT	Vaassen
+8171	DUT	Vaassen
+8172	DUT	Vaassen
+8180	DUT	Heerde
+8181	DUT	Heerde
+8190	DUT	Wapenveld
+8191	DUT	Wapenveld
+8193	DUT	Vorchten
+8194	DUT	Veessen
+8196	DUT	Welsum
+8198	DUT	Marle
+8200	DUT	Lelystad
+8202	DUT	Lelystad
+8203	DUT	Lelystad
+8211	DUT	Lelystad
+8212	DUT	Lelystad
+8218	DUT	Lelystad
+8219	DUT	Lelystad
+8221	DUT	Lelystad
+8222	DUT	Lelystad
+8223	DUT	Lelystad
+8224	DUT	Lelystad
+8225	DUT	Lelystad
+8226	DUT	Lelystad
+8231	DUT	Lelystad
+8232	DUT	Lelystad
+8233	DUT	Lelystad
+8239	DUT	Lelystad
+8241	DUT	Lelystad
+8242	DUT	Lelystad
+8243	DUT	Lelystad
+8244	DUT	Lelystad
+8245	DUT	Lelystad
+8250	DUT	Dronten
+8251	DUT	Dronten
+8252	DUT	Dronten
+8253	DUT	Dronten
+8254	DUT	Dronten
+8255	DUT	Swifterbant
+8256	DUT	Biddinghuizen
+8260	DUT	Kampen
+8261	DUT	Kampen
+8262	DUT	Kampen
+8263	DUT	Kampen
+8264	DUT	Kampen
+8265	DUT	Kampen
+8266	DUT	Kampen
+8267	DUT	Kampen
+8270	DUT	Ijsselmuiden
+8271	DUT	Ijsselmuiden
+8274	DUT	Wilsum
+8275	DUT	'S-Heerenbroek
+8276	DUT	Zalk
+8277	DUT	Grafhorst
+8278	DUT	Kamperveen
+8280	DUT	Genemuiden
+8281	DUT	Genemuiden
+8291	DUT	Mastenbroek
+8292	DUT	Mastenbroek
+8293	DUT	Mastenbroek
+8294	DUT	Mastenbroek
+8300	DUT	Emmeloord
+8301	DUT	Emmeloord
+8302	DUT	Emmeloord
+8303	DUT	Emmeloord
+8304	DUT	Emmeloord
+8305	DUT	Emmeloord
+8307	DUT	Ens
+8308	DUT	Nagele
+8309	DUT	Tollebeek
+8310	DUT	Espel
+8311	DUT	Espel
+8312	DUT	Creil
+8313	DUT	Rutten
+8314	DUT	Bant
+8315	DUT	Luttelgeest
+8316	DUT	Marknesse
+8317	DUT	Kraggenburg
+8320	DUT	Urk
+8321	DUT	Urk
+8322	DUT	Urk
+8325	DUT	Vollenhove
+8326	DUT	Sint Jansklooster
+8330	DUT	Steenwijk
+8331	DUT	Steenwijk
+8332	DUT	Steenwijk
+8334	DUT	Tuk
+8335	DUT	Witte Paarden
+8336	DUT	Baars
+8337	DUT	De Pol
+8338	DUT	Willemsoord
+8339	DUT	Marijenkampen
+8340	DUT	Steenwijkerwold
+8341	DUT	Steenwijkerwold
+8342	DUT	Basse
+8343	DUT	Zuidveen
+8344	DUT	Onna
+8345	DUT	Kallenkote
+8346	DUT	De Bult
+8347	DUT	Eesveen
+8350	DUT	Wapserveen
+8351	DUT	Wapserveen
+8355	DUT	Giethoorn
+8356	DUT	Blokzijl
+8361	DUT	Ijsselham
+8362	DUT	Nederland
+8363	DUT	Wetering
+8371	DUT	Scheerwolde
+8372	DUT	Baarlo Ov
+8373	DUT	Blankenham
+8374	DUT	Kuinre
+8375	DUT	Oldemarkt
+8376	DUT	Ossenzijl
+8377	DUT	Kalenberg
+8378	DUT	Paasloo
+8380	DUT	Vledder
+8381	DUT	Vledder
+8382	DUT	Frederiksoord
+8383	DUT	Nijensleek
+8384	DUT	Wilhelminaoord
+8385	DUT	Vledderveen Dr
+8386	DUT	Doldersum
+8387	DUT	Boschoord
+8388	DUT	Oosterstreek
+8389	DUT	Zandhuizen
+8390	DUT	Noordwolde Fr
+8391	DUT	Noordwolde Fr
+8392	DUT	Boijl
+8393	DUT	Vinkega
+8394	DUT	De Hoeve
+8395	DUT	Steggerda
+8396	DUT	Peperga
+8397	DUT	De Blesse
+8398	DUT	Blesdijke
+8400	DUT	Gorredijk
+8401	DUT	Gorredijk
+8403	DUT	Jonkerslan
+8404	DUT	Langezwaag
+8405	DUT	Luxwoude
+8406	DUT	Tijnje
+8407	DUT	Terwispel
+8408	DUT	Lippenhuizen
+8409	DUT	Hemrik
+8410	DUT	Jubbega
+8411	DUT	Jubbega
+8412	DUT	Hoornsterzwaag
+8413	DUT	Oudehorne
+8414	DUT	Nieuwehorne
+8415	DUT	Bontebok
+8420	DUT	Oldeberkoop
+8421	DUT	Oldeberkoop
+8422	DUT	Nijeberkoop
+8423	DUT	Makkinga
+8424	DUT	Elsloo Fr
+8425	DUT	Langedijke
+8426	DUT	Appelscha
+8427	DUT	Ravenswoud
+8428	DUT	Fochteloo
+8430	DUT	Oosterwolde Fr
+8431	DUT	Oosterwolde Fr
+8432	DUT	Haule
+8433	DUT	Haulerwijk
+8434	DUT	Waskemeer
+8435	DUT	Donkerbroek
+8437	DUT	Zorgvlied
+8438	DUT	Wateren
+8439	DUT	Oude Willem
+8440	DUT	Heerenveen
+8441	DUT	Heerenveen
+8442	DUT	Heerenveen
+8443	DUT	Heerenveen
+8444	DUT	Heerenveen
+8445	DUT	Heerenveen
+8446	DUT	Heerenveen
+8447	DUT	Heerenveen
+8448	DUT	Heerenveen
+8449	DUT	Terband
+8450	DUT	Oudeschoot
+8451	DUT	Oudeschoot
+8452	DUT	Nieuweschoot
+8453	DUT	Oranjewoud
+8454	DUT	Mildam
+8455	DUT	Katlijk
+8456	DUT	De Knipe
+8457	DUT	Gersloot
+8458	DUT	Tjalleberd
+8459	DUT	Luinjeberd
+8461	DUT	Rottum Fr
+8462	DUT	Rotstergaast
+8463	DUT	Rotsterhaule
+8464	DUT	Sintjohannesga
+8465	DUT	Oudehaske
+8466	DUT	Nijehaske
+8467	DUT	Vegelinsoord
+8468	DUT	Haskerdijken
+8469	DUT	Nieuwebrug
+8470	DUT	Wolvega
+8471	DUT	Wolvega
+8472	DUT	Wolvega
+8474	DUT	Oldeholtpade
+8475	DUT	Nijeholtpade
+8476	DUT	Ter Idzard
+8477	DUT	Oldeholtwolde
+8478	DUT	Sonnega
+8479	DUT	Oldetrijne
+8481	DUT	Nijetrijne
+8482	DUT	Spanga
+8483	DUT	Scherpenzeel Fr
+8484	DUT	Langelille
+8485	DUT	Munnekeburen
+8486	DUT	Oldelamer
+8487	DUT	Nijelamer
+8488	DUT	Nijeholtwolde
+8489	DUT	Slijkenburg
+8490	DUT	Akkrum
+8491	DUT	Akkrum
+8493	DUT	Terhorne
+8494	DUT	Nes Gem Boarnsterhim
+8495	DUT	Oldeboorn
+8497	DUT	Goengahuizen
+8500	DUT	Joure
+8501	DUT	Joure
+8502	DUT	Joure
+8505	DUT	Snikzwaag
+8506	DUT	Haskerhorne
+8507	DUT	Rohel
+8508	DUT	Delfstrahuizen
+8511	DUT	Goingarijp
+8512	DUT	Broek Fr
+8513	DUT	Ouwsterhaule
+8514	DUT	Ouwster Nijega
+8515	DUT	Oldeouwer
+8516	DUT	Doniaga
+8517	DUT	Scharsterbrug
+8520	DUT	Sint Nicolaasga
+8521	DUT	Sint Nicolaasga
+8522	DUT	Tjerkgaast
+8523	DUT	Idskenhuizen
+8524	DUT	Teroele
+8525	DUT	Langweer
+8526	DUT	Boornzwaag
+8527	DUT	Legemeer
+8528	DUT	Dijken
+8529	DUT	Koufurderrige
+8530	DUT	Lemmer
+8531	DUT	Lemmer
+8532	DUT	Lemmer
+8534	DUT	Eesterga
+8535	DUT	Follega
+8536	DUT	Oosterzee
+8537	DUT	Echten Fr
+8538	DUT	Bantega
+8539	DUT	Echtenerbrug
+8541	DUT	Akmarijp
+8542	DUT	Terkaple
+8550	DUT	Woudsend
+8551	DUT	Woudsend
+8552	DUT	Smallebrugge
+8553	DUT	Indijk
+8554	DUT	Ypecolsga
+8556	DUT	Sloten Fr
+8560	DUT	Balk
+8561	DUT	Balk
+8563	DUT	Wijckel
+8564	DUT	Ruigahuizen
+8565	DUT	Sondel
+8566	DUT	Nijemirdum
+8567	DUT	Oudemirdum
+8571	DUT	Harich
+8572	DUT	Rijs
+8573	DUT	Mirns
+8574	DUT	Bakhuizen
+8581	DUT	Elahuizen
+8582	DUT	Oudega Gaast Sleat
+8583	DUT	Kolderwolde
+8584	DUT	Hemelum
+8600	DUT	Sneek
+8601	DUT	Sneek
+8602	DUT	Sneek
+8603	DUT	Sneek
+8604	DUT	Sneek
+8605	DUT	Sneek
+8606	DUT	Sneek
+8607	DUT	Sneek
+8608	DUT	Sneek
+8611	DUT	Gaastmeer
+8612	DUT	Idzega
+8613	DUT	Sandfirden
+8614	DUT	Oudega Gem Wymbritserad
+8615	DUT	Blauwhuis
+8616	DUT	Westhem
+8617	DUT	Abbega
+8618	DUT	Oosthem
+8620	DUT	Heeg
+8621	DUT	Heeg
+8622	DUT	Hommerts
+8623	DUT	Jutrijp
+8624	DUT	Uitwellingerga
+8625	DUT	Oppenhuizen
+8626	DUT	Offingawier
+8627	DUT	Gauw
+8628	DUT	Goenga
+8629	DUT	Scharnegoutum
+8631	DUT	Loenga
+8632	DUT	Tirns
+8633	DUT	Ysbrechtum
+8635	DUT	Bozum
+8636	DUT	Britswerd
+8637	DUT	Wieuwerd
+8641	DUT	Rien
+8642	DUT	Lutkewierum
+8644	DUT	Deersum
+8647	DUT	Sijbrandaburen
+8650	DUT	Ijlst
+8651	DUT	Ijlst
+8658	DUT	Greonterp
+8700	DUT	Bolsward
+8701	DUT	Bolsward
+8702	DUT	Bolsward
+8710	DUT	Workum
+8711	DUT	Workum
+8713	DUT	Hindeloopen
+8715	DUT	Stavoren
+8720	DUT	Warns
+8721	DUT	Warns
+8722	DUT	Molkwerum
+8723	DUT	Koudum
+8724	DUT	It Heidenskip
+8730	DUT	Wommels
+8731	DUT	Wommels
+8732	DUT	Kubaard
+8733	DUT	Edens
+8734	DUT	Oosterend Gem Littenser
+8735	DUT	Itens
+8736	DUT	Roodhuis
+8737	DUT	Hidaard
+8741	DUT	Hartwerd
+8742	DUT	Burgwerd
+8743	DUT	Hichtum
+8744	DUT	Schettens
+8745	DUT	Longerhouw
+8746	DUT	Schraard
+8747	DUT	Wons
+8748	DUT	Witmarsum
+8749	DUT	Pingjum
+8751	DUT	Zurich
+8752	DUT	Kornwerderzand
+8753	DUT	Cornwerd
+8754	DUT	Makkum Fr
+8755	DUT	Idsegahuizum
+8756	DUT	Piaam
+8757	DUT	Gaast
+8758	DUT	Allingawier
+8759	DUT	Exmorra
+8761	DUT	Ferwoude
+8762	DUT	Hieslum
+8763	DUT	Parrega
+8764	DUT	Dedgum
+8765	DUT	Tjerkwerd
+8766	DUT	Breezanddijk
+8770	DUT	Nijland
+8771	DUT	Nijland
+8772	DUT	Tjalhuizum
+8773	DUT	Folsgare
+8774	DUT	Wolsum
+8775	DUT	Nijhuizum
+8800	DUT	Franeker
+8801	DUT	Franeker
+8802	DUT	Franeker
+8804	DUT	Tzum
+8805	DUT	Hitzum
+8806	DUT	Achlum
+8807	DUT	Herbaijum
+8808	DUT	Dongjum
+8809	DUT	Boer
+8811	DUT	Ried
+8812	DUT	Peins
+8813	DUT	Schalsum
+8814	DUT	Zweins
+8816	DUT	Schingen
+8821	DUT	Kimswerd
+8822	DUT	Arum
+8823	DUT	Lollum
+8830	DUT	Winsum Fr
+8831	DUT	Winsum Fr
+8832	DUT	Huins
+8833	DUT	Lions
+8834	DUT	Baard
+8835	DUT	Oosterlittens
+8841	DUT	Baijum
+8842	DUT	Welsrijp
+8843	DUT	Spannum
+8844	DUT	Hennaard
+8845	DUT	Waaxens Gem Littenserad
+8850	DUT	Tzummarum
+8851	DUT	Tzummarum
+8852	DUT	Firdgum
+8853	DUT	Klooster Lidlum
+8854	DUT	Oosterbierum
+8855	DUT	Sexbierum
+8856	DUT	Pietersbierum
+8857	DUT	Wijnaldum
+8860	DUT	Harlingen
+8861	DUT	Harlingen
+8862	DUT	Harlingen
+8871	DUT	Midlum
+8872	DUT	Midlum
+8880	DUT	Terschelling West
+8881	DUT	Terschelling West
+8882	DUT	Terschelling Hee
+8883	DUT	Terschelling Kaart
+8884	DUT	Terschelling Baaiduinen
+8885	DUT	Terschelling Kinnum
+8890	DUT	Terschelling Midsland
+8891	DUT	Terschelling Midsland
+8892	DUT	Terschelling Seeryp
+8893	DUT	Terschelling Landerum
+8894	DUT	Terschelling Formerum
+8895	DUT	Terschelling Lies
+8896	DUT	Terschelling Hoorn
+8897	DUT	Terschelling Oosterend
+8899	DUT	Vlieland
+8900	DUT	Leeuwarden
+8901	DUT	Leeuwarden
+8902	DUT	Leeuwarden
+8903	DUT	Leeuwarden
+8911	DUT	Leeuwarden
+8912	DUT	Leeuwarden
+8913	DUT	Leeuwarden
+8914	DUT	Leeuwarden
+8915	DUT	Leeuwarden
+8916	DUT	Leeuwarden
+8917	DUT	Leeuwarden
+8918	DUT	Leeuwarden
+8919	DUT	Leeuwarden
+8921	DUT	Leeuwarden
+8922	DUT	Leeuwarden
+8923	DUT	Leeuwarden
+8924	DUT	Leeuwarden
+8925	DUT	Leeuwarden
+8926	DUT	Leeuwarden
+8931	DUT	Leeuwarden
+8932	DUT	Leeuwarden
+8933	DUT	Leeuwarden
+8934	DUT	Leeuwarden
+8935	DUT	Leeuwarden
+8936	DUT	Leeuwarden
+8937	DUT	Leeuwarden
+8938	DUT	Leeuwarden
+8939	DUT	Leeuwarden
+9000	DUT	Grouw
+9001	DUT	Grouw
+9003	DUT	Wartena
+9004	DUT	Warstiens
+9005	DUT	Warga
+9006	DUT	Aegum
+9007	DUT	Idaard
+9008	DUT	Roordahuizum
+9009	DUT	Friens
+9010	DUT	Irnsum
+9011	DUT	Irnsum
+9012	DUT	Rauwerd
+9013	DUT	Poppingawier
+9014	DUT	Terzool
+9021	DUT	Oosterwierum
+9022	DUT	Mantgum
+9023	DUT	Jorwerd
+9024	DUT	Weidum
+9025	DUT	Beers Fr
+9026	DUT	Jellum
+9027	DUT	Hijlaard
+9031	DUT	Boksum
+9032	DUT	Blessum
+9033	DUT	Deinum
+9034	DUT	Marssum
+9035	DUT	Dronrijp
+9036	DUT	Menaldum
+9037	DUT	Slappeterp
+9038	DUT	Engelum
+9040	DUT	Berlikum Fr
+9041	DUT	Berlikum Fr
+9043	DUT	Wier
+9044	DUT	Beetgum
+9045	DUT	Beetgumermolen
+9047	DUT	Minnertsga
+9050	DUT	Stiens
+9051	DUT	Stiens
+9053	DUT	Finkum
+9054	DUT	Hijum
+9055	DUT	Britsum
+9056	DUT	Cornjum
+9057	DUT	Jelsum
+9060	DUT	Giekerk
+9061	DUT	Giekerk
+9062	DUT	Oenkerk
+9063	DUT	Molenend
+9064	DUT	Oudkerk
+9067	DUT	Roodkerk
+9071	DUT	Oude Leije
+9072	DUT	Oude Leije
+9073	DUT	Marrum
+9074	DUT	Hallum
+9075	DUT	Westhoek
+9076	DUT	Sint Annaparochie
+9077	DUT	Vrouwenparochie
+9078	DUT	Oude Bildtzijl
+9079	DUT	Sint Jacobiparochie
+9080	DUT	Lekkum
+9081	DUT	Lekkum
+9082	DUT	Miedum
+9083	DUT	Snakkerburen
+9084	DUT	Goutum
+9085	DUT	Teerns
+9086	DUT	Hempens
+9087	DUT	Swichum
+9088	DUT	Wirdum Fr
+9089	DUT	Wijtgaard
+9091	DUT	Wijns
+9100	DUT	Dokkum
+9101	DUT	Dokkum
+9102	DUT	Dokkum
+9103	DUT	Dokkum
+9104	DUT	Damwoude
+9105	DUT	Rinsumageest
+9106	DUT	Sijbrandahuis
+9107	DUT	Janum
+9108	DUT	Broeksterwoude
+9109	DUT	De Valom
+9110	DUT	Birdaard
+9111	DUT	Birdaard
+9112	DUT	Birdaard
+9113	DUT	Wouterswoude
+9114	DUT	Driesum
+9121	DUT	Aalzum
+9122	DUT	Wetzens
+9123	DUT	Metslawier
+9124	DUT	Jouswier
+9125	DUT	Oostrum Fr
+9130	DUT	Ee
+9131	DUT	Ee
+9132	DUT	Engwierum
+9133	DUT	Anjum
+9134	DUT	Lioessens
+9135	DUT	Morra
+9136	DUT	Paesens
+9137	DUT	Oosternijkerk
+9138	DUT	Niawier
+9141	DUT	Wierum
+9142	DUT	Moddergat
+9143	DUT	Nes Gem Dongeradeel
+9144	DUT	Hantumhuizen
+9145	DUT	Ternaard
+9146	DUT	Hantumeruitburen
+9147	DUT	Hantum
+9148	DUT	Hiaure
+9150	DUT	Holwerd
+9151	DUT	Holwerd
+9152	DUT	Waaxens Gem Dongeradeel
+9153	DUT	Brantgum
+9154	DUT	Foudgum
+9155	DUT	Raard
+9156	DUT	Bornwird
+9160	DUT	Hollum
+9161	DUT	Hollum
+9162	DUT	Ballum
+9163	DUT	Nes Ameland
+9164	DUT	Buren Fr
+9166	DUT	Schiermonnikoog
+9170	DUT	Blija
+9171	DUT	Blija
+9172	DUT	Ferwerd
+9173	DUT	Hogebeintum
+9174	DUT	Genum
+9175	DUT	Reitsum
+9176	DUT	Lichtaard
+9177	DUT	Jislum
+9178	DUT	Wanswerd
+9200	DUT	Drachten
+9201	DUT	Drachten
+9202	DUT	Drachten
+9203	DUT	Drachten
+9204	DUT	Drachten
+9205	DUT	Drachten
+9206	DUT	Drachten
+9207	DUT	Drachten
+9211	DUT	Kortehemmen
+9212	DUT	Boornbergum
+9213	DUT	De Wilgen
+9214	DUT	Smalle Ee
+9215	DUT	De Veenhoop
+9216	DUT	Oudega Gem Smallingerlnd
+9217	DUT	Nijega
+9218	DUT	Opeinde
+9219	DUT	De Tike
+9220	DUT	Rottevalle
+9221	DUT	Rottevalle
+9222	DUT	Drachtstercompagnie
+9223	DUT	Houtigehage
+9230	DUT	Surhuisterveen
+9231	DUT	Surhuisterveen
+9233	DUT	Boelenslaan
+9240	DUT	Wijnjewoude
+9241	DUT	Wijnjewoude
+9243	DUT	Bakkeveen
+9244	DUT	Beetsterzwaag
+9245	DUT	Nij Beets
+9246	DUT	Olterterp
+9247	DUT	Ureterp
+9248	DUT	Siegerswoude
+9249	DUT	Frieschepalen
+9250	DUT	Bergum
+9251	DUT	Bergum
+9254	DUT	Hardegarijp
+9255	DUT	Tietjerk
+9256	DUT	Rijperkerk
+9257	DUT	Noordbergum
+9258	DUT	Eestrum
+9260	DUT	Oostermeer
+9261	DUT	Oostermeer
+9262	DUT	Suameer
+9263	DUT	Garijp
+9264	DUT	Eernewoude
+9265	DUT	Suawoude
+9269	DUT	Veenwouden
+9270	DUT	Zwaagwesteinde
+9271	DUT	Zwaagwesteinde
+9280	DUT	Harkema
+9281	DUT	Harkema
+9283	DUT	Surhuizum
+9284	DUT	Augustinusga
+9285	DUT	Buitenpost
+9286	DUT	Twijzel
+9287	DUT	Twijzelerheide
+9288	DUT	Kootstertille
+9289	DUT	Drogeham
+9290	DUT	Kollum
+9291	DUT	Kollum
+9292	DUT	Augsbuurt
+9293	DUT	Kollumerpomp
+9294	DUT	Oudwoude
+9295	DUT	Westergeest
+9296	DUT	Triemen
+9297	DUT	Veenklooster
+9298	DUT	Kollumerzwaag
+9299	DUT	Zwagerbosch
+9300	DUT	Roden
+9301	DUT	Roden
+9302	DUT	Roden
+9304	DUT	Lieveren
+9305	DUT	Roderesch
+9306	DUT	Alteveer Gem Noordenveld
+9307	DUT	Steenbergen Dr
+9311	DUT	Nieuw Roden
+9312	DUT	Nietap
+9313	DUT	Leutingewolde
+9314	DUT	Foxwolde
+9315	DUT	Roderwolde
+9320	DUT	Peize
+9321	DUT	Peize
+9330	DUT	Norg
+9331	DUT	Norg
+9333	DUT	Langelo Dr
+9334	DUT	Peest
+9335	DUT	Zuidvelde
+9336	DUT	Huis Ter Heide Dr
+9337	DUT	Westervelde
+9340	DUT	Veenhuizen
+9341	DUT	Veenhuizen
+9342	DUT	Een
+9343	DUT	Een West
+9350	DUT	Leek
+9351	DUT	Leek
+9354	DUT	Zevenhuizen Gn
+9355	DUT	Midwolde
+9356	DUT	Tolbert
+9359	DUT	Boerakker Gem Leek
+9361	DUT	Boerakker
+9362	DUT	Boerakker
+9363	DUT	Marum
+9364	DUT	Nuis
+9365	DUT	Niebert
+9366	DUT	Jonkersvaart
+9367	DUT	De Wilp Gn
+9400	DUT	Assen
+9401	DUT	Assen
+9402	DUT	Assen
+9403	DUT	Assen
+9404	DUT	Assen
+9405	DUT	Assen
+9406	DUT	Assen
+9407	DUT	Assen
+9408	DUT	Assen
+9409	DUT	Loon
+9410	DUT	Beilen
+9411	DUT	Beilen
+9412	DUT	Beilen
+9414	DUT	Hooghalen
+9415	DUT	Hijken
+9416	DUT	Oranje
+9417	DUT	Spier
+9418	DUT	Wijster
+9419	DUT	Drijber
+9420	DUT	Bovensmilde
+9421	DUT	Bovensmilde
+9422	DUT	Smilde
+9423	DUT	Hoogersmilde
+9430	DUT	Westerbork
+9431	DUT	Westerbork
+9432	DUT	Zuidveld
+9433	DUT	Zwiggelte
+9434	DUT	Eursinge
+9435	DUT	Bruntinge
+9436	DUT	Mantinge
+9437	DUT	Balinge
+9438	DUT	Garminge
+9439	DUT	Witteveen
+9441	DUT	Orvelte
+9442	DUT	Elp
+9443	DUT	Schoonloo
+9444	DUT	Grolloo
+9445	DUT	Vredenheim
+9446	DUT	Amen
+9447	DUT	Papenvoort
+9448	DUT	Marwijksoord
+9449	DUT	Nooitgedacht
+9450	DUT	Rolde
+9451	DUT	Rolde
+9452	DUT	Nijlande
+9453	DUT	Eldersloo
+9454	DUT	Ekehaar
+9455	DUT	Geelbroek
+9456	DUT	Eleveld
+9457	DUT	Deurze
+9458	DUT	Balloo
+9459	DUT	Balloerveld
+9460	DUT	Gieten
+9461	DUT	Gieten
+9462	DUT	Gasselte
+9463	DUT	Eext
+9464	DUT	Eexterzandvoort
+9465	DUT	Anderen
+9466	DUT	Gasteren
+9467	DUT	Anloo
+9468	DUT	Annen
+9469	DUT	Schipborg
+9470	DUT	Zuidlaren
+9471	DUT	Zuidlaren
+9472	DUT	Zuidlaren
+9473	DUT	De Groeve
+9474	DUT	Zuidlaarderveen
+9475	DUT	Midlaren
+9479	DUT	Noordlaren
+9480	DUT	Vries
+9481	DUT	Vries
+9482	DUT	Tynaarlo
+9483	DUT	Zeegse
+9484	DUT	Oudemolen Dr
+9485	DUT	Taarlo
+9486	DUT	Rhee
+9487	DUT	Ter Aard
+9488	DUT	Zeijerveld
+9489	DUT	Zeijerveen
+9490	DUT	Zeijen
+9491	DUT	Zeijen
+9492	DUT	Ubbena
+9493	DUT	De Punt
+9494	DUT	Yde
+9495	DUT	Winde
+9496	DUT	Bunne
+9497	DUT	Donderen
+9500	DUT	Stadskanaal
+9501	DUT	Stadskanaal
+9502	DUT	Stadskanaal
+9503	DUT	Stadskanaal
+9510	DUT	Gieterveen
+9511	DUT	Gieterveen
+9512	DUT	Nieuwediep
+9514	DUT	Gasselternijveen
+9515	DUT	Gasselternijveenschemond
+9520	DUT	Nieuw Buinen
+9521	DUT	Nieuw Buinen
+9523	DUT	Drouwenermond
+9524	DUT	Buinerveen
+9525	DUT	Drouwenerveen
+9526	DUT	Bronnegerveen
+9527	DUT	Bronneger
+9528	DUT	Buinen
+9530	DUT	Borger
+9531	DUT	Borger
+9533	DUT	Drouwen
+9534	DUT	Westdorp
+9535	DUT	Ellertshaar
+9536	DUT	Ees
+9537	DUT	Eesergroen
+9540	DUT	Vlagtwedde
+9541	DUT	Vlagtwedde
+9545	DUT	Bourtange
+9550	DUT	Sellingen
+9551	DUT	Sellingen
+9560	DUT	Ter Apel
+9561	DUT	Ter Apel
+9563	DUT	Ter Apelkanaal
+9564	DUT	Zandberg Dr
+9566	DUT	Veelerveen
+9570	DUT	Tweede Exloermond
+9571	DUT	Tweede Exloermond
+9573	DUT	Eerste Exloermond
+9574	DUT	Exloerveen
+9580	DUT	Musselkanaal
+9581	DUT	Musselkanaal
+9584	DUT	Mussel
+9585	DUT	Vledderveen Gn
+9590	DUT	Onstwedde
+9591	DUT	Onstwedde
+9600	DUT	Hoogezand
+9601	DUT	Hoogezand
+9602	DUT	Hoogezand
+9603	DUT	Hoogezand
+9605	DUT	Kiel Windeweer
+9606	DUT	Kropswolde
+9607	DUT	Foxhol
+9608	DUT	Westerbroek
+9609	DUT	Waterhuizen
+9610	DUT	Sappemeer
+9611	DUT	Sappemeer
+9615	DUT	Kolham
+9616	DUT	Scharmer
+9617	DUT	Harkstede
+9618	DUT	Woudbloem
+9619	DUT	Froombosch
+9620	DUT	Slochteren
+9621	DUT	Slochteren
+9623	DUT	Lageland
+9624	DUT	Luddeweer
+9625	DUT	Overschild
+9626	DUT	Schildwolde
+9627	DUT	Hellum
+9628	DUT	Siddeburen
+9629	DUT	Steendam
+9631	DUT	Borgercompagnie
+9632	DUT	Borgercompagnie
+9633	DUT	Tripscompagnie
+9635	DUT	Noordbroek
+9636	DUT	Zuidbroek
+9640	DUT	Veendam
+9641	DUT	Veendam
+9642	DUT	Veendam
+9644	DUT	Veendam
+9645	DUT	Veendam
+9646	DUT	Veendam
+9648	DUT	Wildervank
+9649	DUT	Muntendam
+9650	DUT	Meeden
+9651	DUT	Meeden
+9654	DUT	Annerveensche Kanaal
+9655	DUT	Oud Annerveen
+9656	DUT	Spijkerboor Dr
+9657	DUT	Nieuw Annerveen
+9658	DUT	Eexterveen
+9659	DUT	Eexterveensche Kanaal
+9660	DUT	Alteveer Gn
+9661	DUT	Alteveer Gn
+9662	DUT	Alteveer Gn
+9663	DUT	Nieuwe Pekela
+9665	DUT	Oude Pekela
+9670	DUT	Winschoten
+9671	DUT	Winschoten
+9672	DUT	Winschoten
+9673	DUT	Winschoten
+9674	DUT	Winschoten
+9675	DUT	Winschoten
+9677	DUT	Heiligerlee
+9678	DUT	Westerlee Gn
+9679	DUT	Scheemda
+9680	DUT	Midwolda
+9681	DUT	Midwolda
+9682	DUT	Oostwold Scheemda
+9684	DUT	Finsterwolde
+9686	DUT	Beerta
+9687	DUT	Nieuw Beerta
+9688	DUT	Drieborg
+9691	DUT	Oudezijl
+9693	DUT	Nieuweschans
+9695	DUT	Bellingwolde
+9696	DUT	Oudeschans
+9697	DUT	Blijham
+9698	DUT	Wedde
+9699	DUT	Vriescheloo
+9700	DUT	Groningen
+9701	DUT	Groningen
+9702	DUT	Groningen
+9703	DUT	Groningen
+9704	DUT	Groningen
+9711	DUT	Groningen
+9712	DUT	Groningen
+9713	DUT	Groningen
+9714	DUT	Groningen
+9715	DUT	Groningen
+9716	DUT	Groningen
+9717	DUT	Groningen
+9718	DUT	Groningen
+9721	DUT	Groningen
+9722	DUT	Groningen
+9723	DUT	Groningen
+9724	DUT	Groningen
+9725	DUT	Groningen
+9726	DUT	Groningen
+9727	DUT	Groningen
+9728	DUT	Groningen
+9731	DUT	Groningen
+9732	DUT	Groningen
+9733	DUT	Groningen
+9734	DUT	Groningen
+9735	DUT	Groningen
+9736	DUT	Groningen
+9737	DUT	Groningen
+9738	DUT	Groningen
+9741	DUT	Groningen
+9742	DUT	Groningen
+9743	DUT	Groningen
+9744	DUT	Groningen
+9745	DUT	Groningen
+9746	DUT	Groningen
+9747	DUT	Groningen
+9749	DUT	Matsloot
+9750	DUT	Haren Gn
+9751	DUT	Haren Gn
+9752	DUT	Haren Gn
+9753	DUT	Haren Gn
+9755	DUT	Onnen
+9756	DUT	Glimmen
+9760	DUT	Eelde
+9761	DUT	Eelde
+9765	DUT	Paterswolde
+9766	DUT	Eelderwolde
+9770	DUT	Sauwerd
+9771	DUT	Sauwerd
+9773	DUT	Wetsinge
+9774	DUT	Adorp
+9780	DUT	Bedum
+9781	DUT	Bedum
+9784	DUT	Noordwolde Gn
+9785	DUT	Zuidwolde Gn
+9790	DUT	Ten Boer
+9791	DUT	Ten Boer
+9792	DUT	Ten Post
+9793	DUT	Winneweer
+9794	DUT	Lellens
+9795	DUT	Woltersum
+9796	DUT	Sint Annen
+9797	DUT	Thesinge
+9798	DUT	Garmerwolde
+9800	DUT	Zuidhorn
+9801	DUT	Zuidhorn
+9804	DUT	Noordhorn
+9805	DUT	Briltil
+9811	DUT	Enumatil
+9812	DUT	Enumatil
+9821	DUT	Oldekerk
+9822	DUT	Niekerk Grootegast
+9824	DUT	Noordwijk Gn
+9825	DUT	Lucaswolde
+9827	DUT	Lettelbert
+9828	DUT	Oostwold Gem Leek
+9830	DUT	Aduard
+9831	DUT	Aduard
+9832	DUT	Den Horn
+9833	DUT	Den Ham Gn
+9840	DUT	Niezijl
+9841	DUT	Niezijl
+9842	DUT	Niezijl
+9843	DUT	Grijpskerk
+9844	DUT	Pieterzijl
+9845	DUT	Visvliet
+9850	DUT	Burum
+9851	DUT	Burum
+9852	DUT	Warfstermolen
+9853	DUT	Munnekezijl
+9860	DUT	Grootegast
+9861	DUT	Grootegast
+9862	DUT	Sebaldeburen
+9863	DUT	Doezum
+9864	DUT	Kornhorn
+9865	DUT	Opende
+9866	DUT	Lutjegast
+9870	DUT	Stroobos
+9871	DUT	Stroobos
+9872	DUT	Stroobos
+9873	DUT	Gerkesklooster
+9880	DUT	Kommerzijl
+9881	DUT	Kommerzijl
+9882	DUT	Kommerzijl
+9883	DUT	Oldehove
+9884	DUT	Niehove
+9885	DUT	Lauwerzijl
+9886	DUT	Saaksum
+9890	DUT	Ezinge
+9891	DUT	Ezinge
+9892	DUT	Feerwerd
+9893	DUT	Garnwerd
+9900	DUT	Appingedam
+9901	DUT	Appingedam
+9902	DUT	Appingedam
+9903	DUT	Appingedam
+9904	DUT	Krewerd
+9905	DUT	Holwierde
+9906	DUT	Bierum
+9907	DUT	Losdorp
+9908	DUT	Godlinze
+9909	DUT	Spijk Gn
+9911	DUT	Oosterwijtwerd
+9912	DUT	Leermens
+9913	DUT	Eenum
+9914	DUT	Zeerijp
+9915	DUT	'T Zandt Gn
+9917	DUT	Wirdum Gn
+9918	DUT	Garrelsweer
+9919	DUT	Loppersum
+9920	DUT	Stedum
+9921	DUT	Stedum
+9922	DUT	Westeremden
+9923	DUT	Garsthuizen
+9924	DUT	Startenhuizen Lopp
+9925	DUT	Startenhuizen
+9930	DUT	Delfzijl
+9931	DUT	Delfzijl
+9932	DUT	Delfzijl
+9933	DUT	Delfzijl
+9934	DUT	Delfzijl
+9936	DUT	Farmsum
+9937	DUT	Meedhuizen
+9939	DUT	Tjuchem
+9941	DUT	'T Waar
+9942	DUT	'T Waar
+9943	DUT	Nieuw Scheemda
+9944	DUT	Nieuwolda
+9945	DUT	Wagenborgen
+9946	DUT	Woldendorp
+9947	DUT	Termunten
+9948	DUT	Termunterzijl
+9949	DUT	Borgsweer
+9950	DUT	Winsum Gn
+9951	DUT	Winsum Gn
+9953	DUT	Baflo
+9954	DUT	Tinallinge
+9955	DUT	Rasquert
+9956	DUT	Den Andel
+9957	DUT	Saaxumhuizen
+9959	DUT	Onderdendam
+9960	DUT	Mensingeweer
+9961	DUT	Mensingeweer
+9962	DUT	Schouwerzijl
+9963	DUT	Warfhuizen
+9964	DUT	Wehe Den Hoorn
+9965	DUT	Leens
+9966	DUT	Zuurdijk
+9967	DUT	Eenrum
+9968	DUT	Pieterburen
+9969	DUT	Westernieland
+9970	DUT	Ulrum
+9971	DUT	Ulrum
+9972	DUT	Niekerk De Marne
+9973	DUT	Houwerzijl
+9974	DUT	Zoutkamp
+9975	DUT	Vierhuizen
+9976	DUT	Lauwersoog
+9977	DUT	Kloosterburen
+9978	DUT	Hornhuizen
+9979	DUT	Eemshaven
+9980	DUT	Uithuizen
+9981	DUT	Uithuizen
+9982	DUT	Uithuizermeeden
+9983	DUT	Roodeschool
+9984	DUT	Oudeschip
+9985	DUT	Oosternieland
+9986	DUT	Oldenzijl
+9987	DUT	Zijldijk
+9988	DUT	Usquert
+9989	DUT	Warffum
+9990	DUT	Middelstum
+9991	DUT	Middelstum
+9992	DUT	Huizinge
+9993	DUT	Westerwijtwerd
+9994	DUT	Toornwerd
+9995	DUT	Kantens
+9996	DUT	Eppenhuizen
+9997	DUT	Zandeweer
+9998	DUT	Rottum Gn
+9999	DUT	Stitswerd
